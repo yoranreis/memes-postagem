@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Temporary inspection sheets
+_inspecao/
+
+# OS / Editors
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

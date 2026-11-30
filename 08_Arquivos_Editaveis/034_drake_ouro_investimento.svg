@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_034_drake.jpg" x="0" y="0" width="1080" height="1080" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="804" y="192" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#111111">
+      <tspan x="804" dy="0">Guardar</tspan>
+      <tspan x="804" dy="93">dinheiro parado</tspan>
+      <tspan x="804" dy="93">na conta</tspan>
+    </text>
+    <text id="texto_2" x="804" y="721" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#111111">
+      <tspan x="804" dy="0">Comprar ouro</tspan>
+      <tspan x="804" dy="93">18K e chamar de</tspan>
+      <tspan x="804" dy="93">investimento</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/06_selo_meme_escuro.png" x="873" y="1032" width="193" height="34"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1634" viewBox="0 0 1080 1634">
+  <rect width="1080" height="1634" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_040_two_buttons.jpg" x="0" y="0" width="1080" height="1634" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="291" y="265" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#111111" transform="rotate(-11 291 277)">
+      <tspan x="291" dy="0">Comprar mais</tspan>
+      <tspan x="291" dy="38">ferramentas</tspan>
+    </text>
+    <text id="texto_2" x="631" y="183" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#111111" transform="rotate(-11 631 195)">
+      <tspan x="631" dy="0">Guardar</tspan>
+      <tspan x="631" dy="38">dinheiro</tspan>
+    </text>
+    <text id="texto_3" x="539" y="1419" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="64" font-weight="400" fill="#FFFFFF" stroke="#000000" stroke-width="14" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="539" dy="0">TODO OURIVES</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/06_selo_meme_escuro.png" x="14" y="1586" width="193" height="34"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1030" viewBox="0 0 1080 1030">
+  <rect width="1080" height="1030" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_021_left_exit_12.jpg" x="0" y="0" width="1080" height="1030" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="394" y="191" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="394" dy="0">Continuar no</tspan>
+      <tspan x="394" dy="42">“vamos com</tspan>
+      <tspan x="394" dy="42">calma”</tspan>
+    </text>
+    <text id="texto_2" x="685" y="196" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="685" dy="0">Comprar logo a</tspan>
+      <tspan x="685" dy="42">aliança de ouro</tspan>
+      <tspan x="685" dy="42">18K</tspan>
+    </text>
+    <text id="texto_3" x="453" y="814" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="8" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="453" dy="0">Ele depois de um olhar</tspan>
+      <tspan x="453" dy="49">dela</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="862" y="980" width="204" height="36"/>
+  </g>
+</svg>

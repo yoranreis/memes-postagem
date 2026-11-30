@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1067" viewBox="0 0 1080 1067">
+  <rect width="1080" height="1067" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_019_uno_draw_25.jpg" x="0" y="0" width="1080" height="1067" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="329" y="407" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#111111" transform="rotate(-3 329 421)">
+      <tspan x="329" dy="0">Lembrar da data</tspan>
+      <tspan x="329" dy="42">antes da véspera</tspan>
+    </text>
+    <text id="texto_2" x="804" y="634" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="8" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="804" dy="0">Maridos chegando</tspan>
+      <tspan x="804" dy="55">correndo às 17h55</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="862" y="1017" width="204" height="36"/>
+  </g>
+</svg>

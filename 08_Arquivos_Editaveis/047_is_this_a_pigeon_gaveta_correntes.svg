@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="970" viewBox="0 0 1080 970">
+  <rect width="1080" height="970" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_047_is_this_a_pigeon.jpg" x="0" y="0" width="1080" height="970" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="275" y="610" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="8" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="275" dy="0">Quem joga todas as</tspan>
+      <tspan x="275" dy="49">correntes juntas na</tspan>
+      <tspan x="275" dy="49">mesma gaveta</tspan>
+    </text>
+    <text id="texto_2" x="853" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="8" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="853" dy="0">Um nó impossível</tspan>
+      <tspan x="853" dy="52">de 3 metros</tspan>
+    </text>
+    <text id="texto_3" x="539" y="886" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="12" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="539" dy="0">“Isso é um porta-joias?”</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="14" y="14" width="204" height="36"/>
+  </g>
+</svg>

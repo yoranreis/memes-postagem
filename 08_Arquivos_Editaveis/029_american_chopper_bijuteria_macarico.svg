@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="900" viewBox="0 0 1080 900">
+  <rect width="1080" height="900" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_029_american_chopper.jpg" x="0" y="0" width="1080" height="900" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="269" y="250" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="269" dy="0">Quero soldar esse anel!</tspan>
+    </text>
+    <text id="texto_2" x="809" y="231" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="809" dy="0">Isso é bijuteria, vai derreter no</tspan>
+      <tspan x="809" dy="38">fogo!</tspan>
+    </text>
+    <text id="texto_3" x="269" y="547" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="269" dy="0">Mas tem valor sentimental!</tspan>
+    </text>
+    <text id="texto_4" x="809" y="519" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="809" dy="0">O maçarico não liga pra valor</tspan>
+      <tspan x="809" dy="38">sentimental!</tspan>
+    </text>
+    <text id="texto_5" x="269" y="835" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="269" dy="0">Dá só um pontinho então!</tspan>
+    </text>
+    <text id="texto_6" x="809" y="811" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="809" dy="0">VAI VIRAR UMA POÇA DE</tspan>
+      <tspan x="809" dy="38">METAL!</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="14" y="14" width="204" height="36"/>
+  </g>
+</svg>

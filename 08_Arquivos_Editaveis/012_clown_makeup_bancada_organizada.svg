@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1149" viewBox="0 0 1080 1149">
+  <rect width="1080" height="1149" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_012_clown_makeup.jpg" x="0" y="0" width="1080" height="1149" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="286" y="122" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#111111">
+      <tspan x="286" dy="0">Hoje vou trabalhar com</tspan>
+      <tspan x="286" dy="66">a bancada impecável</tspan>
+    </text>
+    <text id="texto_2" x="286" y="403" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#111111">
+      <tspan x="286" dy="0">Só vou deixar essa lima</tspan>
+      <tspan x="286" dy="66">aqui do lado rapidinho</tspan>
+    </text>
+    <text id="texto_3" x="286" y="690" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#111111">
+      <tspan x="286" dy="0">Só mais essa pinça, a</tspan>
+      <tspan x="286" dy="66">lupa e o maçarico</tspan>
+    </text>
+    <text id="texto_4" x="286" y="944" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#111111">
+      <tspan x="286" dy="0">Não acho nem o anel que</tspan>
+      <tspan x="286" dy="61">estava na minha mão há</tspan>
+      <tspan x="286" dy="61">10 segundos</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/06_selo_meme_escuro.png" x="14" y="1101" width="193" height="34"/>
+  </g>
+</svg>

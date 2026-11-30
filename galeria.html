@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reis das Joias — Acervo de 50 Memes (@reisdasjoiasoficial)</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #171a21;
+      --surface-2: #1f242e;
+      --border: #2a303d;
+      --text: #eef1f6;
+      --muted: #9aa3b2;
+      --accent: #d4a853;
+      --accent-soft: rgba(212, 168, 83, 0.14);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.15);
+      --red: #ef4444;
+      --red-soft: rgba(239, 68, 68, 0.15);
+      --blue: #3b82f6;
+      --blue-soft: rgba(59, 130, 246, 0.16);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.16);
+      --radius: 14px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    body.light {
+      --bg: #f5f6f8;
+      --surface: #ffffff;
+      --surface-2: #eef0f4;
+      --border: #dcdfe6;
+      --text: #161922;
+      --muted: #5a6475;
+      --accent: #9f7522;
+      --accent-soft: rgba(159, 117, 34, 0.12);
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(15, 17, 21, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+    }
+    body.light header { background: rgba(255, 255, 255, 0.94); }
+
+    .header-inner {
+      max-width: 1460px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand .tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(212, 168, 83, 0.3);
+    }
+    .brand p {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    button, .btn {
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 8px 13px;
+      border-radius: 9px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+    button:hover, .btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #111;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { filter: brightness(1.08); color: #111; }
+
+    .container {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 20px 24px 64px;
+    }
+
+    /* Stats */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .stat-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .stat-card.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    .stat-card .label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .stat-card .value { font-size: 1.45rem; font-weight: 700; margin-top: 2px; }
+    .stat-card.green .value { color: var(--green); }
+    .stat-card.blue .value { color: var(--blue); }
+    .stat-card.amber .value { color: var(--amber); }
+    .stat-card.red .value { color: var(--red); }
+
+    /* Controls */
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .search-box {
+      flex: 1 1 280px;
+      position: relative;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 10px 14px 10px 38px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 0.9rem;
+      outline: none;
+    }
+    .search-box input:focus { border-color: var(--accent); }
+    .search-box::before {
+      content: "🔍";
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.85rem;
+      opacity: 0.7;
+    }
+
+    select {
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 0.86rem;
+      outline: none;
+      cursor: pointer;
+    }
+    select:focus { border-color: var(--accent); }
+
+    .category-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill:hover { color: var(--text); border-color: var(--accent); }
+    .pill.active {
+      background: var(--accent);
+      color: #111;
+      border-color: var(--accent);
+    }
+
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+    .card:hover { transform: translateY(-2px); border-color: rgba(212, 168, 83, 0.55); }
+    .card.status-aprovado { border-top: 3px solid var(--green); }
+    .card.status-rejeitado { border-top: 3px solid var(--red); opacity: 0.78; }
+    .card.status-publicado { border-top: 3px solid var(--blue); }
+
+    .card-thumb {
+      position: relative;
+      background: #090a0d;
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform 0.2s ease;
+    }
+    .card-thumb:hover img { transform: scale(1.02); }
+
+    .thumb-badges {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      pointer-events: none;
+      gap: 6px;
+    }
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 7px;
+      background: rgba(15, 17, 21, 0.86);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(6px);
+    }
+    .badge.score { color: #f6d379; }
+
+    .card-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .card-top-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .cat-chip {
+      font-size: 0.73rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .fmt-chip {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .template-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .rights-pill {
+      font-size: 0.73rem;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      width: fit-content;
+    }
+    .rights-pill.cc {
+      background: var(--blue-soft);
+      color: #7bb4ff;
+      border-color: rgba(59, 130, 246, 0.3);
+    }
+    body.light .rights-pill.cc { color: #1d4ed8; }
+
+    .caption-preview {
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      white-space: pre-line;
+      max-height: 88px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .workflow-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+    .wf-btn {
+      padding: 6px 4px;
+      font-size: 0.74rem;
+      justify-content: center;
+      border-radius: 7px;
+      background: var(--surface-2);
+      color: var(--muted);
+    }
+    .wf-btn.fav.active { background: var(--amber-soft); color: var(--amber); border-color: var(--amber); }
+    .wf-btn.aprovado.active { background: var(--green-soft); color: var(--green); border-color: var(--green); }
+    .wf-btn.publicado.active { background: var(--blue-soft); color: var(--blue); border-color: var(--blue); }
+    .wf-btn.rejeitado.active { background: var(--red-soft); color: var(--red); border-color: var(--red); }
+
+    .card-actions {
+      display: flex;
+      gap: 7px;
+      margin-top: auto;
+      padding-top: 4px;
+    }
+    .card-actions button, .card-actions a {
+      flex: 1;
+      justify-content: center;
+      padding: 8px 8px;
+      font-size: 0.78rem;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 7, 11, 0.84);
+      backdrop-filter: blur(8px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 1180px;
+      width: 100%;
+      max-height: 92vh;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(320px, 1.15fr) minmax(320px, 0.85fr);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+    }
+    @media (max-width: 900px) {
+      .modal { grid-template-columns: 1fr; overflow-y: auto; }
+    }
+
+    .modal-visual {
+      background: #090a0d;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 14px;
+      min-height: 360px;
+    }
+    .modal-img-wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      min-height: 300px;
+      max-height: 74vh;
+    }
+    .modal-img-wrap img {
+      max-width: 100%;
+      max-height: 72vh;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+    .format-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      justify-content: center;
+      padding-top: 10px;
+    }
+    .fmt-tab {
+      font-size: 0.75rem;
+      padding: 5px 10px;
+      border-radius: 7px;
+      background: #1b1f29;
+      color: #c7ceda;
+      border: 1px solid #2f3646;
+    }
+    .fmt-tab.active { background: var(--accent); color: #111; border-color: var(--accent); }
+
+    .modal-info {
+      padding: 20px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      border-left: 1px solid var(--border);
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .modal-header h2 { font-size: 1.15rem; line-height: 1.3; }
+    .close-btn {
+      padding: 6px 10px;
+      font-size: 1rem;
+      line-height: 1;
+    }
+
+    .section-label {
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 5px;
+      font-weight: 700;
+    }
+
+    .caption-full {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 0.87rem;
+      white-space: pre-line;
+      user-select: text;
+    }
+
+    .scores-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+    }
+    .score-item {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 9px;
+      font-size: 0.76rem;
+    }
+    .score-item strong { display: block; font-size: 0.96rem; color: var(--accent); }
+
+    .meta-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 12px;
+      font-size: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .meta-box a { color: var(--accent); word-break: break-all; }
+
+    .modal-nav {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #16a34a;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 200;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    .empty-state {
+      text-align: center;
+      padding: 64px 20px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>
+          Reis das Joias — Acervo de Memes
+          <span class="tag">50 Memes Originais</span>
+        </h1>
+        <p>@reisdasjoiasoficial • Curadoria, aprovação local, legendas e downloads multi-formato (100% offline)</p>
+      </div>
+      <div class="header-actions">
+        <button id="themeToggle" title="Alternar tema claro/escuro">☀️ Tema Claro</button>
+        <button id="exportStateBtn" title="Exportar suas aprovações e favoritos em JSON">💾 Exportar Avaliações</button>
+        <button id="importStateBtn" title="Importar backup de avaliações JSON">📂 Importar</button>
+        <input type="file" id="importFileInput" accept=".json" style="display:none" />
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Dashboard Stats -->
+    <section class="stats-bar" id="statsBar">
+      <div class="stat-card active" data-status-filter="all">
+        <div class="label">Total do Acervo</div>
+        <div class="value" id="statTotal">50</div>
+      </div>
+      <div class="stat-card green" data-status-filter="aprovado">
+        <div class="label">✅ Aprovados</div>
+        <div class="value" id="statAprovados">0</div>
+      </div>
+      <div class="stat-card amber" data-status-filter="favoritos">
+        <div class="label">⭐ Favoritos</div>
+        <div class="value" id="statFavoritos">0</div>
+      </div>
+      <div class="stat-card blue" data-status-filter="publicado">
+        <div class="label">🚀 Publicados</div>
+        <div class="value" id="statPublicados">0</div>
+      </div>
+      <div class="stat-card red" data-status-filter="rejeitado">
+        <div class="label">❌ Rejeitados</div>
+        <div class="value" id="statRejeitados">0</div>
+      </div>
+      <div class="stat-card" data-status-filter="pendente">
+        <div class="label">⏳ Sem Avaliação</div>
+        <div class="value" id="statPendentes">50</div>
+      </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="controls">
+      <div class="controls-row">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Buscar por #ID, template (Drake, Nazaré, Seu Madruga...), texto do meme ou legenda..." />
+        </div>
+        <select id="statusSelect" aria-label="Filtrar por status">
+          <option value="all">Status: Todos</option>
+          <option value="aprovado">✅ Somente Aprovados</option>
+          <option value="favoritos">⭐ Somente Favoritos</option>
+          <option value="publicado">🚀 Somente Publicados</option>
+          <option value="rejeitado">❌ Somente Rejeitados</option>
+          <option value="pendente">⏳ Ainda não avaliados</option>
+        </select>
+        <select id="rightsSelect" aria-label="Filtrar por direitos">
+          <option value="all">Direitos: Todos</option>
+          <option value="pendente_revisao">⚠️ Pendente revisão de direitos</option>
+          <option value="cc_pendente_imagem">ℹ️ Foto CC BY (revisar dir. imagem)</option>
+          <option value="uso_comunitario_atencao">🟡 Uso comunitário (revisão básica)</option>
+        </select>
+        <select id="sortSelect" aria-label="Ordenar">
+          <option value="id_asc">Ordenar: #001 → #050</option>
+          <option value="score_desc">Maior nota editorial</option>
+          <option value="category">Por categoria</option>
+        </select>
+        <button id="clearFiltersBtn">Limpar filtros</button>
+      </div>
+      <div class="category-pills" id="categoryPills"></div>
+    </section>
+
+    <div class="results-meta">
+      <span id="resultsCount">Mostrando 50 de 50 memes</span>
+      <span>Clique em qualquer imagem para ampliar, alternar formatos (1:1, 4:5, Stories) e ver fonte/direitos</span>
+    </div>
+
+    <section class="grid" id="memesGrid"></section>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="modal-visual">
+        <div class="modal-img-wrap">
+          <img id="modalImg" src="" alt="Visualização ampliada do meme" />
+        </div>
+        <div class="format-tabs" id="formatTabs"></div>
+      </div>
+      <div class="modal-info">
+        <div class="modal-header">
+          <div>
+            <div style="display:flex;gap:8px;align-items:center;margin-bottom:6px;flex-wrap:wrap;">
+              <span class="cat-chip" id="modalCat"></span>
+              <span class="fmt-chip" id="modalFormat"></span>
+            </div>
+            <h2 id="modalTitle"></h2>
+          </div>
+          <button class="close-btn" id="closeModalBtn" title="Fechar (Esc)">✕</button>
+        </div>
+
+        <div class="workflow-row" id="modalWorkflow"></div>
+
+        <div>
+          <div class="section-label">Legenda sugerida para Instagram</div>
+          <div class="caption-full" id="modalCaption"></div>
+          <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">
+            <button class="btn-primary" id="modalCopyBtn">📋 Copiar Legenda</button>
+            <a class="btn" id="modalDownloadBtn" href="#" download>⬇️ Baixar formato atual</a>
+            <a class="btn" id="modalSvgBtn" href="#" download>✏️ Baixar SVG Editável</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-label">Avaliação Editorial Estimada (0–10)</div>
+          <div class="scores-grid" id="modalScores"></div>
+        </div>
+
+        <div>
+          <div class="section-label">Fonte Original & Situação de Direitos</div>
+          <div class="meta-box" id="modalMeta"></div>
+        </div>
+
+        <div class="modal-nav">
+          <button id="prevMemeBtn">← Anterior</button>
+          <button id="nextMemeBtn">Próximo →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- Carregamento local compatível com file:// sem servidor -->
+  <script src="memes_data.js"></script>
+  <script>
+    const STORAGE_KEY = "reisdasjoias_memes_state_v1";
+    const THEME_KEY = "reisdasjoias_memes_theme_v1";
+
+    const CATEGORY_NAMES = {
+      all: "Todas",
+      Ourivesaria: "Ourivesaria",
+      Relacionamentos: "Relacionamentos",
+      Atendimento: "Atendimento",
+      Ouro_e_Prata: "Ouro e Prata",
+      Oficina: "Oficina",
+      Educativos: "Educativos",
+      Relojoaria: "Relojoaria",
+    };
+
+    let allMemes = [];
+    let filteredMemes = [];
+    let currentCategory = "all";
+    let currentStatus = "all";
+    let currentRights = "all";
+    let currentSort = "id_asc";
+    let currentQuery = "";
+    let activeModalIndex = -1;
+    let activeFormatKey = "edited";
+
+    // Local persistence: { [id]: { fav: bool, status: "" | "aprovado" | "rejeitado" | "publicado" } }
+    function loadState() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch {
+        return {};
+      }
+    }
+    let userState = loadState();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(userState));
+      } catch (e) {
+        showToast("Aviso: navegador bloqueou localStorage.", true);
+      }
+      updateStats();
+    }
+
+    function getMemeState(id) {
+      return userState[id] || { fav: false, status: "" };
+    }
+
+    function toggleFav(id) {
+      const cur = getMemeState(id);
+      userState[id] = { ...cur, fav: !cur.fav };
+      saveState();
+      renderGrid();
+      if (activeModalIndex >= 0 && filteredMemes[activeModalIndex]?.id === id) {
+        renderModalWorkflow(filteredMemes[activeModalIndex]);
+      }
+    }
+
+    function setStatus(id, status) {
+      const cur = getMemeState(id);
+      const nextStatus = cur.status === status ? "" : status;
+      userState[id] = { ...cur, status: nextStatus };
+      saveState();
+      renderGrid();
+      if (activeModalIndex >= 0 && filteredMemes[activeModalIndex]?.id === id) {
+        renderModalWorkflow(filteredMemes[activeModalIndex]);
+      }
+    }
+
+    function showToast(msg, isError = false) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.style.background = isError ? "#dc2626" : "#16a34a";
+      t.classList.add("show");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2300);
+    }
+
+    async function copyText(text) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          showToast("Legenda copiada para a área de transferência!");
+          return;
+        }
+      } catch {}
+      // Offline file:// fallback
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("Legenda copiada para a área de transferência!");
+      } catch {
+        showToast("Não foi possível copiar automaticamente.", true);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function updateStats() {
+      let aprov = 0, fav = 0, pub = 0, rej = 0, pend = 0;
+      for (const m of allMemes) {
+        const s = getMemeState(m.id);
+        if (s.fav) fav++;
+        if (s.status === "aprovado") aprov++;
+        else if (s.status === "publicado") pub++;
+        else if (s.status === "rejeitado") rej++;
+        else pend++;
+      }
+      document.getElementById("statTotal").textContent = allMemes.length;
+      document.getElementById("statAprovados").textContent = aprov;
+      document.getElementById("statFavoritos").textContent = fav;
+      document.getElementById("statPublicados").textContent = pub;
+      document.getElementById("statRejeitados").textContent = rej;
+      document.getElementById("statPendentes").textContent = pend;
+
+      document.querySelectorAll(".stat-card").forEach((el) => {
+        el.classList.toggle("active", el.dataset.statusFilter === currentStatus);
+      });
+    }
+
+    function buildCategoryPills() {
+      const counts = { all: allMemes.length };
+      for (const m of allMemes) counts[m.category] = (counts[m.category] || 0) + 1;
+      const container = document.getElementById("categoryPills");
+      container.innerHTML = "";
+      for (const key of Object.keys(CATEGORY_NAMES)) {
+        const btn = document.createElement("button");
+        btn.className = "pill" + (currentCategory === key ? " active" : "");
+        btn.textContent = `${CATEGORY_NAMES[key]} (${counts[key] || 0})`;
+        btn.onclick = () => {
+          currentCategory = key;
+          buildCategoryPills();
+          applyFilters();
+        };
+        container.appendChild(btn);
+      }
+    }
+
+    function applyFilters() {
+      const q = currentQuery.trim().toLowerCase();
+      filteredMemes = allMemes.filter((m) => {
+        if (currentCategory !== "all" && m.category !== currentCategory) return false;
+        const st = getMemeState(m.id);
+        if (currentStatus === "favoritos" && !st.fav) return false;
+        if (currentStatus === "aprovado" && st.status !== "aprovado") return false;
+        if (currentStatus === "publicado" && st.status !== "publicado") return false;
+        if (currentStatus === "rejeitado" && st.status !== "rejeitado") return false;
+        if (currentStatus === "pendente" && st.status !== "") return false;
+        if (currentRights !== "all" && m.rights.status !== currentRights) return false;
+        if (q) {
+          const hay = [
+            m.id,
+            "#" + m.id,
+            m.template_name,
+            m.category_label,
+            m.meme_text,
+            m.caption,
+            m.filename,
+          ].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (currentSort === "score_desc") {
+        filteredMemes.sort((a, b) => b.scores.media_ponderada - a.scores.media_ponderada || a.id.localeCompare(b.id));
+      } else if (currentSort === "category") {
+        filteredMemes.sort((a, b) => a.category.localeCompare(b.category) || a.id.localeCompare(b.id));
+      } else {
+        filteredMemes.sort((a, b) => a.id.localeCompare(b.id));
+      }
+
+      document.getElementById("resultsCount").textContent =
+        `Mostrando ${filteredMemes.length} de ${allMemes.length} memes`;
+      renderGrid();
+    }
+
+    function rightsShortBadge(rights) {
+      if (rights.status === "cc_pendente_imagem") {
+        return `<span class="rights-pill cc">ℹ️ CC BY • Revisar dir. imagem</span>`;
+      }
+      if (rights.status === "uso_comunitario_atencao") {
+        return `<span class="rights-pill">🟡 Meme comunitário • Revisar</span>`;
+      }
+      return `<span class="rights-pill">⚠️ Pendente revisão de direitos</span>`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("memesGrid");
+      if (!filteredMemes.length) {
+        grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">
+          <h3>Nenhum meme encontrado com os filtros atuais</h3>
+          <p style="margin-top:6px;">Limpe a busca ou altere os filtros de categoria/status.</p>
+        </div>`;
+        return;
+      }
+
+      grid.innerHTML = filteredMemes.map((m, idx) => {
+        const st = getMemeState(m.id);
+        const statusCls = st.status ? `status-${st.status}` : "";
+        return `
+          <article class="card ${statusCls}">
+            <div class="card-thumb" onclick="openModal(${idx})">
+              <img src="${m.paths.edited}" alt="${escapeHtml(m.template_name)}" loading="lazy" />
+              <div class="thumb-badges">
+                <span class="badge">#${m.id}</span>
+                <span class="badge score">★ ${m.scores.media_ponderada.toFixed(2)}/10</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-top-meta">
+                <span class="cat-chip">${escapeHtml(CATEGORY_NAMES[m.category] || m.category)}</span>
+                <span class="fmt-chip">${escapeHtml(m.preferred_format)}</span>
+              </div>
+              <div class="template-title">${escapeHtml(m.template_name)}</div>
+              ${rightsShortBadge(m.rights)}
+              <div class="caption-preview">${escapeHtml(m.caption)}</div>
+              <div class="workflow-row">
+                <button class="wf-btn fav ${st.fav ? "active" : ""}" onclick="toggleFav('${m.id}')" title="Favoritar">⭐ Fav</button>
+                <button class="wf-btn aprovado ${st.status === "aprovado" ? "active" : ""}" onclick="setStatus('${m.id}','aprovado')" title="Marcar como aprovado">✅ Aprov.</button>
+                <button class="wf-btn publicado ${st.status === "publicado" ? "active" : ""}" onclick="setStatus('${m.id}','publicado')" title="Marcar como publicado">🚀 Pub.</button>
+                <button class="wf-btn rejeitado ${st.status === "rejeitado" ? "active" : ""}" onclick="setStatus('${m.id}','rejeitado')" title="Marcar como rejeitado">❌ Rej.</button>
+              </div>
+              <div class="card-actions">
+                <button onclick="copyCaptionById('${m.id}')">📋 Copiar Legenda</button>
+                <a class="btn" href="${m.paths.feed_quadrado}" download="${m.filename}" title="Baixar Feed Quadrado (1080×1080)">⬇️ Baixar</a>
+                <button class="btn-primary" onclick="openModal(${idx})">🔎 Ampliar</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function copyCaptionById(id) {
+      const m = allMemes.find((x) => x.id === id);
+      if (m) copyText(m.caption);
+    }
+
+    function renderModalWorkflow(m) {
+      const st = getMemeState(m.id);
+      document.getElementById("modalWorkflow").innerHTML = `
+        <button class="wf-btn fav ${st.fav ? "active" : ""}" onclick="toggleFav('${m.id}')">⭐ ${st.fav ? "Favorito" : "Favoritar"}</button>
+        <button class="wf-btn aprovado ${st.status === "aprovado" ? "active" : ""}" onclick="setStatus('${m.id}','aprovado')">✅ Aprovado</button>
+        <button class="wf-btn publicado ${st.status === "publicado" ? "active" : ""}" onclick="setStatus('${m.id}','publicado')">🚀 Publicado</button>
+        <button class="wf-btn rejeitado ${st.status === "rejeitado" ? "active" : ""}" onclick="setStatus('${m.id}','rejeitado')">❌ Rejeitado</button>
+      `;
+    }
+
+    function updateModalFormat(m, fmtKey) {
+      activeFormatKey = fmtKey;
+      const map = {
+        edited: { label: `Original Editado (${m.dimensions.edited})`, path: m.paths.edited, dl: m.filename },
+        feed_quadrado: { label: "Feed Quadrado (1080×1080)", path: m.paths.feed_quadrado, dl: `1x1_${m.filename}` },
+        feed_vertical: { label: "Feed Vertical (1080×1350)", path: m.paths.feed_vertical, dl: `4x5_${m.filename}` },
+        stories: { label: "Stories (1080×1920)", path: m.paths.stories, dl: `stories_${m.filename}` },
+        template_original: { label: "Template Original (sem texto)", path: m.paths.template_original, dl: m.paths.template_original.split("/").pop() },
+      };
+      const cur = map[fmtKey] || map.edited;
+      document.getElementById("modalImg").src = cur.path;
+      const dlBtn = document.getElementById("modalDownloadBtn");
+      dlBtn.href = cur.path;
+      dlBtn.setAttribute("download", cur.dl);
+
+      const tabs = document.getElementById("formatTabs");
+      tabs.innerHTML = Object.entries(map).map(([k, v]) => `
+        <button class="fmt-tab ${k === fmtKey ? "active" : ""}" onclick="switchModalFormat('${k}')">${escapeHtml(v.label)}</button>
+      `).join("");
+    }
+
+    function switchModalFormat(fmtKey) {
+      if (activeModalIndex < 0) return;
+      updateModalFormat(filteredMemes[activeModalIndex], fmtKey);
+    }
+
+    function openModal(idx) {
+      activeModalIndex = idx;
+      const m = filteredMemes[idx];
+      if (!m) return;
+
+      document.getElementById("modalCat").textContent = `#${m.id} • ${m.category_label}`;
+      document.getElementById("modalFormat").textContent = `Recomendado: ${m.preferred_format}`;
+      document.getElementById("modalTitle").textContent = m.template_name;
+      document.getElementById("modalCaption").textContent = m.caption;
+      document.getElementById("modalCopyBtn").onclick = () => copyText(m.caption);
+      document.getElementById("modalSvgBtn").href = m.paths.editavel_svg;
+      document.getElementById("modalSvgBtn").setAttribute("download", m.paths.editavel_svg.split("/").pop());
+
+      renderModalWorkflow(m);
+      updateModalFormat(m, "edited");
+
+      const sc = m.scores;
+      document.getElementById("modalScores").innerHTML = `
+        <div class="score-item">Humor (30%)<strong>${sc.humor.toFixed(1)}</strong></div>
+        <div class="score-item">Identificação (25%)<strong>${sc.identificacao.toFixed(1)}</strong></div>
+        <div class="score-item">Compartilham. (20%)<strong>${sc.compartilhamento.toFixed(1)}</strong></div>
+        <div class="score-item">Fidelidade (15%)<strong>${sc.fidelidade.toFixed(1)}</strong></div>
+        <div class="score-item">Legibilidade (10%)<strong>${sc.legibilidade.toFixed(1)}</strong></div>
+        <div class="score-item">Média Ponderada<strong>★ ${sc.media_ponderada.toFixed(2)}/10</strong></div>
+      `;
+
+      document.getElementById("modalMeta").innerHTML = `
+        <div><strong>Origem:</strong> ${escapeHtml(m.source.origin)}</div>
+        <div><strong>Fonte original:</strong> <a href="${escapeHtml(m.source.source_page)}" target="_blank" rel="noopener">${escapeHtml(m.source.source_page)}</a></div>
+        <div><strong>Situação de direitos:</strong> ${escapeHtml(m.rights.label)}</div>
+        <div style="color:var(--muted);">${escapeHtml(m.rights.note)}</div>
+      `;
+
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("modalBackdrop").classList.remove("open");
+      activeModalIndex = -1;
+    }
+
+    // Event bindings
+    document.getElementById("closeModalBtn").onclick = closeModal;
+    document.getElementById("modalBackdrop").onclick = (e) => {
+      if (e.target.id === "modalBackdrop") closeModal();
+    };
+    document.getElementById("prevMemeBtn").onclick = () => {
+      if (!filteredMemes.length) return;
+      openModal((activeModalIndex - 1 + filteredMemes.length) % filteredMemes.length);
+    };
+    document.getElementById("nextMemeBtn").onclick = () => {
+      if (!filteredMemes.length) return;
+      openModal((activeModalIndex + 1) % filteredMemes.length);
+    };
+    document.addEventListener("keydown", (e) => {
+      if (activeModalIndex < 0) return;
+      if (e.key === "Escape") closeModal();
+      if (e.key === "ArrowLeft") document.getElementById("prevMemeBtn").click();
+      if (e.key === "ArrowRight") document.getElementById("nextMemeBtn").click();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      currentQuery = e.target.value;
+      applyFilters();
+    });
+    document.getElementById("statusSelect").addEventListener("change", (e) => {
+      currentStatus = e.target.value;
+      updateStats();
+      applyFilters();
+    });
+    document.getElementById("rightsSelect").addEventListener("change", (e) => {
+      currentRights = e.target.value;
+      applyFilters();
+    });
+    document.getElementById("sortSelect").addEventListener("change", (e) => {
+      currentSort = e.target.value;
+      applyFilters();
+    });
+    document.getElementById("clearFiltersBtn").onclick = () => {
+      currentCategory = "all";
+      currentStatus = "all";
+      currentRights = "all";
+      currentSort = "id_asc";
+      currentQuery = "";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("statusSelect").value = "all";
+      document.getElementById("rightsSelect").value = "all";
+      document.getElementById("sortSelect").value = "id_asc";
+      buildCategoryPills();
+      updateStats();
+      applyFilters();
+    };
+
+    document.querySelectorAll(".stat-card").forEach((card) => {
+      card.onclick = () => {
+        currentStatus = card.dataset.statusFilter;
+        document.getElementById("statusSelect").value = currentStatus;
+        updateStats();
+        applyFilters();
+      };
+    });
+
+    // Theme toggle
+    function applyTheme(theme) {
+      document.body.classList.toggle("light", theme === "light");
+      document.getElementById("themeToggle").textContent = theme === "light" ? "🌙 Tema Escuro" : "☀️ Tema Claro";
+    }
+    const savedTheme = localStorage.getItem(THEME_KEY) || "dark";
+    applyTheme(savedTheme);
+    document.getElementById("themeToggle").onclick = () => {
+      const next = document.body.classList.contains("light") ? "dark" : "light";
+      localStorage.setItem(THEME_KEY, next);
+      applyTheme(next);
+    };
+
+    // Export / Import evaluations
+    document.getElementById("exportStateBtn").onclick = () => {
+      const blob = new Blob([JSON.stringify(userState, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "reisdasjoias_avaliacoes_memes.json";
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("Avaliações exportadas com sucesso!");
+    };
+    document.getElementById("importStateBtn").onclick = () => document.getElementById("importFileInput").click();
+    document.getElementById("importFileInput").onchange = (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          userState = parsed;
+          saveState();
+          applyFilters();
+          showToast("Avaliações importadas com sucesso!");
+        } catch {
+          showToast("Arquivo JSON inválido.", true);
+        }
+      };
+      reader.readAsText(file);
+    };
+
+    // Bootstrap (offline-first via window.MEMES_DATA, fallback to fetch)
+    async function init() {
+      if (Array.isArray(window.MEMES_DATA)) {
+        allMemes = window.MEMES_DATA;
+      } else {
+        try {
+          const res = await fetch("memes.json");
+          allMemes = await res.json();
+        } catch {
+          showToast("Erro ao carregar memes_data.js / memes.json.", true);
+        }
+      }
+      buildCategoryPills();
+      updateStats();
+      applyFilters();
+    }
+    init();
+  </script>
+</body>
+</html>

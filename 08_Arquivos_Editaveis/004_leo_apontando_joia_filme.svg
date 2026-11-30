@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1321" viewBox="0 0 1080 1321">
+  <rect width="1080" height="1321" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_004_leo_pointing.jpg" x="0" y="217" width="1080" height="1104" preserveAspectRatio="none"/>
+  </g>
+  <g id="Cabecalho_Branco">
+    <rect x="0" y="0" width="1080" height="217" fill="#FFFFFF"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="46" y="93" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#111111">
+      <tspan x="46" dy="0">Todo ourives quando aparece uma joia em filme</tspan>
+      <tspan x="46" dy="70">ou novela e ele já pausa pra analisar a cravação.</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/06_selo_meme_escuro.png" x="861" y="12" width="193" height="34"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="786" viewBox="0 0 1080 786">
+  <rect width="1080" height="786" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_050_tuxedo_pooh.png" x="0" y="0" width="1080" height="786" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="755" y="134" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#111111">
+      <tspan x="755" dy="0">Remendar a haste dos</tspan>
+      <tspan x="755" dy="74">óculos com fita isolante</tspan>
+      <tspan x="755" dy="74">e supercola</tspan>
+    </text>
+    <text id="texto_2" x="755" y="519" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#111111">
+      <tspan x="755" dy="0">Trazer na oficina para</tspan>
+      <tspan x="755" dy="74">soldar, ajustar e deixar</tspan>
+      <tspan x="755" dy="74">novo de novo</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/06_selo_meme_escuro.png" x="873" y="738" width="193" height="34"/>
+  </g>
+</svg>

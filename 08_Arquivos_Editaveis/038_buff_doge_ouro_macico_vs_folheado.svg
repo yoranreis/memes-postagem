@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="830" viewBox="0 0 1080 830">
+  <rect width="1080" height="830" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_038_buff_doge_cheems.png" x="0" y="0" width="1080" height="830" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="280" y="86" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#111111">
+      <tspan x="280" dy="0">Ouro 18K Maciço</tspan>
+    </text>
+    <text id="texto_2" x="809" y="85" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" fill="#111111">
+      <tspan x="809" dy="0">Folheado de R$ 29</tspan>
+    </text>
+    <text id="texto_3" x="280" y="651" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#111111">
+      <tspan x="280" dy="0">Passa de geração em</tspan>
+      <tspan x="280" dy="55">geração, aceita polimento e</tspan>
+      <tspan x="280" dy="55">nunca perde o valor.</tspan>
+    </text>
+    <text id="texto_4" x="804" y="651" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#111111">
+      <tspan x="804" dy="0">“Ai, entrei no chuveiro uma</tspan>
+      <tspan x="804" dy="55">vez e deixei seu dedo</tspan>
+      <tspan x="804" dy="55">verde.”</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/06_selo_meme_escuro.png" x="873" y="782" width="193" height="34"/>
+  </g>
+</svg>

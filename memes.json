@@ -1,0 +1,2652 @@
+[
+  {
+    "id": "001",
+    "slug": "ben_affleck_pedra_cravacao",
+    "filename": "001_ben_affleck_pedra_cravacao.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Ben Affleck Cansado (Sad Affleck)",
+    "template_key": "ben_affleck",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x818",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_001_ben_affleck.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/001_ben_affleck_pedra_cravacao.png",
+      "feed_quadrado": "03_Feed_Quadrado/001_ben_affleck_pedra_cravacao.png",
+      "feed_vertical": "04_Feed_Vertical/001_ben_affleck_pedra_cravacao.png",
+      "stories": "05_Stories/001_ben_affleck_pedra_cravacao.png",
+      "legenda": "06_Legendas/001_ben_affleck_pedra_cravacao.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/001_ben_affleck_pedra_cravacao.png",
+      "editavel_svg": "08_Arquivos_Editaveis/001_ben_affleck_pedra_cravacao.svg"
+    },
+    "meme_text": "Quando a pedra de 1 mm escapa da pinça e some no chão depois de 40 minutos tentando cravar.",
+    "caption": "Nessa hora a oficina inteira fica em silêncio absoluto e ninguém pode mexer o pé.\n\nSó quem trabalha na bancada sabe o valor de uma lanterna apontada pro chão.\n\n#ourivesaria #ourives #bancada #joalheriaartesanal #cravacao",
+    "source": {
+      "image_url": "https://i.imgflip.com/1uri6h.jpg",
+      "source_page": "https://imgflip.com/memetemplate/112137929/Ben-Affleck-Sad",
+      "origin": "Fotografia de paparazzi / entrevista de imprensa (Ben Affleck, 2016) — via Imgflip"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Fotografia de celebridade sob direitos autorais e direito de imagem. Referência editorial pendente de revisão jurídica para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 990,
+      "original_height": 551,
+      "sharpness_laplacian": 710.6,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.6,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.45
+    }
+  },
+  {
+    "id": "002",
+    "slug": "michael_scott_polimento_solda",
+    "filename": "002_michael_scott_polimento_solda.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Michael Scott (No God Please No)",
+    "template_key": "michael_scott",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x825",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_002_michael_scott.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/002_michael_scott_polimento_solda.png",
+      "feed_quadrado": "03_Feed_Quadrado/002_michael_scott_polimento_solda.png",
+      "feed_vertical": "04_Feed_Vertical/002_michael_scott_polimento_solda.png",
+      "stories": "05_Stories/002_michael_scott_polimento_solda.png",
+      "legenda": "06_Legendas/002_michael_scott_polimento_solda.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/002_michael_scott_polimento_solda.png",
+      "editavel_svg": "08_Arquivos_Editaveis/002_michael_scott_polimento_solda.svg"
+    },
+    "meme_text": "Quando termino de dar o polimento espelhado na joia e percebo que esqueci de fazer uma solda.",
+    "caption": "Lá vai tudo pro fogo, pro ácido e pra politriz de novo.\n\nTodo ourives já passou por esse teste de paciência.\n\n#ourives #joalheria #polimento #oficinadejoias #rotinadeourives",
+    "source": {
+      "image_url": "https://api.memegen.link/images/michael-scott.jpg",
+      "source_page": "https://knowyourmeme.com/memes/no-god-please-no",
+      "origin": "Frame da série The Office (NBC / Universal Television, 2008) — via Memegen.link"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra audiovisual protegida por direitos autorais (NBCUniversal) e imagem de ator (Steve Carell). Pendente de revisão para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 1066,
+      "original_height": 600,
+      "sharpness_laplacian": 13.8,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.5,
+      "identificacao": 9.7,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.52
+    }
+  },
+  {
+    "id": "003",
+    "slug": "this_is_fine_natal_oficina",
+    "filename": "003_this_is_fine_natal_oficina.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "This Is Fine",
+    "template_key": "this_is_fine",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1337",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_003_this_is_fine.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/003_this_is_fine_natal_oficina.png",
+      "feed_quadrado": "03_Feed_Quadrado/003_this_is_fine_natal_oficina.png",
+      "feed_vertical": "04_Feed_Vertical/003_this_is_fine_natal_oficina.png",
+      "stories": "05_Stories/003_this_is_fine_natal_oficina.png",
+      "legenda": "06_Legendas/003_this_is_fine_natal_oficina.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/003_this_is_fine_natal_oficina.png",
+      "editavel_svg": "08_Arquivos_Editaveis/003_this_is_fine_natal_oficina.svg"
+    },
+    "meme_text": "Eu em dezembro, com 47 serviços para entregar antes do Natal, aceitando mais uma encomenda “rapidinho”.",
+    "caption": "Aquele café frio do lado do maçarico e a fé de que vai dar tempo de entregar tudo brilhando.\n\nDezembro na oficina não é para amadores.\n\n#ourivesaria #natal #oficinadejoias #joiasartesanais #bastidores",
+    "source": {
+      "image_url": "https://api.memegen.link/images/fine.jpg",
+      "source_page": "https://knowyourmeme.com/memes/this-is-fine",
+      "origin": "Tirinha 'On Fire' da webcomic Gunshow, de K.C. Green (2013) — via Memegen.link"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Ilustração autoral protegida por copyright de K.C. Green. Pendente de licenciamento para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 617,
+      "original_height": 600,
+      "sharpness_laplacian": 1523.3,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.5,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.43
+    }
+  },
+  {
+    "id": "004",
+    "slug": "leo_apontando_joia_filme",
+    "filename": "004_leo_apontando_joia_filme.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Leonardo DiCaprio Apontando para a TV",
+    "template_key": "leo_pointing",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1321",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_004_leo_pointing.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/004_leo_apontando_joia_filme.png",
+      "feed_quadrado": "03_Feed_Quadrado/004_leo_apontando_joia_filme.png",
+      "feed_vertical": "04_Feed_Vertical/004_leo_apontando_joia_filme.png",
+      "stories": "05_Stories/004_leo_apontando_joia_filme.png",
+      "legenda": "06_Legendas/004_leo_apontando_joia_filme.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/004_leo_apontando_joia_filme.png",
+      "editavel_svg": "08_Arquivos_Editaveis/004_leo_apontando_joia_filme.svg"
+    },
+    "meme_text": "Todo ourives quando aparece uma joia em filme ou novela e ele já pausa pra analisar a cravação.",
+    "caption": "Deformação profissional que chama, né?\n\nNão dá pra assistir nada em paz sem reparar no fecho, no brilho e no acabamento.\n\n#ourives #joalheria #joias #curiosidades #bastidores",
+    "source": {
+      "image_url": "https://i.imgflip.com/4ab5cg.jpg",
+      "source_page": "https://imgflip.com/memetemplate/259181008/Leonardo-Dicaprio-Pointing",
+      "origin": "Frame do filme Once Upon a Time in Hollywood (Sony Pictures, 2019) — via Imgflip"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra cinematográfica protegida por direitos autorais (Sony Pictures) e direito de imagem (Leonardo DiCaprio). Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 1067,
+      "original_height": 1091,
+      "sharpness_laplacian": 10.5,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.4,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.24
+    }
+  },
+  {
+    "id": "005",
+    "slug": "leo_brindando_fundicao_perfeita",
+    "filename": "005_leo_brindando_fundicao_perfeita.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Leonardo DiCaprio Brindando (Great Gatsby)",
+    "template_key": "leo_cheers",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x937",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_005_leo_cheers.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/005_leo_brindando_fundicao_perfeita.png",
+      "feed_quadrado": "03_Feed_Quadrado/005_leo_brindando_fundicao_perfeita.png",
+      "feed_vertical": "04_Feed_Vertical/005_leo_brindando_fundicao_perfeita.png",
+      "stories": "05_Stories/005_leo_brindando_fundicao_perfeita.png",
+      "legenda": "06_Legendas/005_leo_brindando_fundicao_perfeita.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/005_leo_brindando_fundicao_perfeita.png",
+      "editavel_svg": "08_Arquivos_Editaveis/005_leo_brindando_fundicao_perfeita.svg"
+    },
+    "meme_text": "Quando a fundição sai lisinha, perfeita e sem uma única porosidade logo de primeira.",
+    "caption": "Dá até vontade de emoldurar a peça antes mesmo de ir pra lima.\n\nQuem trabalha com fundição sabe que esse momento merece comemoração.\n\n#fundicao #ourivesaria #ouro18k #joalheriaartesanal #ourives",
+    "source": {
+      "image_url": "https://i.imgflip.com/39t1o.jpg",
+      "source_page": "https://imgflip.com/memetemplate/5496396/Leonardo-Dicaprio-Cheers",
+      "origin": "Frame do filme The Great Gatsby (Warner Bros., 2013) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra cinematográfica protegida por direitos autorais (Warner Bros.) e direito de imagem. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 600,
+      "original_height": 400,
+      "sharpness_laplacian": 72.9,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 8.9,
+      "identificacao": 9.3,
+      "compartilhamento": 8.8,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.14
+    }
+  },
+  {
+    "id": "006",
+    "slug": "panik_kalm_anel_politriz",
+    "filename": "006_panik_kalm_anel_politriz.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Panik Kalm Panik (Meme Man)",
+    "template_key": "panik_kalm_panik",
+    "style": "boxes",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1487",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_006_panik_kalm_panik.png",
+      "edited": "02_Memes_Editados/Ourivesaria/006_panik_kalm_anel_politriz.png",
+      "feed_quadrado": "03_Feed_Quadrado/006_panik_kalm_anel_politriz.png",
+      "feed_vertical": "04_Feed_Vertical/006_panik_kalm_anel_politriz.png",
+      "stories": "05_Stories/006_panik_kalm_anel_politriz.png",
+      "legenda": "06_Legendas/006_panik_kalm_anel_politriz.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/006_panik_kalm_anel_politriz.png",
+      "editavel_svg": "08_Arquivos_Editaveis/006_panik_kalm_anel_politriz.svg"
+    },
+    "meme_text": "O anel do cliente escapou e voou da politriz | Achei ele inteiro atrás da máquina | Faltou uma pedrinha na lateral",
+    "caption": "A montanha-russa emocional de três segundos que todo ourives conhece bem.\n\nO importante é que no final tudo se acha e fica impecável.\n\n#ourives #politriz #oficinadejoias #ourivesaria #joalheria",
+    "source": {
+      "image_url": "https://i.imgflip.com/3qqcim.png",
+      "source_page": "https://knowyourmeme.com/memes/panik-kalm-panik",
+      "origin": "Template comunitário de internet derivado de Meme Man (Special Meme Fresh, 2014/2020) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Arte digital de origem comunitária sem licença comercial explícita formalizada. Pendente de revisão editorial/jurídica."
+    },
+    "quality_check": {
+      "original_width": 640,
+      "original_height": 881,
+      "sharpness_laplacian": 456.2,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.4,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.4,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.32
+    }
+  },
+  {
+    "id": "007",
+    "slug": "harold_unha_preta_polimento",
+    "filename": "007_harold_unha_preta_polimento.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Hide the Pain Harold",
+    "template_key": "hide_the_pain_harold",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x1007",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_007_hide_the_pain_harold.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/007_harold_unha_preta_polimento.png",
+      "feed_quadrado": "03_Feed_Quadrado/007_harold_unha_preta_polimento.png",
+      "feed_vertical": "04_Feed_Vertical/007_harold_unha_preta_polimento.png",
+      "stories": "05_Stories/007_harold_unha_preta_polimento.png",
+      "legenda": "06_Legendas/007_harold_unha_preta_polimento.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/007_harold_unha_preta_polimento.png",
+      "editavel_svg": "08_Arquivos_Editaveis/007_harold_unha_preta_polimento.svg"
+    },
+    "meme_text": "Eu sorrindo depois de lavar a mão pela 5ª vez no dia e continuar com a unha preta de massa de polir.",
+    "caption": "Escovinha, sabão neutro, desengraxante… e a marca oficial da profissão continua firme lá.\n\nSinal de oficina trabalhando a todo vapor.\n\n#ourives #ourivesaria #polimento #joalheriaartesanal #diadia",
+    "source": {
+      "image_url": "https://api.memegen.link/images/harold.jpg",
+      "source_page": "https://knowyourmeme.com/memes/hide-the-pain-harold",
+      "origin": "Banco de imagens stock (modelo András Arató / DreamsTime) — via Memegen.link"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Fotografia stock com direitos autorais e de imagem licenciáveis (modelo András Arató). Necessita aquisição de licença stock para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 900,
+      "original_height": 600,
+      "sharpness_laplacian": 200.2,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.5,
+      "compartilhamento": 9.0,
+      "fidelidade": 9.4,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.27
+    }
+  },
+  {
+    "id": "008",
+    "slug": "wojak_mascara_desembolar_corrente",
+    "filename": "008_wojak_mascara_desembolar_corrente.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Wojak Máscara (Crying Behind Mask)",
+    "template_key": "wojak_mask",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x1200",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_008_wojak_mask.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/008_wojak_mascara_desembolar_corrente.png",
+      "feed_quadrado": "03_Feed_Quadrado/008_wojak_mascara_desembolar_corrente.png",
+      "feed_vertical": "04_Feed_Vertical/008_wojak_mascara_desembolar_corrente.png",
+      "stories": "05_Stories/008_wojak_mascara_desembolar_corrente.png",
+      "legenda": "06_Legendas/008_wojak_mascara_desembolar_corrente.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/008_wojak_mascara_desembolar_corrente.png",
+      "editavel_svg": "08_Arquivos_Editaveis/008_wojak_mascara_desembolar_corrente.svg"
+    },
+    "meme_text": "Eu dizendo “pode deixar que a gente desembola sua corrente fininha!” enquanto encaro 14 nós cegos com duas agulhas.",
+    "caption": "Paciência de monge, lupa no olho e meia hora de cirurgia delicada até ela sair lisinha de novo.\n\nQuem nunca guardou uma corrente embolada que atire a primeira pedra.\n\n#corrente #joias #ourivesaria #consertodejoias #prata925",
+    "source": {
+      "image_url": "https://i.imgflip.com/2423p0.jpg",
+      "source_page": "https://imgflip.com/memetemplate/127748916/Wojak-mask",
+      "origin": "Ilustração comunitária de internet (Wojak / Feels Guy, 2009–2018) — via Imgflip"
+    },
+    "rights": {
+      "status": "uso_comunitario_atencao",
+      "label": "Meme comunitário sem titular formal — Revisão recomendada",
+      "note": "Personagem comunitário de autoria anônima (Krautchan/4chan), amplamente utilizado sem titular comercial conhecido; recomenda-se revisão básica de marca."
+    },
+    "quality_check": {
+      "original_width": 601,
+      "original_height": 508,
+      "sharpness_laplacian": 2442.2,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.5,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.3,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.34
+    }
+  },
+  {
+    "id": "009",
+    "slug": "monkey_puppet_serrinha_quebrando",
+    "filename": "009_monkey_puppet_serrinha_quebrando.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Monkey Puppet (Awkward Look)",
+    "template_key": "monkey_puppet",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x899",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_009_monkey_puppet.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/009_monkey_puppet_serrinha_quebrando.png",
+      "feed_quadrado": "03_Feed_Quadrado/009_monkey_puppet_serrinha_quebrando.png",
+      "feed_vertical": "04_Feed_Vertical/009_monkey_puppet_serrinha_quebrando.png",
+      "stories": "05_Stories/009_monkey_puppet_serrinha_quebrando.png",
+      "legenda": "06_Legendas/009_monkey_puppet_serrinha_quebrando.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/009_monkey_puppet_serrinha_quebrando.png",
+      "editavel_svg": "08_Arquivos_Editaveis/009_monkey_puppet_serrinha_quebrando.svg"
+    },
+    "meme_text": "O ourives disfarçando quando a serrinha estoura pela 4ª vez seguida no mesmo corte reto.",
+    "caption": "A culpa nunca é da nossa mão, sempre é do lote da serrinha. Combinado?\n\nAcontece nas melhores oficinas.\n\n#ourives #ourivesaria #bancada #ferramentas #joalheriaartesanal",
+    "source": {
+      "image_url": "https://i.imgflip.com/2gnnjh.jpg",
+      "source_page": "https://imgflip.com/memetemplate/148909805/Monkey-Puppet",
+      "origin": "Frame do programa infantil japonês Ōkiku Naru Ko (NHK, 1959–1988) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Programa televisivo protegido por direitos autorais (NHK). Pendente de revisão para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 923,
+      "original_height": 768,
+      "sharpness_laplacian": 15.4,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 8.9,
+      "identificacao": 9.4,
+      "compartilhamento": 8.8,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.15
+    }
+  },
+  {
+    "id": "010",
+    "slug": "absolute_cinema_lupa_sem_risco",
+    "filename": "010_absolute_cinema_lupa_sem_risco.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Absolute Cinema (Martin Scorsese)",
+    "template_key": "absolute_cinema",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1124",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_010_absolute_cinema.png",
+      "edited": "02_Memes_Editados/Ourivesaria/010_absolute_cinema_lupa_sem_risco.png",
+      "feed_quadrado": "03_Feed_Quadrado/010_absolute_cinema_lupa_sem_risco.png",
+      "feed_vertical": "04_Feed_Vertical/010_absolute_cinema_lupa_sem_risco.png",
+      "stories": "05_Stories/010_absolute_cinema_lupa_sem_risco.png",
+      "legenda": "06_Legendas/010_absolute_cinema_lupa_sem_risco.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/010_absolute_cinema_lupa_sem_risco.png",
+      "editavel_svg": "08_Arquivos_Editaveis/010_absolute_cinema_lupa_sem_risco.svg"
+    },
+    "meme_text": "Quando você confere a joia na lupa 10x depois do acabamento final e ela está literalmente sem um único risco. | ACABAMENTO ABSOLUTO",
+    "caption": "Não existe paz maior na oficina do que ver aquele brilho espelhado perfeito sob a luz da bancada.\n\nCada detalhe faz diferença.\n\n#joalheriaartesanal #acabamento #ourivesaria #ouro18k #joias",
+    "source": {
+      "image_url": "https://i.imgflip.com/8d317n.png",
+      "source_page": "https://imgflip.com/memetemplate/505705955/Absolute-Cinema",
+      "origin": "Fotografia editorial do The New York Times (Martin Scorsese, 2020) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Fotografia editorial com copyright e direito de imagem de Martin Scorsese. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 936,
+      "original_height": 725,
+      "sharpness_laplacian": 813.8,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.1,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.4,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.16
+    }
+  },
+  {
+    "id": "011",
+    "slug": "bike_fall_lixadinha_extra",
+    "filename": "011_bike_fall_lixadinha_extra.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Bike Fall (Baton Roue)",
+    "template_key": "bike_fall",
+    "style": "boxes",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1469",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_011_bike_fall.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/011_bike_fall_lixadinha_extra.png",
+      "feed_quadrado": "03_Feed_Quadrado/011_bike_fall_lixadinha_extra.png",
+      "feed_vertical": "04_Feed_Vertical/011_bike_fall_lixadinha_extra.png",
+      "stories": "05_Stories/011_bike_fall_lixadinha_extra.png",
+      "legenda": "06_Legendas/011_bike_fall_lixadinha_extra.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/011_bike_fall_lixadinha_extra.png",
+      "editavel_svg": "08_Arquivos_Editaveis/011_bike_fall_lixadinha_extra.svg"
+    },
+    "meme_text": "“Só mais uma encostadinha na lixa” | *Comeu metade da garra da pedra* | Por que eu não parei quando já estava pronto?!",
+    "caption": "O famoso “inimigo do bom é o ótimo” versão bancada de ourives.\n\nMais alguém já quis dar aquele último retoque que custou mais meia hora?\n\n#ourives #ourivesaria #bancada #joalheria #humor",
+    "source": {
+      "image_url": "https://i.imgflip.com/1b42wl.jpg",
+      "source_page": "https://imgflip.com/memetemplate/79132341/Bike-Fall",
+      "origin": "Tirinha de autoria do ilustrador francês Corentin Penloup (2011) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Tirinha autoral protegida por direitos autorais. Pendente de autorização do autor para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 500,
+      "original_height": 680,
+      "sharpness_laplacian": 2345.4,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.4,
+      "compartilhamento": 9.0,
+      "fidelidade": 9.4,
+      "legibilidade": 9.3,
+      "media_ponderada": 9.25
+    }
+  },
+  {
+    "id": "012",
+    "slug": "clown_makeup_bancada_organizada",
+    "filename": "012_clown_makeup_bancada_organizada.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Clown Applying Makeup",
+    "template_key": "clown_makeup",
+    "style": "boxes",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1149",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_012_clown_makeup.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/012_clown_makeup_bancada_organizada.png",
+      "feed_quadrado": "03_Feed_Quadrado/012_clown_makeup_bancada_organizada.png",
+      "feed_vertical": "04_Feed_Vertical/012_clown_makeup_bancada_organizada.png",
+      "stories": "05_Stories/012_clown_makeup_bancada_organizada.png",
+      "legenda": "06_Legendas/012_clown_makeup_bancada_organizada.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/012_clown_makeup_bancada_organizada.png",
+      "editavel_svg": "08_Arquivos_Editaveis/012_clown_makeup_bancada_organizada.svg"
+    },
+    "meme_text": "Hoje vou trabalhar com a bancada impecável | Só vou deixar essa lima aqui do lado rapidinho | Só mais essa pinça, a lupa e o maçarico | Não acho nem o anel que estava na minha mão há 10 segundos",
+    "caption": "Dizem que bancada arrumada demais é sinal de oficina parada — a gente só leva essa teoria muito a sério.\n\nSe identificou?\n\n#ourivesaria #oficina #bancadadeourives #joalheria #rotina",
+    "source": {
+      "image_url": "https://i.imgflip.com/38el31.jpg",
+      "source_page": "https://imgflip.com/memetemplate/195515965/Clown-Applying-Makeup",
+      "origin": "Série de fotografias stock de palhaço se maquiando (2019) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Fotografias de banco de imagens sob direitos autorais. Pendente de licenciamento stock para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 750,
+      "original_height": 798,
+      "sharpness_laplacian": 37.3,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.6,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.46
+    }
+  },
+  {
+    "id": "013",
+    "slug": "two_guys_bus_lixando_vs_entregando",
+    "filename": "013_two_guys_bus_lixando_vs_entregando.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Two Guys on a Bus",
+    "template_key": "two_guys_bus",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x957",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_013_two_guys_bus.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/013_two_guys_bus_lixando_vs_entregando.png",
+      "feed_quadrado": "03_Feed_Quadrado/013_two_guys_bus_lixando_vs_entregando.png",
+      "feed_vertical": "04_Feed_Vertical/013_two_guys_bus_lixando_vs_entregando.png",
+      "stories": "05_Stories/013_two_guys_bus_lixando_vs_entregando.png",
+      "legenda": "06_Legendas/013_two_guys_bus_lixando_vs_entregando.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/013_two_guys_bus_lixando_vs_entregando.png",
+      "editavel_svg": "08_Arquivos_Editaveis/013_two_guys_bus_lixando_vs_entregando.svg"
+    },
+    "meme_text": "Lixando, soldando e comendo poeira de prata às 18h | Vendo o brilho no olho do cliente na hora de entregar a joia pronta",
+    "caption": "Cada risco removido, cada solda ajustada e cada hora na bancada compensam naquele segundo em que a caixinha se abre.\n\nDesde 1986 vivendo isso todos os dias.\n\n#ourivesaria #joalheriaartesanal #joias #oficinapropria #reisdasjoias",
+    "source": {
+      "image_url": "https://i.imgflip.com/5v6gwj.jpg",
+      "source_page": "https://imgflip.com/memetemplate/354700819/Two-guys-on-a-bus",
+      "origin": "Cartum do ilustrador brasileiro Genildo Ronchi (2013) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra autoral do cartunista brasileiro Genildo Ronchi. Pendente de autorização para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 762,
+      "original_height": 675,
+      "sharpness_laplacian": 355.0,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 8.7,
+      "identificacao": 9.3,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.13
+    }
+  },
+  {
+    "id": "014",
+    "slug": "seu_madruga_corrente_oca_solda",
+    "filename": "014_seu_madruga_corrente_oca_solda.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Seu Madruga (Chaves)",
+    "template_key": "seu_madruga",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x1111",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_014_seu_madruga.png",
+      "edited": "02_Memes_Editados/Ourivesaria/014_seu_madruga_corrente_oca_solda.png",
+      "feed_quadrado": "03_Feed_Quadrado/014_seu_madruga_corrente_oca_solda.png",
+      "feed_vertical": "04_Feed_Vertical/014_seu_madruga_corrente_oca_solda.png",
+      "stories": "05_Stories/014_seu_madruga_corrente_oca_solda.png",
+      "legenda": "06_Legendas/014_seu_madruga_corrente_oca_solda.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/014_seu_madruga_corrente_oca_solda.png",
+      "editavel_svg": "08_Arquivos_Editaveis/014_seu_madruga_corrente_oca_solda.svg"
+    },
+    "meme_text": "NÃO EXISTE TRABALHO RUIM. | O RUIM É SOLDAR CORRENTE OCA QUE DERRETE SÓ DE OLHAR PRO MAÇARICO.",
+    "caption": "Quem já soldou elo fininho de corrente oca sabe que a gente até prende a respiração pra chama não passar do ponto.\n\nSabedoria de bancada com selo Seu Madruga.\n\n#seumadruga #ourivesaria #solda #consertodejoias #ourives",
+    "source": {
+      "image_url": "https://i.imgflip.com/3siq49.png",
+      "source_page": "https://imgflip.com/memetemplate/229301433/Seu-Madruga",
+      "origin": "Frame da série El Chavo del Ocho (Televisa / Grupo Chespirito) — via Imgflip"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Personagem e obra audiovisual protegidos por direitos autorais (Grupo Chespirito / Televisa) e direito de imagem (Ramón Valdés). Pendente de revisão."
+    },
+    "quality_check": {
+      "original_width": 700,
+      "original_height": 720,
+      "sharpness_laplacian": 13.7,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.5,
+      "identificacao": 9.5,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.5
+    }
+  },
+  {
+    "id": "015",
+    "slug": "disaster_girl_cisco_foto_joia",
+    "filename": "015_disaster_girl_cisco_foto_joia.png",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_name": "Disaster Girl",
+    "template_key": "disaster_girl",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x1097",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_015_disaster_girl.jpg",
+      "edited": "02_Memes_Editados/Ourivesaria/015_disaster_girl_cisco_foto_joia.png",
+      "feed_quadrado": "03_Feed_Quadrado/015_disaster_girl_cisco_foto_joia.png",
+      "feed_vertical": "04_Feed_Vertical/015_disaster_girl_cisco_foto_joia.png",
+      "stories": "05_Stories/015_disaster_girl_cisco_foto_joia.png",
+      "legenda": "06_Legendas/015_disaster_girl_cisco_foto_joia.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/015_disaster_girl_cisco_foto_joia.png",
+      "editavel_svg": "08_Arquivos_Editaveis/015_disaster_girl_cisco_foto_joia.svg"
+    },
+    "meme_text": "Aquele único fiapo de algodão invisível a olho nu que decide aparecer em 4K na foto final da joia recém-polida.",
+    "caption": "Você limpa com flanela, limpa com álcool, limpa com reza… e no zoom da câmera ele está lá sorrindo.\n\nTodo mundo que fotografa joia sofre disso.\n\n#fotografiadejoias #joalheria #polimento #bastidores #joias",
+    "source": {
+      "image_url": "https://i.imgflip.com/23ls.jpg",
+      "source_page": "https://imgflip.com/memetemplate/97984/Disaster-Girl",
+      "origin": "Fotografia de Dave Roth retratando Zoë Roth (2005) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Fotografia autoral protegida por copyright (família Roth). Pendente de licenciamento comercial."
+    },
+    "quality_check": {
+      "original_width": 500,
+      "original_height": 375,
+      "sharpness_laplacian": 448.8,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.3,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.4,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.22
+    }
+  },
+  {
+    "id": "016",
+    "slug": "nazare_numeracao_alianca_foto",
+    "filename": "016_nazare_numeracao_alianca_foto.png",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_name": "Nazaré Confusa (Math Lady)",
+    "template_key": "nazare_confusa",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x993",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_016_nazare_confusa.jpg",
+      "edited": "02_Memes_Editados/Relacionamentos/016_nazare_numeracao_alianca_foto.png",
+      "feed_quadrado": "03_Feed_Quadrado/016_nazare_numeracao_alianca_foto.png",
+      "feed_vertical": "04_Feed_Vertical/016_nazare_numeracao_alianca_foto.png",
+      "stories": "05_Stories/016_nazare_numeracao_alianca_foto.png",
+      "legenda": "06_Legendas/016_nazare_numeracao_alianca_foto.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/016_nazare_numeracao_alianca_foto.png",
+      "editavel_svg": "08_Arquivos_Editaveis/016_nazare_numeracao_alianca_foto.svg"
+    },
+    "meme_text": "O cliente tentando descobrir a numeração da aliança da namorada através de uma foto da mão dela segurando um copo.",
+    "caption": "“A mão dela é parecida com a da moça do caixa, pode fazer nesse tamanho?”\n\nDica de ouro: pega um anel que ela já usa e traz aqui que a gente mede certinho no segredo.\n\n#aliancas #namoro #casamento #joalheria #humor",
+    "source": {
+      "image_url": "https://i.imgflip.com/1c81c1.jpg",
+      "source_page": "https://imgflip.com/memetemplate/80996545/Math-ladylConfused-lady",
+      "origin": "Frame da telenovela Senhora do Destino (TV Globo, 2004, atriz Renata Sorrah) — via Imgflip"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra televisiva protegida por direitos autorais (TV Globo) e direito de imagem (Renata Sorrah). Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 681,
+      "original_height": 445,
+      "sharpness_laplacian": 200.1,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.6,
+      "identificacao": 9.8,
+      "compartilhamento": 9.7,
+      "fidelidade": 9.7,
+      "legibilidade": 9.7,
+      "media_ponderada": 9.7
+    }
+  },
+  {
+    "id": "017",
+    "slug": "anakin_padme_passei_joalheria",
+    "filename": "017_anakin_padme_passei_joalheria.png",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_name": "Anakin e Padmé (4 Painéis)",
+    "template_key": "anakin_padme",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x1080",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_017_anakin_padme.png",
+      "edited": "02_Memes_Editados/Relacionamentos/017_anakin_padme_passei_joalheria.png",
+      "feed_quadrado": "03_Feed_Quadrado/017_anakin_padme_passei_joalheria.png",
+      "feed_vertical": "04_Feed_Vertical/017_anakin_padme_passei_joalheria.png",
+      "stories": "05_Stories/017_anakin_padme_passei_joalheria.png",
+      "legenda": "06_Legendas/017_anakin_padme_passei_joalheria.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/017_anakin_padme_passei_joalheria.png",
+      "editavel_svg": "08_Arquivos_Editaveis/017_anakin_padme_passei_joalheria.svg"
+    },
+    "meme_text": "Amor, passei na frente da joalheria hoje e lembrei de você. | E você comprou nossa aliança, né? | Você comprou, né?!",
+    "caption": "Aquele silêncio constrangedor que já diz absolutamente tudo.\n\nManda pra pessoa que precisa entender o recado sem precisar desenhar.\n\n#aliancas #relacionamento #namoro #casal #memesbr",
+    "source": {
+      "image_url": "https://i.imgflip.com/5c7lwq.png",
+      "source_page": "https://imgflip.com/memetemplate/322841258/Anakin-Padme-4-Panel",
+      "origin": "Frames do filme Star Wars: Episode II (Lucasfilm / Disney, 2002) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra cinematográfica protegida por direitos autorais (Lucasfilm/Disney) e imagem dos atores. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 768,
+      "original_height": 768,
+      "sharpness_laplacian": 196.0,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.6,
+      "compartilhamento": 9.6,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.53
+    }
+  },
+  {
+    "id": "018",
+    "slug": "pensando_em_outra_aro_alianca",
+    "filename": "018_pensando_em_outra_aro_alianca.png",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_name": "I Bet He's Thinking About Other Women",
+    "template_key": "thinking_other_women",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x607",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_018_thinking_other_women.jpg",
+      "edited": "02_Memes_Editados/Relacionamentos/018_pensando_em_outra_aro_alianca.png",
+      "feed_quadrado": "03_Feed_Quadrado/018_pensando_em_outra_aro_alianca.png",
+      "feed_vertical": "04_Feed_Vertical/018_pensando_em_outra_aro_alianca.png",
+      "stories": "05_Stories/018_pensando_em_outra_aro_alianca.png",
+      "legenda": "06_Legendas/018_pensando_em_outra_aro_alianca.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/018_pensando_em_outra_aro_alianca.png",
+      "editavel_svg": "08_Arquivos_Editaveis/018_pensando_em_outra_aro_alianca.svg"
+    },
+    "meme_text": "Com certeza ele está pensando em outra… | Será que o dedo dela é aro 15 ou 16? E se eu pedir em casamento e não entrar?!",
+    "caption": "Relaxa que se não servir na hora do pedido, a gente ajusta a numeração na oficina rapidinho.\n\nO mais difícil é só criar coragem mesmo.\n\n#pedidodecasamento #noivado #aliancas #casal #joalheria",
+    "source": {
+      "image_url": "https://i.imgflip.com/1tl71a.jpg",
+      "source_page": "https://imgflip.com/memetemplate/110163934/I-Bet-Hes-Thinking-About-Other-Women",
+      "origin": "Fotografia stock de casal na cama (2017) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Fotografia de banco de imagens com copyright e direitos de modelo. Pendente de licenciamento comercial."
+    },
+    "quality_check": {
+      "original_width": 1654,
+      "original_height": 930,
+      "sharpness_laplacian": 30.9,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.5,
+      "compartilhamento": 9.5,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.46
+    }
+  },
+  {
+    "id": "019",
+    "slug": "uno_draw_25_data_comemorativa",
+    "filename": "019_uno_draw_25_data_comemorativa.png",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_name": "UNO Draw 25 Cards",
+    "template_key": "uno_draw_25",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x1067",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_019_uno_draw_25.jpg",
+      "edited": "02_Memes_Editados/Relacionamentos/019_uno_draw_25_data_comemorativa.png",
+      "feed_quadrado": "03_Feed_Quadrado/019_uno_draw_25_data_comemorativa.png",
+      "feed_vertical": "04_Feed_Vertical/019_uno_draw_25_data_comemorativa.png",
+      "stories": "05_Stories/019_uno_draw_25_data_comemorativa.png",
+      "legenda": "06_Legendas/019_uno_draw_25_data_comemorativa.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/019_uno_draw_25_data_comemorativa.png",
+      "editavel_svg": "08_Arquivos_Editaveis/019_uno_draw_25_data_comemorativa.svg"
+    },
+    "meme_text": "Lembrar da data antes da véspera | Maridos chegando correndo às 17h55",
+    "caption": "A gente salva o casamento de muita gente aos 45 do segundo tempo — e mantém sigilo absoluto.\n\nMarque alguém que sempre deixa pra última hora.\n\n#casamento #datacomemorativa #presente #joias #relacionamento",
+    "source": {
+      "image_url": "https://i.imgflip.com/3lmzyx.jpg",
+      "source_page": "https://imgflip.com/memetemplate/217743513/UNO-Draw-25-Cards",
+      "origin": "Fotografia viral de jogo UNO (marca Mattel) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Fotografia de terceiros contendo marca/produto registrado (UNO/Mattel). Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 500,
+      "original_height": 494,
+      "sharpness_laplacian": 445.6,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.5,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.5,
+      "legibilidade": 9.4,
+      "media_ponderada": 9.38
+    }
+  },
+  {
+    "id": "020",
+    "slug": "bernie_sanders_indireta_alianca",
+    "filename": "020_bernie_sanders_indireta_alianca.png",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_name": "Bernie Sanders Once Again Asking",
+    "template_key": "bernie_sanders",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x802",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_020_bernie_sanders.png",
+      "edited": "02_Memes_Editados/Relacionamentos/020_bernie_sanders_indireta_alianca.png",
+      "feed_quadrado": "03_Feed_Quadrado/020_bernie_sanders_indireta_alianca.png",
+      "feed_vertical": "04_Feed_Vertical/020_bernie_sanders_indireta_alianca.png",
+      "stories": "05_Stories/020_bernie_sanders_indireta_alianca.png",
+      "legenda": "06_Legendas/020_bernie_sanders_indireta_alianca.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/020_bernie_sanders_indireta_alianca.png",
+      "editavel_svg": "08_Arquivos_Editaveis/020_bernie_sanders_indireta_alianca.svg"
+    },
+    "meme_text": "EU MAIS UMA VEZ MANDANDO FOTO DE ALIANÇA “SEM QUERER” PRA VER SE ELE ENTENDE A INDIRETA",
+    "caption": "“Olha amor, apareceu no meu feed por acaso, achei tão bonita…”\n\nO algoritmo trabalha duro, mas às vezes precisa de uma ajudinha.\n\n#aliancas #namoro #indireta #casal #joias",
+    "source": {
+      "image_url": "https://i.imgflip.com/3pdf2w.png",
+      "source_page": "https://imgflip.com/memetemplate/224015000/Bernie-Sanders-Once-Again-Asking",
+      "origin": "Frame de vídeo de campanha de Bernie Sanders (2019) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Imagem de figura pública política e vídeo de campanha. Pendente de revisão de direito de imagem para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 926,
+      "original_height": 688,
+      "sharpness_laplacian": 41.0,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.6,
+      "compartilhamento": 9.6,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.48
+    }
+  },
+  {
+    "id": "021",
+    "slug": "left_exit_12_enrolar_vs_alianca",
+    "filename": "021_left_exit_12_enrolar_vs_alianca.png",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_name": "Left Exit 12 Off Ramp",
+    "template_key": "left_exit_12",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x1030",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_021_left_exit_12.jpg",
+      "edited": "02_Memes_Editados/Relacionamentos/021_left_exit_12_enrolar_vs_alianca.png",
+      "feed_quadrado": "03_Feed_Quadrado/021_left_exit_12_enrolar_vs_alianca.png",
+      "feed_vertical": "04_Feed_Vertical/021_left_exit_12_enrolar_vs_alianca.png",
+      "stories": "05_Stories/021_left_exit_12_enrolar_vs_alianca.png",
+      "legenda": "06_Legendas/021_left_exit_12_enrolar_vs_alianca.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/021_left_exit_12_enrolar_vs_alianca.png",
+      "editavel_svg": "08_Arquivos_Editaveis/021_left_exit_12_enrolar_vs_alianca.svg"
+    },
+    "meme_text": "Continuar no “vamos com calma” | Comprar logo a aliança de ouro 18K | Ele depois de um olhar dela",
+    "caption": "Decisão tomada com a agilidade de quem sabe valorizar a paz no relacionamento.\n\nQuem mais já fez essa curva brusca?\n\n#alianca #ouro18k #casamento #namoro #relacionamento",
+    "source": {
+      "image_url": "https://i.imgflip.com/22bdq6.jpg",
+      "source_page": "https://imgflip.com/memetemplate/124822590/Left-Exit-12-Off-Ramp",
+      "origin": "Frame de vídeo viral de trânsito (YouTube, 2013) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Frame de vídeo de terceiros sem licença comercial explícita. Pendente de revisão."
+    },
+    "quality_check": {
+      "original_width": 804,
+      "original_height": 767,
+      "sharpness_laplacian": 51.3,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 8.9,
+      "identificacao": 9.2,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.4,
+      "legibilidade": 9.3,
+      "media_ponderada": 9.15
+    }
+  },
+  {
+    "id": "022",
+    "slug": "piscina_escolher_modelo_vs_aro",
+    "filename": "022_piscina_escolher_modelo_vs_aro.png",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_name": "Mother Ignoring Kid Drowning in a Pool",
+    "template_key": "mother_drowning",
+    "style": "labels",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1425",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_022_mother_drowning.jpg",
+      "edited": "02_Memes_Editados/Relacionamentos/022_piscina_escolher_modelo_vs_aro.png",
+      "feed_quadrado": "03_Feed_Quadrado/022_piscina_escolher_modelo_vs_aro.png",
+      "feed_vertical": "04_Feed_Vertical/022_piscina_escolher_modelo_vs_aro.png",
+      "stories": "05_Stories/022_piscina_escolher_modelo_vs_aro.png",
+      "legenda": "06_Legendas/022_piscina_escolher_modelo_vs_aro.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/022_piscina_escolher_modelo_vs_aro.png",
+      "editavel_svg": "08_Arquivos_Editaveis/022_piscina_escolher_modelo_vs_aro.svg"
+    },
+    "meme_text": "Escolher o modelo da aliança no Pinterest | Decidir a frase da gravação a laser | Saber o número certo do aro",
+    "caption": "A pasta de referências tem 48 fotos salvas, mas na hora de perguntar o tamanho do dedo ninguém faz ideia.\n\nAcontece todo santo dia no balcão.\n\n#aliancas #gravacaoalaser #noivado #namoro #joalheria",
+    "source": {
+      "image_url": "https://i.imgflip.com/46hhvr.jpg",
+      "source_page": "https://imgflip.com/memetemplate/252758727/Mother-Ignoring-Kid-Drowning-In-A-Pool",
+      "origin": "Fotografia viral de piscina + cena submersa (2019) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Composição de fotografias de terceiros sem licença comercial clara. Pendente de revisão."
+    },
+    "quality_check": {
+      "original_width": 782,
+      "original_height": 1032,
+      "sharpness_laplacian": 283.5,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.4,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.5,
+      "legibilidade": 9.4,
+      "media_ponderada": 9.37
+    }
+  },
+  {
+    "id": "023",
+    "slug": "gretchen_4_anos_chaveiro",
+    "filename": "023_gretchen_4_anos_chaveiro.png",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_name": "Gretchen (Rainha dos Memes)",
+    "template_key": "gretchen",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1481",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_023_gretchen.jpg",
+      "edited": "02_Memes_Editados/Relacionamentos/023_gretchen_4_anos_chaveiro.png",
+      "feed_quadrado": "03_Feed_Quadrado/023_gretchen_4_anos_chaveiro.png",
+      "feed_vertical": "04_Feed_Vertical/023_gretchen_4_anos_chaveiro.png",
+      "stories": "05_Stories/023_gretchen_4_anos_chaveiro.png",
+      "legenda": "06_Legendas/023_gretchen_4_anos_chaveiro.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/023_gretchen_4_anos_chaveiro.png",
+      "editavel_svg": "08_Arquivos_Editaveis/023_gretchen_4_anos_chaveiro.svg"
+    },
+    "meme_text": "A cara dela depois de 4 anos de namoro vendo você entregar uma caixinha… e dentro ser um chaveiro.",
+    "caption": "A regra é clara: caixinha pequena quadrada de veludo gera uma expectativa que não pode ser quebrada.\n\nEvite sustos desnecessários.\n\n#gretchen #namoro #aliancas #presente #humorbrasileiro",
+    "source": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Gretchen_cantora_1.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gretchen_cantora_1.jpg",
+      "origin": "Fotografia da cantora brasileira Gretchen — via Wikimedia Commons (CC BY 3.0)"
+    },
+    "rights": {
+      "status": "cc_pendente_imagem",
+      "label": "Foto CC BY (Wikimedia) — Pendente de revisão de direito de imagem",
+      "note": "Foto sob licença Creative Commons CC BY 3.0 (atribuição obrigatória), porém o uso comercial envolve direito de imagem da personalidade (Art. 20 CC). Revisar antes de impulsionar."
+    },
+    "quality_check": {
+      "original_width": 550,
+      "original_height": 608,
+      "sharpness_laplacian": 265.1,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.4,
+      "compartilhamento": 9.5,
+      "fidelidade": 9.2,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.35
+    }
+  },
+  {
+    "id": "024",
+    "slug": "homem_aranha_casal_combinado_whatsapp",
+    "filename": "024_homem_aranha_casal_combinado_whatsapp.png",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_name": "Homem-Aranha Apontando",
+    "template_key": "spiderman_pointing",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x895",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_024_spiderman_pointing.jpg",
+      "edited": "02_Memes_Editados/Relacionamentos/024_homem_aranha_casal_combinado_whatsapp.png",
+      "feed_quadrado": "03_Feed_Quadrado/024_homem_aranha_casal_combinado_whatsapp.png",
+      "feed_vertical": "04_Feed_Vertical/024_homem_aranha_casal_combinado_whatsapp.png",
+      "stories": "05_Stories/024_homem_aranha_casal_combinado_whatsapp.png",
+      "legenda": "06_Legendas/024_homem_aranha_casal_combinado_whatsapp.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/024_homem_aranha_casal_combinado_whatsapp.png",
+      "editavel_svg": "08_Arquivos_Editaveis/024_homem_aranha_casal_combinado_whatsapp.svg"
+    },
+    "meme_text": "O casal no balcão da joalheria fingindo surpresa como se não tivessem escolhido o mesmo modelo juntos no WhatsApp há 3 meses.",
+    "caption": "“Nossa, que coincidência, gostei exatamente dessa aqui!”\n\nA gente entra na brincadeira e finge que não percebeu.\n\n#aliancas #casal #namoro #joalheria #relacionamento",
+    "source": {
+      "image_url": "https://i.imgflip.com/1tkjq9.jpg",
+      "source_page": "https://imgflip.com/memetemplate/110133729/spiderman-pointing-at-spiderman",
+      "origin": "Frame da série animada Spider-Man (1967, episódio 'Double Identity', Marvel/Disney) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Personagem e animação protegidos por direitos autorais e marca registrada (Marvel/Disney). Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 800,
+      "original_height": 450,
+      "sharpness_laplacian": 65.7,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.3,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.4,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.27
+    }
+  },
+  {
+    "id": "025",
+    "slug": "casimiro_gravar_pra_sempre_2_semanas",
+    "filename": "025_casimiro_gravar_pra_sempre_2_semanas.png",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_name": "Casimiro (Meteu Essa?)",
+    "template_key": "casimiro",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1526",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_025_casimiro.png",
+      "edited": "02_Memes_Editados/Relacionamentos/025_casimiro_gravar_pra_sempre_2_semanas.png",
+      "feed_quadrado": "03_Feed_Quadrado/025_casimiro_gravar_pra_sempre_2_semanas.png",
+      "feed_vertical": "04_Feed_Vertical/025_casimiro_gravar_pra_sempre_2_semanas.png",
+      "stories": "05_Stories/025_casimiro_gravar_pra_sempre_2_semanas.png",
+      "legenda": "06_Legendas/025_casimiro_gravar_pra_sempre_2_semanas.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/025_casimiro_gravar_pra_sempre_2_semanas.png",
+      "editavel_svg": "08_Arquivos_Editaveis/025_casimiro_gravar_pra_sempre_2_semanas.svg"
+    },
+    "meme_text": "Eu olhando o cliente pedir pra gravar “Pra sempre seu” na aliança com 2 semanas de namoro. | METEU ESSA MESMO?",
+    "caption": "A gente grava com todo carinho e torce de verdade pra durar 50 anos.\n\nCoragem a gente admira!\n\n#casimiro #aliancas #gravacaoalaser #namoro #memesbrasil",
+    "source": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Casimiro.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Casimiro.png",
+      "origin": "Fotografia do streamer brasileiro Casimiro Miguel — via Wikimedia Commons (CC BY 3.0)"
+    },
+    "rights": {
+      "status": "cc_pendente_imagem",
+      "label": "Foto CC BY (Wikimedia) — Pendente de revisão de direito de imagem",
+      "note": "Foto sob licença CC BY 3.0 (atribuição obrigatória), porém requer atenção ao direito de imagem de personalidade brasileira para fins publicitários."
+    },
+    "quality_check": {
+      "original_width": 623,
+      "original_height": 715,
+      "sharpness_laplacian": 136.7,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.5,
+      "compartilhamento": 9.6,
+      "fidelidade": 9.1,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.44
+    }
+  },
+  {
+    "id": "026",
+    "slug": "mulher_gato_trocar_pilha_corrente",
+    "filename": "026_mulher_gato_trocar_pilha_corrente.png",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_name": "Mulher Gritando com Gato na Mesa",
+    "template_key": "woman_yelling_cat",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x696",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_026_woman_yelling_cat.jpg",
+      "edited": "02_Memes_Editados/Atendimento/026_mulher_gato_trocar_pilha_corrente.png",
+      "feed_quadrado": "03_Feed_Quadrado/026_mulher_gato_trocar_pilha_corrente.png",
+      "feed_vertical": "04_Feed_Vertical/026_mulher_gato_trocar_pilha_corrente.png",
+      "stories": "05_Stories/026_mulher_gato_trocar_pilha_corrente.png",
+      "legenda": "06_Legendas/026_mulher_gato_trocar_pilha_corrente.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/026_mulher_gato_trocar_pilha_corrente.png",
+      "editavel_svg": "08_Arquivos_Editaveis/026_mulher_gato_trocar_pilha_corrente.svg"
+    },
+    "meme_text": "Eu: “Só entrei pra trocar a pilha do relógio!” | Eu 3 minutos depois apaixonado por uma corrente de ouro 18K:",
+    "caption": "Ninguém entra numa joalheria e consegue olhar apenas pro relógio enquanto espera a pilha.\n\nA vitrine simplesmente chama.\n\n#joalheria #relogio #ouro18k #trocapilha #atendimento",
+    "source": {
+      "image_url": "https://i.imgflip.com/345v97.jpg",
+      "source_page": "https://imgflip.com/memetemplate/188390779/Woman-Yelling-At-Cat",
+      "origin": "Frame de The Real Housewives of Beverly Hills (Bravo) + foto do gato Smudge (@smudge_lord) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Composição envolvendo programa de TV (Bravo/NBCUniversal), direito de imagem e foto autoral do gato Smudge. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 680,
+      "original_height": 438,
+      "sharpness_laplacian": 267.3,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.6,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.49
+    }
+  },
+  {
+    "id": "027",
+    "slug": "pawn_stars_orcamento_ouro_18k",
+    "filename": "027_pawn_stars_orcamento_ouro_18k.png",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_name": "Pawn Stars (O Melhor Que Posso Fazer)",
+    "template_key": "pawn_stars",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x928",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_027_pawn_stars.jpg",
+      "edited": "02_Memes_Editados/Atendimento/027_pawn_stars_orcamento_ouro_18k.png",
+      "feed_quadrado": "03_Feed_Quadrado/027_pawn_stars_orcamento_ouro_18k.png",
+      "feed_vertical": "04_Feed_Vertical/027_pawn_stars_orcamento_ouro_18k.png",
+      "stories": "05_Stories/027_pawn_stars_orcamento_ouro_18k.png",
+      "legenda": "06_Legendas/027_pawn_stars_orcamento_ouro_18k.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/027_pawn_stars_orcamento_ouro_18k.png",
+      "editavel_svg": "08_Arquivos_Editaveis/027_pawn_stars_orcamento_ouro_18k.svg"
+    },
+    "meme_text": "Cliente: “Quero um par de alianças de ouro 18K maciço, 12 gramas, com pedras e gravação a laser.”\nTambém o cliente: “O melhor que eu posso fazer é R$ 250.”",
+    "caption": "A gente até tenta ajudar com prata 925 ou ouro 10K, mas contra a cotação mundial do ouro nem o ourives consegue brigar.\n\nQuem trabalha no comércio entende essa negociação.\n\n#comercio #joalheria #ouro18k #atendimento #aliancas",
+    "source": {
+      "image_url": "https://i.imgflip.com/19vcz0.jpg",
+      "source_page": "https://imgflip.com/memetemplate/77045868/Pawn-Stars-Best-I-Can-Do",
+      "origin": "Frame do programa Trato Feito / Pawn Stars (History Channel, Rick Harrison) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra televisiva protegida por copyright (A+E Networks/History) e direito de imagem. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 624,
+      "original_height": 352,
+      "sharpness_laplacian": 497.5,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.5,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.4
+    }
+  },
+  {
+    "id": "028",
+    "slug": "trade_offer_anel_formatura_amanha",
+    "filename": "028_trade_offer_anel_formatura_amanha.png",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_name": "Trade Offer (Proposta Comercial)",
+    "template_key": "trade_offer",
+    "style": "labels",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1413",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_028_trade_offer.jpg",
+      "edited": "02_Memes_Editados/Atendimento/028_trade_offer_anel_formatura_amanha.png",
+      "feed_quadrado": "03_Feed_Quadrado/028_trade_offer_anel_formatura_amanha.png",
+      "feed_vertical": "04_Feed_Vertical/028_trade_offer_anel_formatura_amanha.png",
+      "stories": "05_Stories/028_trade_offer_anel_formatura_amanha.png",
+      "legenda": "06_Legendas/028_trade_offer_anel_formatura_amanha.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/028_trade_offer_anel_formatura_amanha.png",
+      "editavel_svg": "08_Arquivos_Editaveis/028_trade_offer_anel_formatura_amanha.svg"
+    },
+    "meme_text": "Anel de formatura sob medida com pedra natural pra amanhã às 9h | “Mas é rapidinho de fazer, né?”",
+    "caption": "Se fosse só apertar um botão estava fácil — mas anel de formatura de verdade leva fundição, cravação e acabamento artesanal.\n\nPlaneje com antecedência que sai perfeito!\n\n#aneldeformatura #formatura #ourivesaria #joiaspersonalizadas #atendimento",
+    "source": {
+      "image_url": "https://i.imgflip.com/54hjww.jpg",
+      "source_page": "https://imgflip.com/memetemplate/309868304/Trade-Offer",
+      "origin": "Frame de vídeo viral do TikTok (@bradeazy, 2021) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Conteúdo autoral de criador do TikTok e direito de imagem. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 607,
+      "original_height": 794,
+      "sharpness_laplacian": 176.6,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.4,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.5,
+      "legibilidade": 9.4,
+      "media_ponderada": 9.27
+    }
+  },
+  {
+    "id": "029",
+    "slug": "american_chopper_bijuteria_macarico",
+    "filename": "029_american_chopper_bijuteria_macarico.png",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_name": "American Chopper Argument",
+    "template_key": "american_chopper",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x900",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_029_american_chopper.jpg",
+      "edited": "02_Memes_Editados/Atendimento/029_american_chopper_bijuteria_macarico.png",
+      "feed_quadrado": "03_Feed_Quadrado/029_american_chopper_bijuteria_macarico.png",
+      "feed_vertical": "04_Feed_Vertical/029_american_chopper_bijuteria_macarico.png",
+      "stories": "05_Stories/029_american_chopper_bijuteria_macarico.png",
+      "legenda": "06_Legendas/029_american_chopper_bijuteria_macarico.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/029_american_chopper_bijuteria_macarico.png",
+      "editavel_svg": "08_Arquivos_Editaveis/029_american_chopper_bijuteria_macarico.svg"
+    },
+    "meme_text": "Quero soldar esse anel! | Isso é bijuteria, vai derreter no fogo! | Mas tem valor sentimental! | O maçarico não liga pra valor sentimental! | Dá só um pontinho então! | VAI VIRAR UMA POÇA DE METAL!",
+    "caption": "A gente explica com todo carinho porque realmente não quer estragar uma peça que você guarda com afeto.\n\nOuro e prata aceitam solda; liga de bijuteria infelizmente não aguenta a temperatura.\n\n#consertodejoias #ourivesaria #ouro #prata #balcao",
+    "source": {
+      "image_url": "https://api.memegen.link/images/chair.jpg",
+      "source_page": "https://knowyourmeme.com/memes/american-chopper-argument",
+      "origin": "Frames do programa American Chopper (Discovery Channel, 2009) — via Memegen.link"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra televisiva protegida por direitos autorais (Discovery/Warner Bros.) e direito de imagem. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 720,
+      "original_height": 600,
+      "sharpness_laplacian": 509.3,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.5,
+      "identificacao": 9.6,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.5,
+      "legibilidade": 9.2,
+      "media_ponderada": 9.47
+    }
+  },
+  {
+    "id": "030",
+    "slug": "bob_esponja_pontinho_de_solda",
+    "filename": "030_bob_esponja_pontinho_de_solda.png",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_name": "Bob Esponja Deboche (Mocking SpongeBob)",
+    "template_key": "mocking_spongebob",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x759",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_030_mocking_spongebob.jpg",
+      "edited": "02_Memes_Editados/Atendimento/030_bob_esponja_pontinho_de_solda.png",
+      "feed_quadrado": "03_Feed_Quadrado/030_bob_esponja_pontinho_de_solda.png",
+      "feed_vertical": "04_Feed_Vertical/030_bob_esponja_pontinho_de_solda.png",
+      "stories": "05_Stories/030_bob_esponja_pontinho_de_solda.png",
+      "legenda": "06_Legendas/030_bob_esponja_pontinho_de_solda.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/030_bob_esponja_pontinho_de_solda.png",
+      "editavel_svg": "08_Arquivos_Editaveis/030_bob_esponja_pontinho_de_solda.svg"
+    },
+    "meme_text": "“É SÓ DAR UM PONTINHO DE SOLDA, | COISA DE DOIS MINUTINHOS, NÉ?”",
+    "caption": "Tradução dos “dois minutinhos”: tirar as pedras pra não trincar, preparar a peça, soldar, colocar no ácido, recravar, lixar e dar polimento novo.\n\nA arte parece fácil quando está pronta!\n\n#ourives #solda #consertodejoias #joalheria #bastidores",
+    "source": {
+      "image_url": "https://i.imgflip.com/1otk96.jpg",
+      "source_page": "https://imgflip.com/memetemplate/102156234/Mocking-Spongebob",
+      "origin": "Frame da animação SpongeBob SquarePants (Nickelodeon / Paramount, 2012) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Personagem e obra audiovisual protegidos por direitos autorais (Nickelodeon/Paramount). Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 502,
+      "original_height": 353,
+      "sharpness_laplacian": 200.7,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.6,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.41
+    }
+  },
+  {
+    "id": "031",
+    "slug": "patrick_carteira_ouro_artesanal",
+    "filename": "031_patrick_carteira_ouro_artesanal.png",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_name": "Patrick Estrela e a Carteira",
+    "template_key": "patrick_wallet",
+    "style": "boxes",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1638",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_031_patrick_wallet.jpg",
+      "edited": "02_Memes_Editados/Atendimento/031_patrick_carteira_ouro_artesanal.png",
+      "feed_quadrado": "03_Feed_Quadrado/031_patrick_carteira_ouro_artesanal.png",
+      "feed_vertical": "04_Feed_Vertical/031_patrick_carteira_ouro_artesanal.png",
+      "stories": "05_Stories/031_patrick_carteira_ouro_artesanal.png",
+      "legenda": "06_Legendas/031_patrick_carteira_ouro_artesanal.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/031_patrick_carteira_ouro_artesanal.png",
+      "editavel_svg": "08_Arquivos_Editaveis/031_patrick_carteira_ouro_artesanal.svg"
+    },
+    "meme_text": "Esse anel é ouro maciço 18K? | Sim. | E foi feito à mão na oficina? | Sim. | Então vale metal nobre + artesanato. | Faz total sentido. | Logo, não custa R$ 80. | Mas na internet vi igual por R$ 49!",
+    "caption": "Na foto tudo brilha igual — a diferença aparece na balança, na durabilidade e no tempo.\n\nOuro maciço atravessa gerações.\n\n#ouro18k #joiasartesanais #joalheria #ourivesaria #qualidade",
+    "source": {
+      "image_url": "https://api.memegen.link/images/wallet.jpg",
+      "source_page": "https://knowyourmeme.com/memes/patrick-stars-wallet",
+      "origin": "Frames da animação SpongeBob SquarePants (Nickelodeon / Paramount) — via Memegen.link"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Personagem e animação protegidos por direitos autorais (Nickelodeon/Paramount). Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 600,
+      "original_height": 910,
+      "sharpness_laplacian": 555.9,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.4,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.5,
+      "legibilidade": 9.1,
+      "media_ponderada": 9.32
+    }
+  },
+  {
+    "id": "032",
+    "slug": "galvao_bueno_voltinha_e_volta",
+    "filename": "032_galvao_bueno_voltinha_e_volta.png",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_name": "Galvão Bueno (Haja Coração)",
+    "template_key": "galvao_bueno",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1823",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_032_galvao_bueno.jpg",
+      "edited": "02_Memes_Editados/Atendimento/032_galvao_bueno_voltinha_e_volta.png",
+      "feed_quadrado": "03_Feed_Quadrado/032_galvao_bueno_voltinha_e_volta.png",
+      "feed_vertical": "04_Feed_Vertical/032_galvao_bueno_voltinha_e_volta.png",
+      "stories": "05_Stories/032_galvao_bueno_voltinha_e_volta.png",
+      "legenda": "06_Legendas/032_galvao_bueno_voltinha_e_volta.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/032_galvao_bueno_voltinha_e_volta.png",
+      "editavel_svg": "08_Arquivos_Editaveis/032_galvao_bueno_voltinha_e_volta.svg"
+    },
+    "meme_text": "Quando o cliente diz “vou dar uma voltinha e já volto” — e 20 minutos depois ele realmente entra na loja de novo. | HAJA CORAÇÃO!",
+    "caption": "Quem trabalha no varejo sabe que esse retorno vale mais que gol aos 48 do segundo tempo.\n\nAtendimento bom sempre traz o cliente de volta.\n\n#varejo #comercio #atendimento #joalheria #galvaobueno",
+    "source": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Galvao_Bueno_2007_Desafio_Internacional_das_Estrelas.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Galvao_Bueno_2007_Desafio_Internacional_das_Estrelas.jpg",
+      "origin": "Fotografia do narrador brasileiro Galvão Bueno — via Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    "rights": {
+      "status": "cc_pendente_imagem",
+      "label": "Foto CC BY (Wikimedia) — Pendente de revisão de direito de imagem",
+      "note": "Foto sob licença CC BY 2.0 (atribuição obrigatória), porém o uso comercial envolve direito de imagem de personalidade brasileira."
+    },
+    "quality_check": {
+      "original_width": 800,
+      "original_height": 1138,
+      "sharpness_laplacian": 228.9,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.5,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.1,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.31
+    }
+  },
+  {
+    "id": "033",
+    "slug": "faustao_cotacao_ouro_2014",
+    "filename": "033_faustao_cotacao_ouro_2014.png",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_name": "Faustão (Ô Loco, Meu!)",
+    "template_key": "faustao",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1943",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_033_faustao.jpg",
+      "edited": "02_Memes_Editados/Atendimento/033_faustao_cotacao_ouro_2014.png",
+      "feed_quadrado": "03_Feed_Quadrado/033_faustao_cotacao_ouro_2014.png",
+      "feed_vertical": "04_Feed_Vertical/033_faustao_cotacao_ouro_2014.png",
+      "stories": "05_Stories/033_faustao_cotacao_ouro_2014.png",
+      "legenda": "06_Legendas/033_faustao_cotacao_ouro_2014.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/033_faustao_cotacao_ouro_2014.png",
+      "editavel_svg": "08_Arquivos_Editaveis/033_faustao_cotacao_ouro_2014.svg"
+    },
+    "meme_text": "O cliente descobrindo o preço do par de alianças de ouro 18K depois de não olhar a cotação desde 2014. | Ô LOCO, MEU!",
+    "caption": "Pelo lado bom: quem comprou ouro lá atrás hoje está rindo à toa — e também dá pra usar ouro antigo na troca!\n\nBateu a saudade do ouro a R$ 100 o grama?\n\n#ouro18k #cotacaodoouro #aliancas #joalheria #faustao",
+    "source": {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Faustosilva.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Faustosilva.jpg",
+      "origin": "Fotografia do apresentador brasileiro Fausto Silva (Faustão) — via Wikimedia Commons (CC BY 2.0)"
+    },
+    "rights": {
+      "status": "cc_pendente_imagem",
+      "label": "Foto CC BY (Wikimedia) — Pendente de revisão de direito de imagem",
+      "note": "Foto sob licença CC BY 2.0 (atribuição obrigatória), porém o uso comercial envolve direito de imagem de personalidade brasileira."
+    },
+    "quality_check": {
+      "original_width": 435,
+      "original_height": 667,
+      "sharpness_laplacian": 7777.2,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.5,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.1,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.32
+    }
+  },
+  {
+    "id": "034",
+    "slug": "drake_ouro_investimento",
+    "filename": "034_drake_ouro_investimento.png",
+    "category": "Ouro_e_Prata",
+    "category_label": "Ouro, prata e valorização dos metais",
+    "template_name": "Drake Hotline Bling",
+    "template_key": "drake",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x1080",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_034_drake.jpg",
+      "edited": "02_Memes_Editados/Ouro_e_Prata/034_drake_ouro_investimento.png",
+      "feed_quadrado": "03_Feed_Quadrado/034_drake_ouro_investimento.png",
+      "feed_vertical": "04_Feed_Vertical/034_drake_ouro_investimento.png",
+      "stories": "05_Stories/034_drake_ouro_investimento.png",
+      "legenda": "06_Legendas/034_drake_ouro_investimento.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/034_drake_ouro_investimento.png",
+      "editavel_svg": "08_Arquivos_Editaveis/034_drake_ouro_investimento.svg"
+    },
+    "meme_text": "Guardar dinheiro parado na conta | Comprar ouro 18K e chamar de investimento",
+    "caption": "Pelo menos o investimento dá pra usar no pescoço e no dedo todo dia, né?\n\nE convenhamos: nos últimos anos o ouro deu aula.\n\n#ouro18k #joiasemouro #investimento #joalheria #reisdasjoias",
+    "source": {
+      "image_url": "https://i.imgflip.com/30b1gx.jpg",
+      "source_page": "https://imgflip.com/memetemplate/181913649/Drake-Hotline-Bling",
+      "origin": "Frames do videoclipe 'Hotline Bling' (Drake / Republic Records, 2015) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra audiovisual protegida por copyright e direito de imagem do artista Drake. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 1200,
+      "original_height": 1200,
+      "sharpness_laplacian": 34.1,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.5,
+      "identificacao": 9.6,
+      "compartilhamento": 9.6,
+      "fidelidade": 9.8,
+      "legibilidade": 9.8,
+      "media_ponderada": 9.62
+    }
+  },
+  {
+    "id": "035",
+    "slug": "pablo_escobar_ouro_baixar",
+    "filename": "035_pablo_escobar_ouro_baixar.png",
+    "category": "Ouro_e_Prata",
+    "category_label": "Ouro, prata e valorização dos metais",
+    "template_name": "Pablo Escobar Esperando",
+    "template_key": "pablo_escobar",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1281",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_035_pablo_escobar.jpg",
+      "edited": "02_Memes_Editados/Ouro_e_Prata/035_pablo_escobar_ouro_baixar.png",
+      "feed_quadrado": "03_Feed_Quadrado/035_pablo_escobar_ouro_baixar.png",
+      "feed_vertical": "04_Feed_Vertical/035_pablo_escobar_ouro_baixar.png",
+      "stories": "05_Stories/035_pablo_escobar_ouro_baixar.png",
+      "legenda": "06_Legendas/035_pablo_escobar_ouro_baixar.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/035_pablo_escobar_ouro_baixar.png",
+      "editavel_svg": "08_Arquivos_Editaveis/035_pablo_escobar_ouro_baixar.svg"
+    },
+    "meme_text": "Eu esperando o preço do ouro baixar para renovar o estoque.",
+    "caption": "Spoiler de quem acompanha o mercado desde 1986: quem espera o ouro cair geralmente acaba comprando mais caro depois.\n\nMais alguém esperando desde 2019?\n\n#ouro #cotacaodoouro #joalheria #ourivesaria #mercado",
+    "source": {
+      "image_url": "https://i.imgflip.com/1c1uej.jpg",
+      "source_page": "https://imgflip.com/memetemplate/80707627/Sad-Pablo-Escobar",
+      "origin": "Frames da série Narcos (Netflix, ator Wagner Moura, 2015) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra audiovisual protegida por direitos autorais (Netflix) e imagem do ator Wagner Moura. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 720,
+      "original_height": 709,
+      "sharpness_laplacian": 300.1,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.5,
+      "identificacao": 9.7,
+      "compartilhamento": 9.5,
+      "fidelidade": 9.7,
+      "legibilidade": 9.7,
+      "media_ponderada": 9.6
+    }
+  },
+  {
+    "id": "036",
+    "slug": "gru_plano_comprar_joia_investimento",
+    "filename": "036_gru_plano_comprar_joia_investimento.png",
+    "category": "Ouro_e_Prata",
+    "category_label": "Ouro, prata e valorização dos metais",
+    "template_name": "Gru Apresentando um Plano",
+    "template_key": "gru_plan",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x693",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_036_gru_plan.jpg",
+      "edited": "02_Memes_Editados/Ouro_e_Prata/036_gru_plano_comprar_joia_investimento.png",
+      "feed_quadrado": "03_Feed_Quadrado/036_gru_plano_comprar_joia_investimento.png",
+      "feed_vertical": "04_Feed_Vertical/036_gru_plano_comprar_joia_investimento.png",
+      "stories": "05_Stories/036_gru_plano_comprar_joia_investimento.png",
+      "legenda": "06_Legendas/036_gru_plano_comprar_joia_investimento.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/036_gru_plano_comprar_joia_investimento.png",
+      "editavel_svg": "08_Arquivos_Editaveis/036_gru_plano_comprar_joia_investimento.svg"
+    },
+    "meme_text": "Comprar uma joia de ouro | Dizer que é investimento | Usar isso como desculpa pra comprar outra | Usar isso como desculpa pra comprar outra",
+    "caption": "E o melhor desse plano é que no fim das contas o ouro realmente valoriza.\n\nMarque alguém que usa exatamente essa matemática.\n\n#joias #ouro18k #joalheria #humor #planejamento",
+    "source": {
+      "image_url": "https://i.imgflip.com/26jxvz.jpg",
+      "source_page": "https://imgflip.com/memetemplate/131940431/Grus-Plan",
+      "origin": "Frames do filme Meu Malvado Favorito / Despicable Me (Illumination / Universal, 2010) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Personagem e filme protegidos por direitos autorais (Universal/Illumination). Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 700,
+      "original_height": 449,
+      "sharpness_laplacian": 266.1,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.5,
+      "compartilhamento": 9.5,
+      "fidelidade": 9.6,
+      "legibilidade": 9.3,
+      "media_ponderada": 9.46
+    }
+  },
+  {
+    "id": "037",
+    "slug": "stonks_ouro_10_anos",
+    "filename": "037_stonks_ouro_10_anos.png",
+    "category": "Ouro_e_Prata",
+    "category_label": "Ouro, prata e valorização dos metais",
+    "template_name": "Stonks (Meme Man)",
+    "template_key": "stonks",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x976",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_037_stonks.jpg",
+      "edited": "02_Memes_Editados/Ouro_e_Prata/037_stonks_ouro_10_anos.png",
+      "feed_quadrado": "03_Feed_Quadrado/037_stonks_ouro_10_anos.png",
+      "feed_vertical": "04_Feed_Vertical/037_stonks_ouro_10_anos.png",
+      "stories": "05_Stories/037_stonks_ouro_10_anos.png",
+      "legenda": "06_Legendas/037_stonks_ouro_10_anos.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/037_stonks_ouro_10_anos.png",
+      "editavel_svg": "08_Arquivos_Editaveis/037_stonks_ouro_10_anos.svg"
+    },
+    "meme_text": "Quem guardou aquelas joias de ouro 18K de 10 anos atrás olhando a cotação hoje: | OURO STONKS",
+    "caption": "Tem peça esquecida na gaveta que hoje vale muito mais do que na época da compra.\n\nPor isso ouro nunca sai de moda — nem da carteira.\n\n#ouro #compradeouro #valorizacao #ouro18k #joalheria",
+    "source": {
+      "image_url": "https://api.memegen.link/images/stonks.jpg",
+      "source_page": "https://knowyourmeme.com/memes/stonks",
+      "origin": "Montagem comunitária de internet (Special Meme Fresh, 2017) sobre foto stock — via Memegen.link"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Montagem viral comunitária incorporando imagem stock de fundo. Pendente de revisão para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 854,
+      "original_height": 600,
+      "sharpness_laplacian": 361.6,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.3,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.4,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.23
+    }
+  },
+  {
+    "id": "038",
+    "slug": "buff_doge_ouro_macico_vs_folheado",
+    "filename": "038_buff_doge_ouro_macico_vs_folheado.png",
+    "category": "Ouro_e_Prata",
+    "category_label": "Ouro, prata e valorização dos metais",
+    "template_name": "Buff Doge vs. Cheems",
+    "template_key": "buff_doge_cheems",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x830",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_038_buff_doge_cheems.png",
+      "edited": "02_Memes_Editados/Ouro_e_Prata/038_buff_doge_ouro_macico_vs_folheado.png",
+      "feed_quadrado": "03_Feed_Quadrado/038_buff_doge_ouro_macico_vs_folheado.png",
+      "feed_vertical": "04_Feed_Vertical/038_buff_doge_ouro_macico_vs_folheado.png",
+      "stories": "05_Stories/038_buff_doge_ouro_macico_vs_folheado.png",
+      "legenda": "06_Legendas/038_buff_doge_ouro_macico_vs_folheado.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/038_buff_doge_ouro_macico_vs_folheado.png",
+      "editavel_svg": "08_Arquivos_Editaveis/038_buff_doge_ouro_macico_vs_folheado.svg"
+    },
+    "meme_text": "Ouro 18K Maciço | Folheado de R$ 29 | Passa de geração em geração, aceita polimento e nunca perde o valor. | “Ai, entrei no chuveiro uma vez e deixei seu dedo verde.”",
+    "caption": "Cada coisa tem seu momento, mas nada substitui a durabilidade de uma joia de ouro ou prata de verdade.\n\nQuem nunca teve o dedo verde na adolescência?\n\n#ouro18k #prata925 #joias #diferenca #joalheria",
+    "source": {
+      "image_url": "https://i.imgflip.com/43a45p.png",
+      "source_page": "https://imgflip.com/memetemplate/247375501/Buff-Doge-vs-Cheems",
+      "origin": "Montagem comunitária derivada dos cães Kabosu (Atsuko Sato) e Balltze — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Baseado em fotografias autorais (Kabosu/Balltze) recombinadas pela comunidade. Pendente de revisão para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 937,
+      "original_height": 720,
+      "sharpness_laplacian": 62.8,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.6,
+      "compartilhamento": 9.5,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.52
+    }
+  },
+  {
+    "id": "039",
+    "slug": "namorado_distraido_ferramentas_oficina",
+    "filename": "039_namorado_distraido_ferramentas_oficina.png",
+    "category": "Oficina",
+    "category_label": "Fabricação, ferramentas e oficina",
+    "template_name": "Namorado Distraído (Distracted Boyfriend)",
+    "template_key": "distracted_boyfriend",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x720",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_039_distracted_boyfriend.jpg",
+      "edited": "02_Memes_Editados/Oficina/039_namorado_distraido_ferramentas_oficina.png",
+      "feed_quadrado": "03_Feed_Quadrado/039_namorado_distraido_ferramentas_oficina.png",
+      "feed_vertical": "04_Feed_Vertical/039_namorado_distraido_ferramentas_oficina.png",
+      "stories": "05_Stories/039_namorado_distraido_ferramentas_oficina.png",
+      "legenda": "06_Legendas/039_namorado_distraido_ferramentas_oficina.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/039_namorado_distraido_ferramentas_oficina.png",
+      "editavel_svg": "08_Arquivos_Editaveis/039_namorado_distraido_ferramentas_oficina.svg"
+    },
+    "meme_text": "Ferramenta nova para a oficina | Eu, ourives | Ferramentas que comprei mês passado",
+    "caption": "“Mas essa broca aqui é diferente das outras 18 que eu já tenho na gaveta!”\n\nTodo ourives tem essa coleção infinita.\n\n#ourives #ferramentas #oficina #ourivesaria #bancada",
+    "source": {
+      "image_url": "https://i.imgflip.com/1ur9b0.jpg",
+      "source_page": "https://imgflip.com/memetemplate/112126428/Distracted-Boyfriend",
+      "origin": "Fotografia stock do fotógrafo espanhol Antonio Guillem (2015, Shutterstock/iStock) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Fotografia comercial de banco de imagens (Antonio Guillem). Possível licenciar oficialmente via Shutterstock/iStock para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 1200,
+      "original_height": 800,
+      "sharpness_laplacian": 61.8,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.5,
+      "identificacao": 9.7,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.7,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.57
+    }
+  },
+  {
+    "id": "040",
+    "slug": "dois_botoes_ferramentas_vs_guardar",
+    "filename": "040_dois_botoes_ferramentas_vs_guardar.png",
+    "category": "Oficina",
+    "category_label": "Fabricação, ferramentas e oficina",
+    "template_name": "Dois Botões (Daily Struggle)",
+    "template_key": "two_buttons",
+    "style": "labels",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1634",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_040_two_buttons.jpg",
+      "edited": "02_Memes_Editados/Oficina/040_dois_botoes_ferramentas_vs_guardar.png",
+      "feed_quadrado": "03_Feed_Quadrado/040_dois_botoes_ferramentas_vs_guardar.png",
+      "feed_vertical": "04_Feed_Vertical/040_dois_botoes_ferramentas_vs_guardar.png",
+      "stories": "05_Stories/040_dois_botoes_ferramentas_vs_guardar.png",
+      "legenda": "06_Legendas/040_dois_botoes_ferramentas_vs_guardar.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/040_dois_botoes_ferramentas_vs_guardar.png",
+      "editavel_svg": "08_Arquivos_Editaveis/040_dois_botoes_ferramentas_vs_guardar.svg"
+    },
+    "meme_text": "Comprar mais ferramentas | Guardar\ndinheiro | TODO OURIVES",
+    "caption": "No fundo a gente já sabe qual botão sempre vence — e a oficina agradece.\n\nFerramenta boa é investimento na precisão.\n\n#ourivesaria #oficina #ferramentas #ourives #joalheria",
+    "source": {
+      "image_url": "https://i.imgflip.com/1g8my4.jpg",
+      "source_page": "https://imgflip.com/memetemplate/87743020/Two-Buttons",
+      "origin": "Tirinha de Jake Clark (Tumblr, 2014) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Ilustração autoral protegida por copyright de Jake Clark. Pendente de autorização para uso comercial."
+    },
+    "quality_check": {
+      "original_width": 600,
+      "original_height": 908,
+      "sharpness_laplacian": 818.9,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.5,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.39
+    }
+  },
+  {
+    "id": "041",
+    "slug": "pedro_pascal_maquina_oficina",
+    "filename": "041_pedro_pascal_maquina_oficina.png",
+    "category": "Oficina",
+    "category_label": "Fabricação, ferramentas e oficina",
+    "template_name": "Pedro Pascal e Nicolas Cage no Carro",
+    "template_key": "pedro_nic_cage",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1987",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_041_pedro_nic_cage.png",
+      "edited": "02_Memes_Editados/Oficina/041_pedro_pascal_maquina_oficina.png",
+      "feed_quadrado": "03_Feed_Quadrado/041_pedro_pascal_maquina_oficina.png",
+      "feed_vertical": "04_Feed_Vertical/041_pedro_pascal_maquina_oficina.png",
+      "stories": "05_Stories/041_pedro_pascal_maquina_oficina.png",
+      "legenda": "06_Legendas/041_pedro_pascal_maquina_oficina.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/041_pedro_pascal_maquina_oficina.png",
+      "editavel_svg": "08_Arquivos_Editaveis/041_pedro_pascal_maquina_oficina.svg"
+    },
+    "meme_text": "Meu pai olhando para mim depois que eu cheguei com mais uma máquina “indispensável” para a oficina.",
+    "caption": "“Pai, eu juro que essa aqui vai economizar 3 minutos por peça!”\n\nQuem trabalha em empresa familiar conhece esse olhar de longe.\n\n#oficina #ourivesaria #empresafamiliar #ferramentas #joalheria",
+    "source": {
+      "image_url": "https://i.imgflip.com/7cgvkn.png",
+      "source_page": "https://imgflip.com/memegenerator/444206039/Pedro-Pascal-and-Nic-Cage-car-scene",
+      "origin": "Frames do filme The Unbearable Weight of Massive Talent (Lionsgate, 2022) — via Imgflip"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra cinematográfica protegida por copyright (Lionsgate) e imagem dos atores Nicolas Cage e Pedro Pascal. Pendente de revisão."
+    },
+    "quality_check": {
+      "original_width": 434,
+      "original_height": 683,
+      "sharpness_laplacian": 614.0,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.5,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.48
+    }
+  },
+  {
+    "id": "042",
+    "slug": "expanding_brain_lupa_microscopio",
+    "filename": "042_expanding_brain_lupa_microscopio.png",
+    "category": "Oficina",
+    "category_label": "Fabricação, ferramentas e oficina",
+    "template_name": "Expanding Brain",
+    "template_key": "expanding_brain",
+    "style": "boxes",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1515",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_042_expanding_brain.jpg",
+      "edited": "02_Memes_Editados/Oficina/042_expanding_brain_lupa_microscopio.png",
+      "feed_quadrado": "03_Feed_Quadrado/042_expanding_brain_lupa_microscopio.png",
+      "feed_vertical": "04_Feed_Vertical/042_expanding_brain_lupa_microscopio.png",
+      "stories": "05_Stories/042_expanding_brain_lupa_microscopio.png",
+      "legenda": "06_Legendas/042_expanding_brain_lupa_microscopio.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/042_expanding_brain_lupa_microscopio.png",
+      "editavel_svg": "08_Arquivos_Editaveis/042_expanding_brain_lupa_microscopio.svg"
+    },
+    "meme_text": "Conferir o acabamento a olho nu | Usar lupa de joalheiro 10x | Conferir no microscópio binocular | Achar um micro-risco que ninguém no planeta jamais veria e refazer tudo",
+    "caption": "Perfeccionismo de oficina tem dessas: o cliente já acha perfeito, mas o ourives ainda quer mais 2% de brilho.\n\nQualidade é o que a gente faz mesmo quando ninguém está olhando com lupa.\n\n#ourivesaria #joalheriaartesanal #acabamento #oficina #detalhes",
+    "source": {
+      "image_url": "https://i.imgflip.com/1jwhww.jpg",
+      "source_page": "https://imgflip.com/memetemplate/93895088/Expanding-Brain",
+      "origin": "Série de ilustrações científicas/stock recombinadas em meme (2017) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Ilustrações de terceiros/banco de imagens sem licença comercial explícita. Pendente de revisão."
+    },
+    "quality_check": {
+      "original_width": 857,
+      "original_height": 1202,
+      "sharpness_laplacian": 567.4,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.3,
+      "compartilhamento": 9.0,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.24
+    }
+  },
+  {
+    "id": "043",
+    "slug": "gigachad_ourives_raiz_1986",
+    "filename": "043_gigachad_ourives_raiz_1986.png",
+    "category": "Oficina",
+    "category_label": "Fabricação, ferramentas e oficina",
+    "template_name": "Gigachad",
+    "template_key": "gigachad",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x895",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_043_gigachad.jpg",
+      "edited": "02_Memes_Editados/Oficina/043_gigachad_ourives_raiz_1986.png",
+      "feed_quadrado": "03_Feed_Quadrado/043_gigachad_ourives_raiz_1986.png",
+      "feed_vertical": "04_Feed_Vertical/043_gigachad_ourives_raiz_1986.png",
+      "stories": "05_Stories/043_gigachad_ourives_raiz_1986.png",
+      "legenda": "06_Legendas/043_gigachad_ourives_raiz_1986.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/043_gigachad_ourives_raiz_1986.png",
+      "editavel_svg": "08_Arquivos_Editaveis/043_gigachad_ourives_raiz_1986.svg"
+    },
+    "meme_text": "O ourives raiz com quase 40 anos de bancada que bate o olho no anel e acerta o peso em gramas e a numeração antes da balança.",
+    "caption": "Tem coisa que só décadas de bancada e milhares de peças feitas à mão ensinam.\n\nRespeito total aos mestres ourives!\n\n#ourives #tradicao #oficina #joalheriaartesanal #desde1986",
+    "source": {
+      "image_url": "https://i.imgflip.com/3f7ex7.jpg",
+      "source_page": "https://imgflip.com/memetemplate/206938699/Gigachad",
+      "origin": "Projeto fotográfico Sleek'N'Tears (fotógrafa Krista Sudmalis, modelo Ernest Khalimov, 2017) — via Imgflip"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Fotografia artística com copyright (Krista Sudmalis) e direito de imagem. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 1068,
+      "original_height": 601,
+      "sharpness_laplacian": 375.8,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.3,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.23
+    }
+  },
+  {
+    "id": "044",
+    "slug": "pikachu_prata_piscina_escurece",
+    "filename": "044_pikachu_prata_piscina_escurece.png",
+    "category": "Educativos",
+    "category_label": "Humor educativo sobre cuidados com joias",
+    "template_name": "Pikachu Surpreso",
+    "template_key": "surprised_pikachu",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x1079",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_044_surprised_pikachu.jpg",
+      "edited": "02_Memes_Editados/Educativos/044_pikachu_prata_piscina_escurece.png",
+      "feed_quadrado": "03_Feed_Quadrado/044_pikachu_prata_piscina_escurece.png",
+      "feed_vertical": "04_Feed_Vertical/044_pikachu_prata_piscina_escurece.png",
+      "stories": "05_Stories/044_pikachu_prata_piscina_escurece.png",
+      "legenda": "06_Legendas/044_pikachu_prata_piscina_escurece.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/044_pikachu_prata_piscina_escurece.png",
+      "editavel_svg": "08_Arquivos_Editaveis/044_pikachu_prata_piscina_escurece.svg"
+    },
+    "meme_text": "Cliente: entra na piscina cheia de cloro com a aliança de prata 925.\n\nTambém o cliente quando ela escurece:",
+    "caption": "Calma! Sua prata não estragou e não é falsa — o cloro acelera a oxidação superficial natural da prata 925.\n\nUma limpeza correta devolve o brilho na hora. Dica: tire antes da piscina e do mar!\n\n#prata925 #cuidadoscomjoias #aliancadeprata #dicasdejoias #joalheria",
+    "source": {
+      "image_url": "https://i.imgflip.com/2kbn1e.jpg",
+      "source_page": "https://imgflip.com/memetemplate/155067746/Surprised-Pikachu",
+      "origin": "Frame do anime Pokémon (The Pokémon Company / Nintendo, 1997) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Personagem e anime protegidos por direitos autorais e marca registrada (The Pokémon Company/Nintendo). Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 1893,
+      "original_height": 1892,
+      "sharpness_laplacian": 6.5,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.5,
+      "identificacao": 9.7,
+      "compartilhamento": 9.6,
+      "fidelidade": 9.7,
+      "legibilidade": 9.7,
+      "media_ponderada": 9.62
+    }
+  },
+  {
+    "id": "045",
+    "slug": "homem_aranha_oculos_oxidacao_prata",
+    "filename": "045_homem_aranha_oculos_oxidacao_prata.png",
+    "category": "Educativos",
+    "category_label": "Humor educativo sobre cuidados com joias",
+    "template_name": "Homem-Aranha com Óculos (Peter Parker)",
+    "template_key": "peter_parker_glasses",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x1008",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_045_peter_parker_glasses.png",
+      "edited": "02_Memes_Editados/Educativos/045_homem_aranha_oculos_oxidacao_prata.png",
+      "feed_quadrado": "03_Feed_Quadrado/045_homem_aranha_oculos_oxidacao_prata.png",
+      "feed_vertical": "04_Feed_Vertical/045_homem_aranha_oculos_oxidacao_prata.png",
+      "stories": "05_Stories/045_homem_aranha_oculos_oxidacao_prata.png",
+      "legenda": "06_Legendas/045_homem_aranha_oculos_oxidacao_prata.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/045_homem_aranha_oculos_oxidacao_prata.png",
+      "editavel_svg": "08_Arquivos_Editaveis/045_homem_aranha_oculos_oxidacao_prata.svg"
+    },
+    "meme_text": "“Minha prata escureceu, acho que me venderam prata falsa!” | Oxidação natural da prata 925 verdadeira (uma flanela mágica já resolve)",
+    "caption": "Mito clássico de balcão: prata legítima 925 e 950 oxida sim em contato com suor, perfumes e enxofre do ar — e volta a brilhar como nova com limpeza adequada.\n\nSalve esse post pra nunca mais duvidar da sua prata!\n\n#prata925 #prata950 #cuidadoscomjoias #joalheria #dica",
+    "source": {
+      "image_url": "https://i.imgflip.com/2vdgfs.png",
+      "source_page": "https://imgflip.com/memetemplate/173628280/Peter-Parkers-Glasses",
+      "origin": "Frames do filme Spider-Man (Sony Pictures / Columbia, 2002, ator Tobey Maguire) — via Imgflip"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra cinematográfica protegida por direitos autorais (Sony Pictures) e imagem do ator. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 480,
+      "original_height": 448,
+      "sharpness_laplacian": 417.6,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.4,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.3
+    }
+  },
+  {
+    "id": "046",
+    "slug": "change_my_mind_corrente_academia",
+    "filename": "046_change_my_mind_corrente_academia.png",
+    "category": "Educativos",
+    "category_label": "Humor educativo sobre cuidados com joias",
+    "template_name": "Change My Mind",
+    "template_key": "change_my_mind",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x809",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_046_change_my_mind.jpg",
+      "edited": "02_Memes_Editados/Educativos/046_change_my_mind_corrente_academia.png",
+      "feed_quadrado": "03_Feed_Quadrado/046_change_my_mind_corrente_academia.png",
+      "feed_vertical": "04_Feed_Vertical/046_change_my_mind_corrente_academia.png",
+      "stories": "05_Stories/046_change_my_mind_corrente_academia.png",
+      "legenda": "06_Legendas/046_change_my_mind_corrente_academia.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/046_change_my_mind_corrente_academia.png",
+      "editavel_svg": "08_Arquivos_Editaveis/046_change_my_mind_corrente_academia.svg"
+    },
+    "meme_text": "Dormir e treinar com corrente fininha é pedir pra arrebentar.",
+    "caption": "O travesseiro, o suor e o aparelho da academia são os maiores inimigos dos elos delicados.\n\nTirar antes de dormir ou treinar faz sua corrente durar muitos anos a mais.\n\n#cuidadoscomjoias #correntedeouro #correntedeprata #dicas #joias",
+    "source": {
+      "image_url": "https://i.imgflip.com/24y43o.jpg",
+      "source_page": "https://imgflip.com/memetemplate/129242436/Change-My-Mind",
+      "origin": "Fotografia viral de Steven Crowder (2018) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Fotografia de terceiros e direito de imagem. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 482,
+      "original_height": 361,
+      "sharpness_laplacian": 1754.3,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 8.8,
+      "identificacao": 9.3,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.5,
+      "legibilidade": 9.2,
+      "media_ponderada": 9.15
+    }
+  },
+  {
+    "id": "047",
+    "slug": "is_this_a_pigeon_gaveta_correntes",
+    "filename": "047_is_this_a_pigeon_gaveta_correntes.png",
+    "category": "Educativos",
+    "category_label": "Humor educativo sobre cuidados com joias",
+    "template_name": "Is This a Pigeon?",
+    "template_key": "is_this_a_pigeon",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x970",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_047_is_this_a_pigeon.jpg",
+      "edited": "02_Memes_Editados/Educativos/047_is_this_a_pigeon_gaveta_correntes.png",
+      "feed_quadrado": "03_Feed_Quadrado/047_is_this_a_pigeon_gaveta_correntes.png",
+      "feed_vertical": "04_Feed_Vertical/047_is_this_a_pigeon_gaveta_correntes.png",
+      "stories": "05_Stories/047_is_this_a_pigeon_gaveta_correntes.png",
+      "legenda": "06_Legendas/047_is_this_a_pigeon_gaveta_correntes.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/047_is_this_a_pigeon_gaveta_correntes.png",
+      "editavel_svg": "08_Arquivos_Editaveis/047_is_this_a_pigeon_gaveta_correntes.svg"
+    },
+    "meme_text": "Quem joga todas as correntes juntas na mesma gaveta | Um nó impossível de 3 metros | “Isso é um porta-joias?”",
+    "caption": "Guardar separadamente em saquinhos ou ganchos evita arranhões, nós difíceis e elos esticados.\n\nSua corrente agradece (e o ourives também!).\n\n#portajoias #cuidadoscomjoias #correntes #organizacao #joias",
+    "source": {
+      "image_url": "https://i.imgflip.com/1o00in.jpg",
+      "source_page": "https://imgflip.com/memetemplate/100777631/Is-This-A-Pigeon",
+      "origin": "Frame do anime The Brave Fighter of Sun Fighbird (Sunrise, 1991) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra audiovisual protegida por direitos autorais (Sunrise/Bandai Namco). Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 1587,
+      "original_height": 1425,
+      "sharpness_laplacian": 47.8,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.4,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.31
+    }
+  },
+  {
+    "id": "048",
+    "slug": "el_risitas_abrir_relogio_faca",
+    "filename": "048_el_risitas_abrir_relogio_faca.png",
+    "category": "Relojoaria",
+    "category_label": "Relojoaria e consertos",
+    "template_name": "El Risitas",
+    "template_key": "el_risitas",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x1097",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_048_el_risitas.jpg",
+      "edited": "02_Memes_Editados/Relojoaria/048_el_risitas_abrir_relogio_faca.png",
+      "feed_quadrado": "03_Feed_Quadrado/048_el_risitas_abrir_relogio_faca.png",
+      "feed_vertical": "04_Feed_Vertical/048_el_risitas_abrir_relogio_faca.png",
+      "stories": "05_Stories/048_el_risitas_abrir_relogio_faca.png",
+      "legenda": "06_Legendas/048_el_risitas_abrir_relogio_faca.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/048_el_risitas_abrir_relogio_faca.png",
+      "editavel_svg": "08_Arquivos_Editaveis/048_el_risitas_abrir_relogio_faca.svg"
+    },
+    "meme_text": "Quando o cliente tenta trocar a pilha do relógio em casa com uma faca de cozinha e traz tudo desmontado num saquinho.",
+    "caption": "Além de riscar a tampa e entortar a vedação, às vezes a mola salta pra outra dimensão.\n\nTrazer na relojoaria sai mais barato e evita dor de cabeça!\n\n#relojoaria #relogios #trocapilha #consertoderelogios #humor",
+    "source": {
+      "image_url": "https://i.imgflip.com/y0gle.jpg",
+      "source_page": "https://imgflip.com/memetemplate/57128450/el-risitas",
+      "origin": "Frame da entrevista de Juan Joya Borja no programa Ratones Coloraos (Canal Sur, 2007) — via Imgflip"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Programa de TV com direitos autorais (Canal Sur) e imagem do comediante Juan Joya Borja. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 480,
+      "original_height": 360,
+      "sharpness_laplacian": 54.2,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.4,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.4,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.39
+    }
+  },
+  {
+    "id": "049",
+    "slug": "leo_rindo_relogio_so_pilha_agua",
+    "filename": "049_leo_rindo_relogio_so_pilha_agua.png",
+    "category": "Relojoaria",
+    "category_label": "Relojoaria e consertos",
+    "template_name": "Leonardo DiCaprio Rindo (Django)",
+    "template_key": "laughing_leo",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "dimensions": {
+      "edited": "1080x1367",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_049_laughing_leo.png",
+      "edited": "02_Memes_Editados/Relojoaria/049_leo_rindo_relogio_so_pilha_agua.png",
+      "feed_quadrado": "03_Feed_Quadrado/049_leo_rindo_relogio_so_pilha_agua.png",
+      "feed_vertical": "04_Feed_Vertical/049_leo_rindo_relogio_so_pilha_agua.png",
+      "stories": "05_Stories/049_leo_rindo_relogio_so_pilha_agua.png",
+      "legenda": "06_Legendas/049_leo_rindo_relogio_so_pilha_agua.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/049_leo_rindo_relogio_so_pilha_agua.png",
+      "editavel_svg": "08_Arquivos_Editaveis/049_leo_rindo_relogio_so_pilha_agua.svg"
+    },
+    "meme_text": "O relojoeiro ouvindo “parou do nada, acho que é só a pilha” enquanto abre a tampa e encontra metade do oceano lá dentro.",
+    "caption": "Nem todo relógio “resistente à água” aguenta banho quente, piscina ou mergulho.\n\nRevisar a vedação na hora da troca de pilha salva a máquina!\n\n#relojoaria #relogios #consertoderelogios #manutencao #dicas",
+    "source": {
+      "image_url": "https://i.imgflip.com/4acd7j.png",
+      "source_page": "https://imgflip.com/memetemplate/259237855/Laughing-Leo",
+      "origin": "Frame do filme Django Unchained (The Weinstein Company / Sony, 2012) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Obra cinematográfica protegida por direitos autorais e direito de imagem (Leonardo DiCaprio). Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 470,
+      "original_height": 470,
+      "sharpness_laplacian": 19.8,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.3,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.34
+    }
+  },
+  {
+    "id": "050",
+    "slug": "pooh_smoking_conserto_oculos",
+    "filename": "050_pooh_smoking_conserto_oculos.png",
+    "category": "Relojoaria",
+    "category_label": "Relojoaria e consertos",
+    "template_name": "Ursinho Pooh de Smoking (Tuxedo Pooh)",
+    "template_key": "tuxedo_pooh",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "dimensions": {
+      "edited": "1080x786",
+      "feed_quadrado": "1080x1080",
+      "feed_vertical": "1080x1350",
+      "stories": "1080x1920"
+    },
+    "paths": {
+      "template_original": "01_Templates_Originais/tpl_050_tuxedo_pooh.png",
+      "edited": "02_Memes_Editados/Relojoaria/050_pooh_smoking_conserto_oculos.png",
+      "feed_quadrado": "03_Feed_Quadrado/050_pooh_smoking_conserto_oculos.png",
+      "feed_vertical": "04_Feed_Vertical/050_pooh_smoking_conserto_oculos.png",
+      "stories": "05_Stories/050_pooh_smoking_conserto_oculos.png",
+      "legenda": "06_Legendas/050_pooh_smoking_conserto_oculos.txt",
+      "pendente_direitos": "07_Pendentes_de_Direitos/050_pooh_smoking_conserto_oculos.png",
+      "editavel_svg": "08_Arquivos_Editaveis/050_pooh_smoking_conserto_oculos.svg"
+    },
+    "meme_text": "Remendar a haste dos óculos com fita isolante e supercola | Trazer na oficina para soldar, ajustar e deixar novo de novo",
+    "caption": "Supercola na armação geralmente trava a dobradiça e mancha a lente.\n\nUm ajuste ou solda bem feita devolve a vida útil dos seus óculos.\n\n#consertodeoculos #oculos #oficina #relojoaria #reisdasjoias",
+    "source": {
+      "image_url": "https://i.imgflip.com/2ybua0.png",
+      "source_page": "https://imgflip.com/memetemplate/178591752/Tuxedo-Winnie-The-Pooh",
+      "origin": "Frames da animação The New Adventures of Winnie the Pooh (Disney) — via Imgflip API"
+    },
+    "rights": {
+      "status": "pendente_revisao",
+      "label": "Pendente de revisão de direitos (uso editorial/referência)",
+      "note": "Personagem na versão visual da Disney protegido por direitos autorais. Pendente de revisão comercial."
+    },
+    "quality_check": {
+      "original_width": 800,
+      "original_height": 582,
+      "sharpness_laplacian": 174.1,
+      "quality_ok": true
+    },
+    "scores": {
+      "humor": 8.9,
+      "identificacao": 9.3,
+      "compartilhamento": 9.0,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.2
+    }
+  }
+]

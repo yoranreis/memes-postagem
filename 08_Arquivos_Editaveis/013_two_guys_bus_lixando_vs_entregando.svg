@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="957" viewBox="0 0 1080 957">
+  <rect width="1080" height="957" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_013_two_guys_bus.jpg" x="0" y="0" width="1080" height="957" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="264" y="113" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="8" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="264" dy="0">Lixando, soldando e</tspan>
+      <tspan x="264" dy="55">comendo poeira de</tspan>
+      <tspan x="264" dy="55">prata às 18h</tspan>
+    </text>
+    <text id="texto_2" x="815" y="115" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="8" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="815" dy="0">Vendo o brilho no olho</tspan>
+      <tspan x="815" dy="52">do cliente na hora de</tspan>
+      <tspan x="815" dy="52">entregar a joia pronta</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="14" y="907" width="204" height="36"/>
+  </g>
+</svg>

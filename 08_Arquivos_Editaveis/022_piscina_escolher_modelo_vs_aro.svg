@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1425" viewBox="0 0 1080 1425">
+  <rect width="1080" height="1425" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_022_mother_drowning.jpg" x="0" y="0" width="1080" height="1425" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="761" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="8" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="761" dy="0">Escolher o modelo da</tspan>
+      <tspan x="761" dy="52">aliança no Pinterest</tspan>
+    </text>
+    <text id="texto_2" x="259" y="569" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="8" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="259" dy="0">Decidir a frase da</tspan>
+      <tspan x="259" dy="49">gravação a laser</tspan>
+    </text>
+    <text id="texto_3" x="540" y="1216" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="10" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="540" dy="0">Saber o número certo do aro</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="862" y="1375" width="204" height="36"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1079" viewBox="0 0 1080 1079">
+  <rect width="1080" height="1079" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_044_surprised_pikachu.jpg" x="0" y="0" width="1080" height="1079" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="73" y="128" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#111111">
+      <tspan x="73" dy="0">Cliente: entra na piscina cheia de cloro</tspan>
+      <tspan x="73" dy="74">com a aliança de prata 925.</tspan>
+      <tspan x="73" dy="74"></tspan>
+      <tspan x="73" dy="74">Também o cliente quando ela escurece:</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/06_selo_meme_escuro.png" x="873" y="14" width="193" height="34"/>
+  </g>
+</svg>

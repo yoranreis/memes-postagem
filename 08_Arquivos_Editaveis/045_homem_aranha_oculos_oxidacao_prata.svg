@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1008" viewBox="0 0 1080 1008">
+  <rect width="1080" height="1008" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_045_peter_parker_glasses.png" x="0" y="0" width="1080" height="1008" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="798" y="156" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#111111">
+      <tspan x="798" dy="0">“Minha prata</tspan>
+      <tspan x="798" dy="68">escureceu, acho que</tspan>
+      <tspan x="798" dy="68">me venderam prata</tspan>
+      <tspan x="798" dy="68">falsa!”</tspan>
+    </text>
+    <text id="texto_2" x="798" y="662" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#111111">
+      <tspan x="798" dy="0">Oxidação natural da</tspan>
+      <tspan x="798" dy="66">prata 925 verdadeira</tspan>
+      <tspan x="798" dy="66">(uma flanela mágica já</tspan>
+      <tspan x="798" dy="66">resolve)</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/06_selo_meme_escuro.png" x="873" y="960" width="193" height="34"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="899" viewBox="0 0 1080 899">
+  <rect width="1080" height="899" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_009_monkey_puppet.jpg" x="0" y="0" width="1080" height="899" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="73" y="108" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" fill="#111111">
+      <tspan x="73" dy="0">O ourives disfarçando quando a serrinha</tspan>
+      <tspan x="73" dy="78">estoura pela 4ª vez seguida no mesmo</tspan>
+      <tspan x="73" dy="78">corte reto.</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/06_selo_meme_escuro.png" x="873" y="14" width="193" height="34"/>
+  </g>
+</svg>
