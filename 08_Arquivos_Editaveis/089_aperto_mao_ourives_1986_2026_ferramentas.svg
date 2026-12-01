@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="774" viewBox="0 0 1080 774">
+  <rect width="1080" height="774" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_089_epic_handshake.jpg" x="0" y="0" width="1080" height="774" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="210" y="525" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="8" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="210" dy="0">Ourives raiz de</tspan>
+      <tspan x="210" dy="55">1986</tspan>
+    </text>
+    <text id="texto_2" x="869" y="525" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="8" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="869" dy="0">Nova geração da</tspan>
+      <tspan x="869" dy="55">oficina</tspan>
+    </text>
+    <text id="texto_3" x="539" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="10" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="539" dy="0">“Ferramenta boa nunca é</tspan>
+      <tspan x="539" dy="60">cara”</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="862" y="724" width="204" height="36"/>
+  </g>
+</svg>

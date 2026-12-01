@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1215" viewBox="0 0 1080 1215">
+  <rect width="1080" height="1215" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_100_jim_whiteboard.jpg" x="0" y="0" width="1080" height="1215" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="318" y="212" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#111111">
+      <tspan x="318" dy="0">Deixar o relógio parado na gaveta</tspan>
+      <tspan x="318" dy="46">com a pilha gasta faz ela vazar e</tspan>
+      <tspan x="318" dy="46">oxidar a máquina</tspan>
+    </text>
+    <text id="texto_2" x="323" y="845" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#111111">
+      <tspan x="323" dy="0">Trocar a pilha assim que parar</tspan>
+      <tspan x="323" dy="52">custa uma fração de um</tspan>
+      <tspan x="323" dy="52">conserto completo</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="862" y="1165" width="204" height="36"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="777" viewBox="0 0 1080 777">
+  <rect width="1080" height="777" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_078_wonka.jpg" x="0" y="0" width="1080" height="777" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="539" y="82" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="52" font-weight="400" fill="#FFFFFF" stroke="#000000" stroke-width="12" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="539" dy="0">AH, VOCÊ VIU OURO 18K POR R$ 49 NA</tspan>
+      <tspan x="539" dy="76">INTERNET?</tspan>
+    </text>
+    <text id="texto_2" x="539" y="626" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="50" font-weight="400" fill="#FFFFFF" stroke="#000000" stroke-width="12" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="539" dy="0">ME CONTA MAIS SOBRE ESSE MILAGRE DA</tspan>
+      <tspan x="539" dy="74">METALURGIA</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="862" y="727" width="204" height="36"/>
+  </g>
+</svg>

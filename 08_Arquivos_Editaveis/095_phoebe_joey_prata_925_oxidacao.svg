@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1112" viewBox="0 0 1080 1112">
+  <rect width="1080" height="1112" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_095_phoebe_joey.jpg" x="0" y="0" width="1080" height="1112" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="269" y="217" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="269" dy="0">Prata 925</tspan>
+    </text>
+    <text id="texto_2" x="809" y="217" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="809" dy="0">Prata 925</tspan>
+    </text>
+    <text id="texto_3" x="269" y="495" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="269" dy="0">oxida com o tempo</tspan>
+    </text>
+    <text id="texto_4" x="809" y="495" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="809" dy="0">oxida com o tempo</tspan>
+    </text>
+    <text id="texto_5" x="269" y="773" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="269" dy="0">e volta a brilhar fácil</tspan>
+    </text>
+    <text id="texto_6" x="809" y="773" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="809" dy="0">e volta a brilhar fácil</tspan>
+    </text>
+    <text id="texto_7" x="269" y="1046" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="269" dy="0">Então não é falsa!</tspan>
+    </text>
+    <text id="texto_8" x="809" y="1040" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="809" dy="0">Escureceu porque é falsa!</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="862" y="14" width="204" height="36"/>
+  </g>
+</svg>

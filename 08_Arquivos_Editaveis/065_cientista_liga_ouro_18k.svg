@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="827" viewBox="0 0 1080 827">
+  <rect width="1080" height="827" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_065_scientist_myself.jpg" x="0" y="287" width="1080" height="540" preserveAspectRatio="none"/>
+  </g>
+  <g id="Cabecalho_Branco">
+    <rect x="0" y="0" width="1080" height="287" fill="#FFFFFF"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="46" y="93" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#111111">
+      <tspan x="46" dy="0">Eu depois de calcular certinho a liga do ouro 18K</tspan>
+      <tspan x="46" dy="70">(75% ouro puro + 25% prata e cobre) na balança</tspan>
+      <tspan x="46" dy="70">de precisão:</tspan>
+    </text>
+    <text id="texto_2" x="539" y="769" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="56" font-weight="400" fill="#FFFFFF" stroke="#000000" stroke-width="12" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="539" dy="0">EU TAMBÉM SOU UM POUCO CIENTISTA.</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/06_selo_meme_escuro.png" x="861" y="12" width="193" height="34"/>
+  </g>
+</svg>

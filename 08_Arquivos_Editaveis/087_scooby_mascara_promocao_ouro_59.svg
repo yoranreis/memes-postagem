@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1440" viewBox="0 0 1080 1440">
+  <rect width="1080" height="1440" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_087_scooby_mask.jpg" x="0" y="0" width="1080" height="1440" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="307" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="8" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="307" dy="0">“Ouro 18K relâmpago por R$ 59”</tspan>
+    </text>
+    <text id="texto_2" x="318" y="785" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="318" dy="0">Latão com banho fino que descasca</tspan>
+      <tspan x="318" dy="42">em 10 dias</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="862" y="1390" width="204" height="36"/>
+  </g>
+</svg>

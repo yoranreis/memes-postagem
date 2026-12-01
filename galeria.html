@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Reis das Joias — Acervo de 50 Memes (@reisdasjoiasoficial)</title>
+  <title>Reis das Joias — Acervo de 100 Memes (@reisdasjoiasoficial)</title>
   <style>
     :root {
       --bg: #0f1115;
@@ -582,7 +582,7 @@
       <div class="brand">
         <h1>
           Reis das Joias — Acervo de Memes
-          <span class="tag">50 Memes Originais</span>
+          <span class="tag" id="headerCountTag">100 Memes Originais</span>
         </h1>
         <p>@reisdasjoiasoficial • Curadoria, aprovação local, legendas e downloads multi-formato (100% offline)</p>
       </div>
@@ -645,7 +645,8 @@
           <option value="uso_comunitario_atencao">🟡 Uso comunitário (revisão básica)</option>
         </select>
         <select id="sortSelect" aria-label="Ordenar">
-          <option value="id_asc">Ordenar: #001 → #050</option>
+          <option value="id_asc">Ordenar: #001 → #100</option>
+          <option value="id_desc">Mais recentes: #100 → #001</option>
           <option value="score_desc">Maior nota editorial</option>
           <option value="category">Por categoria</option>
         </select>
@@ -887,6 +888,8 @@
 
       if (currentSort === "score_desc") {
         filteredMemes.sort((a, b) => b.scores.media_ponderada - a.scores.media_ponderada || a.id.localeCompare(b.id));
+      } else if (currentSort === "id_desc") {
+        filteredMemes.sort((a, b) => b.id.localeCompare(a.id));
       } else if (currentSort === "category") {
         filteredMemes.sort((a, b) => a.category.localeCompare(b.category) || a.id.localeCompare(b.id));
       } else {

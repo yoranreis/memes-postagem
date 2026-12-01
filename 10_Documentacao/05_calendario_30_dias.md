@@ -66,3 +66,53 @@
 | #043 | Oficina | Gigachad | Institucional leve: Aniversário da loja / tradição desde 1986 |
 | #046 | Educativos | Change My Mind | Mês 2 — rotação regular do calendário orgânico |
 | #050 | Relojoaria | Ursinho Pooh de Smoking (Tuxedo Pooh) | Utilidade / serviço: Semana de volta às aulas ou campanha de oficina |
+| #051 | Ourivesaria | 0 Dias Sem... (Lenny, Os Simpsons) | Mês 2 — rotação regular do calendário orgânico |
+| #052 | Ourivesaria | Futurama Fry (Não Sei Se...) | Mês 2 — rotação regular do calendário orgânico |
+| #053 | Ourivesaria | It Ain't Much, But It's Honest Work | Mês 2 — rotação regular do calendário orgânico |
+| #054 | Ourivesaria | Salt Bae | Mês 2 — rotação regular do calendário orgânico |
+| #055 | Ourivesaria | Lula Molusco na Janela (Squidward Window) | Mês 2 — rotação regular do calendário orgânico |
+| #056 | Ourivesaria | Evil Kermit | Mês 2 — rotação regular do calendário orgânico |
+| #057 | Ourivesaria | AJ Styles & Undertaker | Mês 2 — rotação regular do calendário orgânico |
+| #058 | Ourivesaria | Charlie Conspiracy (Pepe Silvia) | Mês 2 — rotação regular do calendário orgânico |
+| #059 | Ourivesaria | Tipos de Dor de Cabeça (Types of Headaches) | Mês 2 — rotação regular do calendário orgânico |
+| #060 | Ourivesaria | Trem Atingindo Ônibus Escolar | Mês 2 — rotação regular do calendário orgânico |
+| #061 | Ourivesaria | Success Kid | Mês 2 — rotação regular do calendário orgânico |
+| #062 | Ourivesaria | Bad Luck Brian | Mês 2 — rotação regular do calendário orgânico |
+| #063 | Ourivesaria | Where Banana (Macacos no Sofá) | Mês 2 — rotação regular do calendário orgânico |
+| #064 | Ourivesaria | Running Away Balloon | Mês 2 — rotação regular do calendário orgânico |
+| #065 | Ourivesaria | You Know, I'm Something of a Scientist Myself | Mês 2 — rotação regular do calendário orgânico |
+| #066 | Relacionamentos | They Don't Know (Wojak na Festa) | Mês 2 — rotação regular do calendário orgânico |
+| #067 | Relacionamentos | Whisper and Goosebumps (Sussurro no Ouvido) | Mês 2 — rotação regular do calendário orgânico |
+| #068 | Relacionamentos | Overly Attached Girlfriend | Mês 2 — rotação regular do calendário orgânico |
+| #069 | Relacionamentos | The Rock Driving | Mês 2 — rotação regular do calendário orgânico |
+| #070 | Relacionamentos | Dois Caminhos (Dramatic Crossroads) | Mês 2 — rotação regular do calendário orgânico |
+| #071 | Relacionamentos | Soldado Protegendo Criança (Silent Protector) | Mês 2 — rotação regular do calendário orgânico |
+| #072 | Relacionamentos | I Should Buy a Boat Cat (Gato no Jornal) | Mês 2 — rotação regular do calendário orgânico |
+| #073 | Relacionamentos | Efeito Dominó (Domino Effect) | Mês 2 — rotação regular do calendário orgânico |
+| #074 | Relacionamentos | Sleeping Shaq (Real Shit) | Mês 2 — rotação regular do calendário orgânico |
+| #075 | Relacionamentos | Marked Safe From | Mês 2 — rotação regular do calendário orgânico |
+| #076 | Atendimento | Vovó na Internet (Grandma Finds The Internet) | Mês 2 — rotação regular do calendário orgânico |
+| #077 | Atendimento | They're The Same Picture (Pam, The Office) | Mês 2 — rotação regular do calendário orgânico |
+| #078 | Atendimento | Willy Wonka Irônico (Condescending Wonka) | Mês 2 — rotação regular do calendário orgânico |
+| #079 | Atendimento | You Guys Are Getting Paid? | Mês 2 — rotação regular do calendário orgânico |
+| #080 | Atendimento | Bill Lumbergh (Seria Ótimo) | Mês 2 — rotação regular do calendário orgânico |
+| #081 | Atendimento | Reunião de Diretoria (Boardroom Meeting Suggestion) | Mês 2 — rotação regular do calendário orgânico |
+| #082 | Atendimento | Oprah (You Get a Car) | Mês 2 — rotação regular do calendário orgânico |
+| #083 | Atendimento | Grumpy Cat | Mês 2 — rotação regular do calendário orgânico |
+| #084 | Ouro_e_Prata | Always Has Been (Astronautas) | Mês 2 — rotação regular do calendário orgânico |
+| #085 | Ouro_e_Prata | Gus Fring (Nós Não Somos Iguais) | Mês 2 — rotação regular do calendário orgânico |
+| #086 | Ouro_e_Prata | O Pergaminho da Verdade (The Scroll of Truth) | Mês 2 — rotação regular do calendário orgânico |
+| #087 | Ouro_e_Prata | Scooby-Doo Tirando a Máscara | Mês 2 — rotação regular do calendário orgânico |
+| #088 | Ouro_e_Prata | Dragão de Três Cabeças (King Ghidorah) | Mês 2 — rotação regular do calendário orgânico |
+| #089 | Oficina | Aperto de Mão Épico (Epic Handshake) | Mês 2 — rotação regular do calendário orgânico |
+| #090 | Oficina | Buzz e Woody (X Por Toda Parte) | Mês 2 — rotação regular do calendário orgânico |
+| #091 | Oficina | Y'all Got Any More Of That | Mês 2 — rotação regular do calendário orgânico |
+| #092 | Oficina | Roll Safe (Pensa Comigo) | Mês 2 — rotação regular do calendário orgânico |
+| #093 | Oficina | Bob Esponja Imaginação | Mês 2 — rotação regular do calendário orgânico |
+| #094 | Educativos | Khaby Lame (É Simples Assim) | Mês 2 — rotação regular do calendário orgânico |
+| #095 | Educativos | Phoebe Ensinando o Joey (Friends) | Mês 2 — rotação regular do calendário orgânico |
+| #096 | Educativos | Boromir (Não Se Faz Simplesmente) | Mês 2 — rotação regular do calendário orgânico |
+| #097 | Educativos | Morpheus (E Se Eu Te Disser) | Mês 2 — rotação regular do calendário orgânico |
+| #098 | Relojoaria | Flex Tape (Resolvendo o Vazamento) | Mês 2 — rotação regular do calendário orgânico |
+| #099 | Relojoaria | Homer e Bart (O Pior Dia... Até Agora) | Mês 2 — rotação regular do calendário orgânico |
+| #100 | Relojoaria | Jim Halpert no Quadro Branco (The Office) | Mês 2 — rotação regular do calendário orgânico |

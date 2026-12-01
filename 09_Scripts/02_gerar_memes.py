@@ -607,6 +607,12 @@ def write_pending_report(records: list[dict]):
 def main():
     import sys
     wm_style = "dourado" if "--dourado" in sys.argv else "monocromatico"
+    only_from = None
+    if "--de" in sys.argv:
+        idx = sys.argv.index("--de")
+        if idx + 1 < len(sys.argv):
+            only_from = sys.argv[idx + 1].zfill(3)
+
     for d in (EDITED_DIR, SQ_DIR, VERT_DIR, STORY_DIR, CAP_DIR, PENDING_DIR, EDITABLE_DIR):
         d.mkdir(parents=True, exist_ok=True)
 
@@ -614,15 +620,25 @@ def main():
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     tpl_by_id = {m["id"]: m for m in manifest}
 
+    existing_by_id = {}
+    memes_json_path = BASE_DIR / "memes.json"
+    if only_from and memes_json_path.exists():
+        for r in json.loads(memes_json_path.read_text(encoding="utf-8")):
+            existing_by_id[r["id"]] = r
+
     records = []
+    rendered_now = []
     for sp in specs:
+        if only_from and sp["id"] < only_from and sp["id"] in existing_by_id:
+            records.append(existing_by_id[sp["id"]])
+            continue
         tpl_meta = tpl_by_id[sp["template_id"]]
         rec = build_meme(sp, tpl_meta, wm_style=wm_style)
         records.append(rec)
-        print(f"[OK] #{rec['id']} {rec['filename']:44s} -> {rec['dimensions']['edited']} | score={rec['scores']['media_ponderada']}")
+        rendered_now.append(rec)
+        print(f"[OK] #{rec['id']} {rec['filename']:46s} -> {rec['dimensions']['edited']} | score={rec['scores']['media_ponderada']}")
 
     # Save root memes.json and memes_data.js (for 100% offline file:// HTML gallery)
-    memes_json_path = BASE_DIR / "memes.json"
     memes_json_path.write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf-8")
 
     memes_js_path = BASE_DIR / "memes_data.js"
@@ -633,8 +649,8 @@ def main():
 
     write_consolidated_captions(records)
     write_pending_report(records)
-    generate_inspection_sheets(records)
-    print(f"\n=== CONCLUÍDO: {len(records)} memes produzidos em todos os formatos! ===")
+    generate_inspection_sheets(rendered_now if only_from else records)
+    print(f"\n=== CONCLUÍDO: {len(rendered_now)} renderizados agora | Total no acervo: {len(records)} memes! ===")
 
 
 if __name__ == "__main__":

@@ -22,7 +22,7 @@ def gen_avaliacao_qualidade():
     max_score = max(r["scores"]["media_ponderada"] for r in records)
 
     lines = [
-        "# Relatório de Avaliação Editorial e Inspeção Visual — 50 Memes\n",
+        f"# Relatório de Avaliação Editorial e Inspeção Visual — {len(records)} Memes\n",
         "> **Aviso metodológico:** As pontuações abaixo são estimativas editoriais internas para curadoria e priorização (escala 0 a 10), e não previsões comprovadas de desempenho algorítmico.\n",
         "## Critérios e Pesos\n",
         "| Critério | Peso |",
@@ -49,7 +49,7 @@ def gen_avaliacao_qualidade():
         "8. **#042 (Expanding Brain):** Ampliação da margem inferior no 4º quadro e assinatura movida para o topo esquerdo claro.",
         "9. **#046 (Change My Mind):** Correção da inclinação do texto para `+7°`, alinhado exatamente ao ângulo da placa original.",
         "10. **#047 (Is This a Pigeon?):** Reposicionamento da legenda do personagem para o peito, liberando totalmente o rosto e os óculos.",
-        "\n## Tabela Completa de Avaliações (50 Memes)\n",
+        f"\n## Tabela Completa de Avaliações ({len(records)} Memes)\n",
         "| ID | Categoria | Template | Humor (30%) | Ident. (25%) | Compart. (20%) | Fidel. (15%) | Legib. (10%) | Média | Nitidez (Laplaciano) |",
         "|---|---|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
@@ -68,7 +68,7 @@ def gen_fontes_e_direitos():
     lines = [
         "# Relatório de Fontes, Autoria e Direitos de Utilização\n",
         "## Regra Permanente Cumprida\n",
-        "Todos os **50 memes** utilizam **templates originais reais obtidos de bancos públicos de memes (Imgflip API, Memegen.link) e Wikimedia Commons**, sem nenhuma geração ou recriação de personagens/imagens por inteligência artificial. Todas as marcas-d'água ou créditos pré-existentes dos templates originais (como `JAKE-CLARK.TUMBLR`, assinatura `GENILDO`, etc.) foram preservados intactos.\n",
+        f"Todos os **{len(records)} memes** utilizam **templates originais reais obtidos de bancos públicos de memes (Imgflip API, Memegen.link) e Wikimedia Commons**, sem nenhuma geração ou recriação de personagens/imagens por inteligência artificial. Todas as marcas-d'água ou créditos pré-existentes dos templates originais (como `JAKE-CLARK.TUMBLR`, assinatura `GENILDO`, etc.) foram preservados intactos.\n",
         "## Panorama de Licenciamento no Acervo\n",
         "| Situação de Direitos | Quantidade | Orientação Prática |",
         "|---|---:|---|",
@@ -79,7 +79,7 @@ def gen_fontes_e_direitos():
         "1. **Não impulsionar (tráfego pago / anúncios)** memes com obras protegidas ou imagens de celebridades sem licenciamento formal — no Brasil, anúncios pagos elevam significativamente o risco sob a Lei de Direitos Autorais (Lei nº 9.610/1998) e Direito de Imagem (Art. 20 do Código Civil).",
         "2. **Licenciamento viável de fotos stock:** Templates originados de bancos de imagens comerciais — como `#039 Namorado Distraído` (Antonio Guillem / Shutterstock), `#007 Hide the Pain Harold` (András Arató / DreamsTime), `#012 Clown Applying Makeup` e `#018 I Bet He's Thinking About Other Women` — podem ter sua licença comercial adquirida diretamente no banco de imagens caso a empresa deseje utilizá-los em campanhas patrocinadas.",
         "3. **Atribuição Creative Commons:** Nos templates provenientes da Wikimedia Commons (`#023 Gretchen`, `#025 Casimiro`, `#032 Galvão Bueno`, `#033 Faustão`), preserve a atribuição de autoria da foto e valide juridicamente o aspecto de direito de imagem.",
-        "\n## Relação Completa das 50 Fontes\n",
+        f"\n## Relação Completa das {len(records)} Fontes\n",
         "| ID | Template | Dimensão Original | Origem / Autoria | Status de Direitos | Página de Referência |",
         "|---|---|---|---|---|---|",
     ]
@@ -246,9 +246,9 @@ def gen_readme():
     cat_rows = "\n".join(f"| {k} | {v} |" for k, v in counts.items())
     content = f"""# Acervo de Memes — Reis das Joias (`@reisdasjoiasoficial`)
 
-Acervo inicial de **50 memes estáticos originais** desenvolvidos especialmente para o universo de joalheria, ourivesaria artesanal, atendimento em loja e relojoaria da **Reis das Joias** (desde 1986 — [reisdasjoias.com.br](https://www.reisdasjoias.com.br)).
+Acervo de **{len(records)} memes estáticos originais** desenvolvidos especialmente para o universo de joalheria, ourivesaria artesanal, atendimento em loja e relojoaria da **Reis das Joias** (desde 1986 — [reisdasjoias.com.br](https://www.reisdasjoias.com.br)), todos já com a **marca d'água oficial da loja** (`00_Marca_Dagua/`).
 
-> **REGRA PERMANENTE DO PROJETO:** Todos os 50 memes utilizam **templates reais e originais da internet**, preservando integralmente personagens, fotos, expressões e estética reconhecível. **Nenhuma imagem foi gerada ou recriada com IA.**
+> **REGRA PERMANENTE DO PROJETO:** Todos os {len(records)} memes utilizam **templates reais, originais e distintos da internet**, preservando integralmente personagens, fotos, expressões e estética reconhecível. **Nenhuma imagem foi gerada ou recriada com IA.**
 
 ---
 
@@ -260,12 +260,12 @@ Acervo inicial de **50 memes estáticos originais** desenvolvidos especialmente 
 
 ---
 
-## Distribuição do Acervo (50 Memes)
+## Distribuição do Acervo ({len(records)} Memes)
 
 | Categoria | Quantidade |
 |---|---:|
 {cat_rows}
-| **Total** | **50** |
+| **Total** | **{len(records)}** |
 
 ---
 
@@ -273,25 +273,26 @@ Acervo inicial de **50 memes estáticos originais** desenvolvidos especialmente 
 
 ```text
 ReisDasJoias-Memes/
-├── 01_Templates_Originais/      # 50 templates originais intactos + templates_manifest.json
-├── 02_Memes_Editados/           # 50 memes finalizados em proporção nativa, por categoria
-│   ├── Ourivesaria/             # 15 memes
-│   ├── Relacionamentos/         # 10 memes
-│   ├── Atendimento/             # 8 memes
-│   ├── Ouro_e_Prata/            # 5 memes
-│   ├── Oficina/                 # 5 memes
-│   ├── Educativos/              # 4 memes
-│   └── Relojoaria/              # 3 memes
-├── 03_Feed_Quadrado/            # 50 versões 1080×1080 sem recorte e sem distorção
-├── 04_Feed_Vertical/            # 50 versões 1080×1350 (4:5)
-├── 05_Stories/                  # 50 versões 1080×1920 (9:16 com área segura)
-├── 06_Legendas/                 # 50 arquivos .txt individuais + todas_legendas.md/.csv
+├── 00_Marca_Dagua/              # Kit oficial de marca d'água transparente (branca, escura, dourada e selos)
+├── 01_Templates_Originais/      # {len(records)} templates originais intactos + templates_manifest.json
+├── 02_Memes_Editados/           # {len(records)} memes finalizados em proporção nativa, por categoria
+│   ├── Ourivesaria/             # 30 memes
+│   ├── Relacionamentos/         # 20 memes
+│   ├── Atendimento/             # 16 memes
+│   ├── Ouro_e_Prata/            # 10 memes
+│   ├── Oficina/                 # 10 memes
+│   ├── Educativos/              # 8 memes
+│   └── Relojoaria/              # 6 memes
+├── 03_Feed_Quadrado/            # {len(records)} versões 1080×1080 sem recorte e sem distorção
+├── 04_Feed_Vertical/            # {len(records)} versões 1080×1350 (4:5)
+├── 05_Stories/                  # {len(records)} versões 1080×1920 (9:16 com área segura)
+├── 06_Legendas/                 # {len(records)} arquivos .txt individuais + todas_legendas.md/.csv
 ├── 07_Pendentes_de_Direitos/    # Fila de revisão de direitos + RELATORIO_PENDENTES.md
-├── 08_Arquivos_Editaveis/       # 50 arquivos SVG editáveis em camadas + memes_spec.json
-├── 09_Scripts/                  # Pipeline Python reutilizável (download, edição, docs)
-├── 10_Documentacao/             # 105 ideias, avaliação, fontes/direitos, Top 10, calendário 30 dias e doc técnica
+├── 08_Arquivos_Editaveis/       # {len(records)} arquivos SVG editáveis em camadas + memes_spec.json
+├── 09_Scripts/                  # Pipeline Python reutilizável (download, marca d'água, edição, docs)
+├── 10_Documentacao/             # Ideias, avaliação, fontes/direitos, Top 10, calendário e doc técnica
 ├── galeria.html                 # Galeria interativa local (100% offline)
-├── memes.json                   # Base completa de metadados dos 50 memes
+├── memes.json                   # Base completa de metadados dos {len(records)} memes
 ├── memes_data.js                # Espelho JS de memes.json para compatibilidade file://
 └── README.md                    # Este guia
 ```

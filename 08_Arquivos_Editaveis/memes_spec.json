@@ -2366,5 +2366,2436 @@
       "legibilidade": 9.6,
       "media_ponderada": 9.2
     }
+  },
+  {
+    "id": "051",
+    "slug": "simpsons_0_dias_sem_cair_pedra",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "051",
+    "template_key": "zero_days_simpsons",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.53,
+          0.25,
+          0.98,
+          0.56
+        ],
+        "text": "derrubar uma pedrinha ou grão de solda no chão da oficina",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 32,
+        "min_size": 16
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "O recorde da oficina continua intacto desde 1986: zero dias seguidos.\n\nTodo ourives já desenvolveu visão de águia pra achar peça de 1 mm no piso.\n\n#ourives #ourivesaria #bancada #oficinadejoias #humor",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.5,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.33
+    }
+  },
+  {
+    "id": "052",
+    "slug": "fry_risco_ou_reflexo_lampada",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "052",
+    "template_key": "futurama_fry",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.03,
+          0.96,
+          0.24
+        ],
+        "text": "NÃO SEI SE É UM RISCO NA JOIA",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 58,
+        "min_size": 26
+      },
+      {
+        "box": [
+          0.04,
+          0.72,
+          0.96,
+          0.96
+        ],
+        "text": "OU SÓ O REFLEXO DA LÂMPADA DA BANCADA",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 54,
+        "min_size": 24
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Gira o anel pra esquerda, gira pra direita, muda o ângulo da luz… e respira aliviado quando era só reflexo.\n\nQuem trabalha com polimento espelhado entende esse susto.\n\n#polimento #ourivesaria #joalheriaartesanal #ourives #bancada",
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.6,
+      "compartilhamento": 9.0,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.33
+    }
+  },
+  {
+    "id": "053",
+    "slug": "honest_work_3_horas_polindo",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "053",
+    "template_key": "honest_work",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "Depois de 3 horas limando, ajustando e polindo um único anel pra ele parecer que sempre foi perfeito assim:",
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.78,
+          0.96,
+          0.96
+        ],
+        "text": "NÃO É FÁCIL, MAS É TRABALHO ARTESANAL DE VERDADE.",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 50,
+        "min_size": 24
+      }
+    ],
+    "handle_pos": "top_right_header",
+    "caption": "O cliente vê o brilho pronto em 5 segundos — a oficina sabe cada etapa invisível que fez aquela peça nascer perfeita.\n\nOrgulho de cada joia feita à mão.\n\n#ourivesaria #joalheriaartesanal #oficinapropria #joias #artesanato",
+    "scores": {
+      "humor": 8.9,
+      "identificacao": 9.4,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.23
+    }
+  },
+  {
+    "id": "054",
+    "slug": "salt_bae_borax_ouro_derretendo",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "054",
+    "template_key": "salt_bae",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "O ourives jogando uma pitadinha de bórax no ouro derretendo no cadinho como se fosse chef de restaurante 5 estrelas.",
+    "layers": [],
+    "handle_pos": "top_right_header",
+    "caption": "A alquimia da ourivesaria tem todo um estilo próprio.\n\nSem bórax na medida certa, não existe fundição limpa!\n\n#fundicao #ourivesaria #ouro18k #ourives #bastidores",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.4,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.34
+    }
+  },
+  {
+    "id": "055",
+    "slug": "lula_molusco_sexta_18h_casamento",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "055",
+    "template_key": "squidward_window",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "O ourives na bancada sexta às 18h vendo todo mundo ir pro happy hour enquanto termina as alianças de um casamento de sábado cedo.",
+    "layers": [],
+    "handle_pos": "top_right_header",
+    "caption": "No dia seguinte os noivos dizem “sim” com as alianças brilhando — e o cansaço vira orgulho na hora.\n\nCompromisso com quem confia na nossa oficina.\n\n#ourives #aliancas #casamento #oficinadejoias #bastidores",
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.5,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.34
+    }
+  },
+  {
+    "id": "056",
+    "slug": "evil_kermit_arrumar_bancada_vs_novo_anel",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "056",
+    "template_key": "evil_kermit",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "Eu: “Hoje vou fechar a bancada às 18h certinho e descansar.”\nMeu eu interior: “Começa só a fundição daquele anel sob medida agora.”",
+    "layers": [],
+    "handle_pos": "top_right_header",
+    "caption": "Quando você olha no relógio já são 20h30 e você ainda está escolhendo a lixa.\n\nQuem ama o que faz nunca consegue parar na metade de uma peça.\n\n#ourivesaria #ourives #bancada #joalheria #rotina",
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.4,
+      "compartilhamento": 9.0,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.23
+    }
+  },
+  {
+    "id": "057",
+    "slug": "undertaker_sexta_17h50_correntes",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "057",
+    "template_key": "aj_undertaker",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.03,
+          0.6,
+          0.5,
+          0.95
+        ],
+        "text": "Eu achando que zerei todos os consertos da sexta-feira",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 36,
+        "min_size": 18
+      },
+      {
+        "box": [
+          0.56,
+          0.02,
+          0.98,
+          0.3
+        ],
+        "text": "Cliente às 17h50 com 3 correntes arrebentadas pra festa de hoje",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 30,
+        "min_size": 16
+      }
+    ],
+    "handle_pos": "top_left_dark",
+    "caption": "Sexta-feira às 17h50 sempre tem aquele plot twist clássico no balcão.\n\nE a gente ainda dá um jeito de salvar o look da festa!\n\n#ourives #consertodejoias #joalheria #comercio #sextafeira",
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.6,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.49
+    }
+  },
+  {
+    "id": "058",
+    "slug": "charlie_conspiracy_ajuste_1_numero",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "058",
+    "template_key": "charlie_conspiracy",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "Eu explicando por que um “ajustezinho de 1 número” em um anel todo cravejado envolve conferir cada pedra, soldar no laser, lixar e repolir tudo.",
+    "layers": [],
+    "handle_pos": "top_right_header",
+    "caption": "Parece simples de fora, mas mexer na curvatura de um anel cravado exige precisão milimétrica pra nenhuma pedra afrouxar.\n\nPor isso oficina própria faz toda a diferença!\n\n#ourivesaria #ajustedeanel #cravacao #joalheriaartesanal #ourives",
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.4,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.28
+    }
+  },
+  {
+    "id": "059",
+    "slug": "dor_de_cabeca_medida_errada",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "059",
+    "template_key": "types_headaches",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.5,
+          0.55,
+          0.98,
+          0.72
+        ],
+        "text": "Terminar o anel sob medida e ouvir: “Passei o aro do dedo errado”",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 26,
+        "min_size": 14
+      }
+    ],
+    "handle_pos": "bottom_left_light",
+    "caption": "A gente respira fundo, sorri com elegância e ajusta o aro na bancada de novo.\n\nDica: sempre confirme a medida na aneleira antes de encomendar!\n\n#ourivesaria #aneis #aliancas #oficina #joalheria",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.5,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.5,
+      "legibilidade": 9.3,
+      "media_ponderada": 9.33
+    }
+  },
+  {
+    "id": "060",
+    "slug": "trem_onibus_almoco_casamento_16h",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "060",
+    "template_key": "train_bus",
+    "style": "labels",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.46,
+          0.06,
+          0.96,
+          0.24
+        ],
+        "text": "Meu horário de almoço em paz",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 42,
+        "min_size": 20
+      },
+      {
+        "box": [
+          0.05,
+          0.72,
+          0.56,
+          0.95
+        ],
+        "text": "“É urgente, o casamento é hoje às 16h!”",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 40,
+        "min_size": 20
+      }
+    ],
+    "handle_pos": "top_left_dark",
+    "caption": "A marmita esfria, mas o noivo não entra no altar sem a aliança ajustada e brilhando.\n\nMissão dada é missão cumprida!\n\n#ourives #casamento #aliancas #oficinadejoias #rotina",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.4,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.34
+    }
+  },
+  {
+    "id": "061",
+    "slug": "success_kid_tribulet_aro_exato",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "061",
+    "template_key": "success_kid",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.03,
+          0.96,
+          0.24
+        ],
+        "text": "BATEU NO TRIBULET DE PRIMEIRA",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 58,
+        "min_size": 26
+      },
+      {
+        "box": [
+          0.04,
+          0.73,
+          0.96,
+          0.96
+        ],
+        "text": "E O ANEL CRAVOU EXATAMENTE NO ARO 17",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 54,
+        "min_size": 24
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Pequenas vitórias de bancada que deixam o dia do ourives mais leve.\n\nPrecisão que vem com o tempo de oficina!\n\n#ourivesaria #ourives #bancada #aneis #joiasartesanais",
+    "scores": {
+      "humor": 8.8,
+      "identificacao": 9.3,
+      "compartilhamento": 8.7,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.11
+    }
+  },
+  {
+    "id": "062",
+    "slug": "bad_luck_brian_broca_quebrada",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "062",
+    "template_key": "bad_luck_brian",
+    "style": "classic_impact",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.03,
+          0.96,
+          0.23
+        ],
+        "text": "FALTA MEIO MILÍMETRO PRA TERMINAR O FURO",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 52,
+        "min_size": 24
+      },
+      {
+        "box": [
+          0.04,
+          0.74,
+          0.96,
+          0.96
+        ],
+        "text": "A BROCA QUEBRA E FICA PRESA DENTRO DA PEÇA",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 52,
+        "min_size": 24
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Quem já passou por isso sentiu um arrepio só de ler a frase.\n\nAí começa a operação resgate com paciência cirúrgica.\n\n#ourives #ourivesaria #oficina #joalheriaartesanal #bancada",
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.5,
+      "compartilhamento": 8.9,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.24
+    }
+  },
+  {
+    "id": "063",
+    "slug": "where_monkey_cade_a_pedra",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "063",
+    "template_key": "where_monkey",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "A equipe inteira da oficina 2 segundos depois que alguém ouve um “plim” fininho perto da bancada:",
+    "layers": [
+      {
+        "box": [
+          0.08,
+          0.78,
+          0.92,
+          0.96
+        ],
+        "text": "CADÊ A PEDRA?",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 70,
+        "min_size": 32
+      }
+    ],
+    "handle_pos": "top_right_header",
+    "caption": "Regra número 1 da oficina: ouviu o barulhinho, congela igual estátua até achar!\n\nTodo mundo já virou detetive de lanterna no chão.\n\n#ourivesaria #cravacao #oficinadejoias #pedraspreciosas #ourives",
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.6,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.46
+    }
+  },
+  {
+    "id": "064",
+    "slug": "balao_sexta_livre_gravacao_amanha",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "064",
+    "template_key": "running_away_balloon",
+    "style": "labels",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#FFFFFF",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.57,
+          0.14,
+          0.97,
+          0.37
+        ],
+        "text": "Sair no horário na sexta-feira",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 36,
+        "min_size": 18
+      },
+      {
+        "box": [
+          0.04,
+          0.34,
+          0.36,
+          0.46
+        ],
+        "text": "Eu, ourives",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 36,
+        "min_size": 18
+      },
+      {
+        "box": [
+          0.03,
+          0.68,
+          0.36,
+          0.94
+        ],
+        "text": "“Dá pra polir e gravar a laser até amanhã cedo?”",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 5,
+        "max_size": 30,
+        "min_size": 16
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Aquele pedido de última hora que a gente quase sempre acaba abraçando pra não deixar ninguém na mão.\n\nQuem trabalha em oficina própria sabe bem!\n\n#ourivesaria #gravacaoalaser #polimento #oficina #sextafeira",
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.4,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.6,
+      "legibilidade": 9.4,
+      "media_ponderada": 9.28
+    }
+  },
+  {
+    "id": "065",
+    "slug": "cientista_liga_ouro_18k",
+    "category": "Ourivesaria",
+    "category_label": "Rotina e dificuldades dos ourives",
+    "template_id": "065",
+    "template_key": "scientist_myself",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "Eu depois de calcular certinho a liga do ouro 18K (75% ouro puro + 25% prata e cobre) na balança de precisão:",
+    "layers": [
+      {
+        "box": [
+          0.06,
+          0.78,
+          0.94,
+          0.96
+        ],
+        "text": "EU TAMBÉM SOU UM POUCO CIENTISTA.",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 56,
+        "min_size": 26
+      }
+    ],
+    "handle_pos": "top_right_header",
+    "caption": "Ourivesaria é arte, mas também é muita química, metalurgia e matemática na ponta do dedo.\n\nCuriosidade: ouro 18K tem exatamente 75% de ouro puro (750)!\n\n#ouro18k #ourivesaria #metalurgia #joias #curiosidades",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.3,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.32
+    }
+  },
+  {
+    "id": "066",
+    "slug": "they_dont_know_alianca_no_bolso",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_id": "066",
+    "template_key": "they_dont_know",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.27,
+          0.02,
+          0.97,
+          0.22
+        ],
+        "text": "Eles não sabem que eu estou com a caixinha da aliança no bolso pro pedido de hoje.",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 36,
+        "min_size": 18
+      }
+    ],
+    "handle_pos": "bottom_right_light",
+    "caption": "O coração a 180 bpm, a mão conferindo o bolso a cada 3 minutos e o segredo mais bem guardado da noite.\n\nQuem já passou por esse nervosismo bom?\n\n#pedidodecasamento #noivado #aliancas #relacionamento #surpresa",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.5,
+      "compartilhamento": 9.5,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.43
+    }
+  },
+  {
+    "id": "067",
+    "slug": "sussurro_arrepio_gravar_data_alianca",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_id": "067",
+    "template_key": "whisper_goosebumps",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "“Amor, passei na joalheria e mandei gravar nossa data nas alianças de ouro 18K…”",
+    "layers": [],
+    "handle_pos": "top_right_header",
+    "caption": "Existem frases românticas… e existe essa aí que arrepia na hora.\n\nManda pra pessoa que você quer ouvir falando isso!\n\n#aliancas #ouro18k #gravacaoalaser #casal #romance",
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.5,
+      "compartilhamento": 9.6,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.48
+    }
+  },
+  {
+    "id": "068",
+    "slug": "namorada_print_aro_endereco_loja",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_id": "068",
+    "template_key": "overly_attached_gf",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.03,
+          0.96,
+          0.23
+        ],
+        "text": "GOSTEI MUITO DESSE MODELO DE ALIANÇA…",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 52,
+        "min_size": 24
+      },
+      {
+        "box": [
+          0.04,
+          0.72,
+          0.96,
+          0.96
+        ],
+        "text": "JÁ MANDEI O PRINT, MEU ARO E O LINK DA LOJA NO SEU WHATSAPP",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 46,
+        "min_size": 22
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "A gente agradece de coração quem facilita a vida do namorado e já manda até o número do aro certo!\n\nSem chance de erro no presente.\n\n#aliancas #namoro #indireta #casal #joalheria",
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.6,
+      "compartilhamento": 9.6,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.48
+    }
+  },
+  {
+    "id": "069",
+    "slug": "the_rock_presente_anel_simples",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_id": "069",
+    "template_key": "rock_driving",
+    "style": "boxes",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.56,
+          0.06,
+          0.94,
+          0.28
+        ],
+        "text": "Amor, o que você quer ganhar de aniversário?",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 30,
+        "min_size": 15
+      },
+      {
+        "box": [
+          0.56,
+          0.4,
+          0.94,
+          0.6
+        ],
+        "text": "Uma coisa bem simples… um solitário de ouro 18K!",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 28,
+        "min_size": 14
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Simples, clássico, atemporal e que dura a vida inteira — ela tem ótimo gosto!\n\nMarque quem também gosta de presentes “simples”.\n\n#solitario #ouro18k #presente #casal #joias",
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.5,
+      "compartilhamento": 9.5,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.48
+    }
+  },
+  {
+    "id": "070",
+    "slug": "dois_caminhos_alianca_vs_enrolar",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_id": "070",
+    "template_key": "two_paths",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.03,
+          0.03,
+          0.48,
+          0.26
+        ],
+        "text": "Fazer a surpresa com a aliança",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 40,
+        "min_size": 20
+      },
+      {
+        "box": [
+          0.52,
+          0.03,
+          0.97,
+          0.28
+        ],
+        "text": "Continuar dizendo “aliança é só um detalhe”",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 36,
+        "min_size": 18
+      },
+      {
+        "box": [
+          0.24,
+          0.84,
+          0.76,
+          0.97
+        ],
+        "text": "A escolha está nas suas mãos",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 38,
+        "min_size": 20
+      }
+    ],
+    "handle_pos": "bottom_left_dark",
+    "caption": "Um caminho leva à paz e a um sorriso inesquecível. O outro… bom, boa sorte!\n\nQual lado você escolhe?\n\n#aliancas #namoro #casamento #relacionamento #humor",
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.4,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.5,
+      "legibilidade": 9.4,
+      "media_ponderada": 9.28
+    }
+  },
+  {
+    "id": "071",
+    "slug": "soldado_equipe_guardando_segredo_noivado",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_id": "071",
+    "template_key": "soldier_child",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.03,
+          0.02,
+          0.68,
+          0.22
+        ],
+        "text": "A equipe da joalheria guardando o segredo do pedido por 3 meses",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 34,
+        "min_size": 18
+      },
+      {
+        "box": [
+          0.46,
+          0.74,
+          0.96,
+          0.96
+        ],
+        "text": "A surpresa do noivado",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 40,
+        "min_size": 20
+      }
+    ],
+    "handle_pos": "top_right_dark",
+    "caption": "Quando a namorada entra na loja na semana anterior, a gente disfarça melhor que agente secreto.\n\nSigilo profissional nível máximo!\n\n#noivado #pedidodecasamento #aliancas #joalheria #bastidores",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.3,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.5,
+      "legibilidade": 9.4,
+      "media_ponderada": 9.29
+    }
+  },
+  {
+    "id": "072",
+    "slug": "gato_jornal_deveria_comprar_alianca",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_id": "072",
+    "template_key": "boat_cat",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "Ele tomando café depois de ver 4 amigos do grupo postando foto de aliança no mesmo mês:",
+    "layers": [
+      {
+        "box": [
+          0.06,
+          0.78,
+          0.94,
+          0.96
+        ],
+        "text": "ACHO QUE EU DEVIA COMPRAR UMA ALIANÇA.",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 52,
+        "min_size": 24
+      }
+    ],
+    "handle_pos": "top_right_header",
+    "caption": "A pressão silenciosa do grupo de amigos nunca falha.\n\nMarca aquele amigo que já está sentindo o chamado!\n\n#aliancas #namoro #casamento #amigos #memesbr",
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.5,
+      "compartilhamento": 9.5,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.46
+    }
+  },
+  {
+    "id": "073",
+    "slug": "domino_so_uma_olhadinha_casamento",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_id": "073",
+    "template_key": "domino_effect",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.46,
+          0.7,
+          0.97,
+          0.96
+        ],
+        "text": "“Vamos só entrar pra ver o preço das alianças”",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 36,
+        "min_size": 18
+      },
+      {
+        "box": [
+          0.03,
+          0.04,
+          0.48,
+          0.34
+        ],
+        "text": "Escolhendo data na igreja, buffet e lista de convidados",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 38,
+        "min_size": 18
+      }
+    ],
+    "handle_pos": "top_right_dark",
+    "caption": "Tudo começa com uma “olhadinha sem compromisso” na vitrine… e termina com convite de casamento!\n\nQuem já viveu esse efeito dominó?\n\n#casamento #noivos #aliancas #relacionamento #joalheria",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.4,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.36
+    }
+  },
+  {
+    "id": "074",
+    "slug": "shaq_louca_vs_escolher_aliancas",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_id": "074",
+    "template_key": "sleeping_shaq",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.03,
+          0.05,
+          0.47,
+          0.45
+        ],
+        "text": "“Amor, acorda que a gente precisa ir no mercado”",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 42,
+        "min_size": 20
+      },
+      {
+        "box": [
+          0.03,
+          0.55,
+          0.47,
+          0.95
+        ],
+        "text": "“Amor, vamos passar na joalheria escolher nossas alianças?”",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 42,
+        "min_size": 20
+      }
+    ],
+    "handle_pos": "bottom_left_light",
+    "caption": "Em 4 segundos já está de banho tomado, perfumado e esperando na porta!\n\nManda pra quem desperta na hora certa.\n\n#aliancas #casal #namoro #joalheria #humor",
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.4,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.33
+    }
+  },
+  {
+    "id": "075",
+    "slug": "marked_safe_aniversario_casamento",
+    "category": "Relacionamentos",
+    "category_label": "Relacionamentos, namoro e casamento",
+    "template_id": "075",
+    "template_key": "marked_safe",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.08,
+          0.51,
+          0.92,
+          0.72
+        ],
+        "text": "Esquecer o aniversário de casamento deste ano (passei na joalheria antes)",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 36,
+        "min_size": 18
+      }
+    ],
+    "handle_pos": "bottom_right_light",
+    "caption": "Mais um ano vencendo na vida com organização — ou pelo menos com uma corrida estratégica antes da loja fechar!\n\nCompartilha com quem precisa desse lembrete.\n\n#casamento #aniversariodecasamento #presente #joias #relacionamento",
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.4,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.3
+    }
+  },
+  {
+    "id": "076",
+    "slug": "vovo_internet_print_borrado_2012",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_id": "076",
+    "template_key": "grandma_internet",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "O ourives dando zoom de 400% no print borrado de 2012 que o cliente trouxe dizendo: “Quero um anel igualzinho a esse”.",
+    "layers": [],
+    "handle_pos": "top_right_header",
+    "caption": "A foto tem 12 pixels, foi tirada no escuro… e mesmo assim a gente desenha junto e faz a joia dos sonhos sair do papel!\n\nPersonalização de verdade é isso.\n\n#joiaspersonalizadas #ourivesaria #atendimento #joalheria #balcao",
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.6,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.46
+    }
+  },
+  {
+    "id": "077",
+    "slug": "pam_mesma_foto_ouro_vs_anuncio_39",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_id": "077",
+    "template_key": "same_picture",
+    "style": "labels",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.08,
+          0.08,
+          0.45,
+          0.34
+        ],
+        "text": "Ouro 18K maciço com garantia eterna",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 34,
+        "min_size": 16,
+        "angle": -9
+      },
+      {
+        "box": [
+          0.55,
+          0.13,
+          0.92,
+          0.39
+        ],
+        "text": "“Um igualzinho que eu vi no anúncio por R$ 39”",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 32,
+        "min_size": 16,
+        "angle": -9
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Na tela do celular tudo parece idêntico — mas quem segura ouro maciço na mão sente a diferença no primeiro segundo.\n\nQualidade se comprova no peso e no tempo.\n\n#ouro18k #joias #joalheria #atendimento #qualidade",
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.5,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.6,
+      "legibilidade": 9.4,
+      "media_ponderada": 9.4
+    }
+  },
+  {
+    "id": "078",
+    "slug": "wonka_ouro_18k_por_49_internet",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_id": "078",
+    "template_key": "wonka",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.03,
+          0.96,
+          0.25
+        ],
+        "text": "AH, VOCÊ VIU OURO 18K POR R$ 49 NA INTERNET?",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 52,
+        "min_size": 24
+      },
+      {
+        "box": [
+          0.04,
+          0.72,
+          0.96,
+          0.96
+        ],
+        "text": "ME CONTA MAIS SOBRE ESSE MILAGRE DA METALURGIA",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 50,
+        "min_size": 22
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Atenção redobrada com ofertas boas demais pra ser verdade: ouro tem cotação internacional diária.\n\nNa dúvida, compre sempre de quem garante o teor do metal!\n\n#ouro18k #joalheria #dica #comercio #qualidade",
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.5,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.45
+    }
+  },
+  {
+    "id": "079",
+    "slug": "getting_paid_amigo_solteiro_balcao",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_id": "079",
+    "template_key": "getting_paid",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "Amigo 1: “Vim buscar as alianças de casamento.”\nAmigo 2: “Eu vim pegar a de namoro.”\nO amigo solteiro que só veio dar carona:",
+    "layers": [
+      {
+        "box": [
+          0.05,
+          0.77,
+          0.95,
+          0.96
+        ],
+        "text": "ESPERA… VOCÊS TÊM ALGUÉM PRA DAR ALIANÇA?",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 48,
+        "min_size": 22
+      }
+    ],
+    "handle_pos": "top_right_header",
+    "caption": "Mas calma: sempre dá pra sair da loja com uma corrente ou um relógio de presente pra si mesmo!\n\nMarca o amigo solteiro do grupo.\n\n#solteiro #aliancas #amigos #joalheria #humor",
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.4,
+      "compartilhamento": 9.5,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.42
+    }
+  },
+  {
+    "id": "080",
+    "slug": "office_space_trazer_anel_medir_aro",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_id": "080",
+    "template_key": "office_space",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.03,
+          0.96,
+          0.26
+        ],
+        "text": "SE VOCÊ PUDER TRAZER UM ANEL DELA PRA MEDIR O ARO EM VEZ DE CHUTAR",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 46,
+        "min_size": 22
+      },
+      {
+        "box": [
+          0.04,
+          0.78,
+          0.96,
+          0.96
+        ],
+        "text": "SERIA ÓTIMO.",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 68,
+        "min_size": 30
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Em 10 segundos na aneleira a gente descobre a medida exata — sem precisar adivinhar pelo tamanho da mão!\n\nDica de ouro pra surpresa dar certo de primeira.\n\n#aneis #aliancas #dica #joalheria #atendimento",
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.4,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.27
+    }
+  },
+  {
+    "id": "081",
+    "slug": "reuniao_presente_perfeito_joia",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_id": "081",
+    "template_key": "boardroom_meeting",
+    "style": "boxes",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#FFFFFF",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.31,
+          0.01,
+          0.9,
+          0.09
+        ],
+        "text": "O que dar de presente pra não errar?",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 24,
+        "min_size": 12
+      },
+      {
+        "box": [
+          0.05,
+          0.38,
+          0.25,
+          0.43
+        ],
+        "text": "Meia e caneca",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 17,
+        "min_size": 10
+      },
+      {
+        "box": [
+          0.32,
+          0.39,
+          0.49,
+          0.44
+        ],
+        "text": "Vale-presente",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 17,
+        "min_size": 10
+      },
+      {
+        "box": [
+          0.61,
+          0.39,
+          0.88,
+          0.47
+        ],
+        "text": "Uma joia de ouro ou prata!",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 18,
+        "min_size": 10
+      }
+    ],
+    "handle_pos": "bottom_left_light",
+    "caption": "Se quiser fugir da meia e da caneca este ano, uma joia de ouro ou prata nunca perde a graça nem o valor.\n\nPresente que fica guardado pra sempre!\n\n#presente #joias #prata925 #ouro18k #humor",
+    "scores": {
+      "humor": 8.9,
+      "identificacao": 9.1,
+      "compartilhamento": 9.0,
+      "fidelidade": 9.4,
+      "legibilidade": 9.2,
+      "media_ponderada": 9.07
+    }
+  },
+  {
+    "id": "082",
+    "slug": "oprah_dia_das_maes_caixinha_veludo",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_id": "082",
+    "template_key": "oprah",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "O balcão da loja na véspera do Dia das Mães entregando caixinha de veludo sem parar:",
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.76,
+          0.96,
+          0.96
+        ],
+        "text": "UMA JOIA PRA VOCÊ! UMA JOIA PRA VOCÊ! TODO MUNDO GANHA JOIA!",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 46,
+        "min_size": 22
+      }
+    ],
+    "handle_pos": "top_right_header",
+    "caption": "A semana mais corrida, animada e emocionante do ano dentro da joalheria!\n\nMãe merece presente que dura a vida inteira.\n\n#diadasmaes #joias #presente #joalheria #varejo",
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.3,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.24
+    }
+  },
+  {
+    "id": "083",
+    "slug": "grumpy_cat_gravacao_4_paragrafos",
+    "category": "Atendimento",
+    "category_label": "Atendimento e situações de balcão",
+    "template_id": "083",
+    "template_key": "grumpy_cat",
+    "style": "twitter_top",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "A máquina de gravação a laser quando o cliente pergunta se cabe um poema de 4 parágrafos dentro de uma aliança de 2 mm:",
+    "layers": [
+      {
+        "box": [
+          0.1,
+          0.8,
+          0.9,
+          0.96
+        ],
+        "text": "NÃO.",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 8,
+        "max_size": 84,
+        "min_size": 40
+      }
+    ],
+    "handle_pos": "top_right_header",
+    "caption": "Nome, data, iniciais ou uma frase curtinha ficam perfeitos e super legíveis na gravação a laser!\n\nMenos texto = acabamento mais elegante.\n\n#gravacaoalaser #aliancas #personalizacao #joalheria #humor",
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.4,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.6,
+      "legibilidade": 9.7,
+      "media_ponderada": 9.41
+    }
+  },
+  {
+    "id": "084",
+    "slug": "astronautas_ouro_sempre_valorizou",
+    "category": "Ouro_e_Prata",
+    "category_label": "Ouro, prata e valorização dos metais",
+    "template_id": "084",
+    "template_key": "always_has_been",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.04,
+          0.62,
+          0.28
+        ],
+        "text": "Espera… ouro 18K sempre valorizou no longo prazo?",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 40,
+        "min_size": 20
+      },
+      {
+        "box": [
+          0.64,
+          0.06,
+          0.97,
+          0.28
+        ],
+        "text": "Sempre valorizou.",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 42,
+        "min_size": 22
+      }
+    ],
+    "handle_pos": "bottom_left_dark",
+    "caption": "Moeda muda, moda muda, tecnologia muda — mas o ouro continua atravessando séculos como reserva de valor.\n\nQuem guarda ouro nunca se arrepende.\n\n#ouro18k #ouro #valorizacao #compradeouro #joalheria",
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.4,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.34
+    }
+  },
+  {
+    "id": "085",
+    "slug": "gus_fring_acessorio_vs_heranca",
+    "category": "Ouro_e_Prata",
+    "category_label": "Ouro, prata e valorização dos metais",
+    "template_id": "085",
+    "template_key": "gus_fring",
+    "style": "classic_impact",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.05,
+          0.03,
+          0.95,
+          0.25
+        ],
+        "text": "VOCÊ COMPRA ACESSÓRIO PRA USAR UM MÊS.\nEU COMPRO OURO 18K PRA VIRAR HERANÇA.",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 48,
+        "min_size": 22
+      },
+      {
+        "box": [
+          0.05,
+          0.82,
+          0.95,
+          0.96
+        ],
+        "text": "NÓS NÃO SOMOS IGUAIS.",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 60,
+        "min_size": 28
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Uma joia de verdade conta histórias de gerações — do avô pro neto, da mãe pra filha.\n\nQualidade atravessa o tempo.\n\n#ouro18k #joias #heranca #joalheria #tradicao",
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.4,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.42
+    }
+  },
+  {
+    "id": "086",
+    "slug": "pergaminho_verdade_ouro_nunca_99",
+    "category": "Ouro_e_Prata",
+    "category_label": "Ouro, prata e valorização dos metais",
+    "template_id": "086",
+    "template_key": "scroll_of_truth",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.16,
+          0.63,
+          0.41,
+          0.87
+        ],
+        "text": "Ouro 18K de verdade nunca vai custar R$ 99",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 26,
+        "min_size": 13
+      }
+    ],
+    "handle_pos": "bottom_right_light",
+    "caption": "Às vezes a verdade dói um pouquinho, mas salva o bolso de cair em cilada!\n\nPrefira sempre prata 925 legítima ou ouro 10K/18K com procedência.\n\n#ouro18k #prata925 #dicasdejoias #joalheria #verdade",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.4,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.6,
+      "legibilidade": 9.4,
+      "media_ponderada": 9.33
+    }
+  },
+  {
+    "id": "087",
+    "slug": "scooby_mascara_promocao_ouro_59",
+    "category": "Ouro_e_Prata",
+    "category_label": "Ouro, prata e valorização dos metais",
+    "template_id": "087",
+    "template_key": "scooby_mask",
+    "style": "labels",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.03,
+          0.02,
+          0.54,
+          0.16
+        ],
+        "text": "“Ouro 18K relâmpago por R$ 59”",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 32,
+        "min_size": 16
+      },
+      {
+        "box": [
+          0.03,
+          0.48,
+          0.56,
+          0.63
+        ],
+        "text": "Latão com banho fino que descasca em 10 dias",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 30,
+        "min_size": 16
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "O mistério sempre acaba resolvido no primeiro banho de piscina ou semana de uso.\n\nOuro 10K, ouro 18K e prata 925 de verdade não descascam!\n\n#ouro18k #ouro10k #prata925 #joias #joalheria",
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.5,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.43
+    }
+  },
+  {
+    "id": "088",
+    "slug": "dragao_ouro_prata_ouro_ecologico",
+    "category": "Ouro_e_Prata",
+    "category_label": "Ouro, prata e valorização dos metais",
+    "template_id": "088",
+    "template_key": "three_headed_dragon",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.03,
+          0.04,
+          0.34,
+          0.24
+        ],
+        "text": "Ouro 18K",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 46,
+        "min_size": 22
+      },
+      {
+        "box": [
+          0.34,
+          0.04,
+          0.66,
+          0.24
+        ],
+        "text": "Prata 925",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 46,
+        "min_size": 22
+      },
+      {
+        "box": [
+          0.66,
+          0.04,
+          0.98,
+          0.28
+        ],
+        "text": "“Anel dourado de R$ 15”",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 38,
+        "min_size": 18
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Três categorias bem diferentes quando o assunto é durabilidade e valor real.\n\nQual metal é o seu favorito no dia a dia: ouro ou prata?\n\n#ouro18k #prata925 #joias #metaisnobres #joalheria",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.4,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.37
+    }
+  },
+  {
+    "id": "089",
+    "slug": "aperto_mao_ourives_1986_2026_ferramentas",
+    "category": "Oficina",
+    "category_label": "Fabricação, ferramentas e oficina",
+    "template_id": "089",
+    "template_key": "epic_handshake",
+    "style": "labels",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.03,
+          0.56,
+          0.36,
+          0.84
+        ],
+        "text": "Ourives raiz de 1986",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 40,
+        "min_size": 20
+      },
+      {
+        "box": [
+          0.64,
+          0.56,
+          0.97,
+          0.84
+        ],
+        "text": "Nova geração da oficina",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 40,
+        "min_size": 20
+      },
+      {
+        "box": [
+          0.22,
+          0.06,
+          0.78,
+          0.28
+        ],
+        "text": "“Ferramenta boa nunca é cara”",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 44,
+        "min_size": 22
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Gerações passam, técnicas evoluem, mas a paixão por ferramenta boa e acabamento impecável continua unindo a oficina.\n\nTradição e tecnologia na mesma bancada!\n\n#ourivesaria #ferramentas #oficina #tradicao #desde1986",
+    "scores": {
+      "humor": 9.1,
+      "identificacao": 9.5,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.34
+    }
+  },
+  {
+    "id": "090",
+    "slug": "buzz_woody_limalha_toda_parte",
+    "category": "Oficina",
+    "category_label": "Fabricação, ferramentas e oficina",
+    "template_id": "090",
+    "template_key": "buzz_everywhere",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.03,
+          0.96,
+          0.22
+        ],
+        "text": "LIMALHA DE OURO E PRATA…",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 58,
+        "min_size": 26
+      },
+      {
+        "box": [
+          0.04,
+          0.76,
+          0.96,
+          0.96
+        ],
+        "text": "LIMALHA POR TODA PARTE!",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 58,
+        "min_size": 26
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "No avental, na gaveta, no sapato… e na oficina nada se desperdiça: cada grãozinho volta pro refino!\n\nCuriosidade real dos bastidores da ourivesaria.\n\n#ourivesaria #oficina #ouro #prata #bastidores",
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.4,
+      "compartilhamento": 9.0,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.25
+    }
+  },
+  {
+    "id": "091",
+    "slug": "chappelle_loja_suprimentos_brocas",
+    "category": "Oficina",
+    "category_label": "Fabricação, ferramentas e oficina",
+    "template_id": "091",
+    "template_key": "yall_got_more",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "O ourives entrando na loja de suprimentos jurando que só ia comprar um pacotinho de serrinha:",
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.75,
+          0.96,
+          0.96
+        ],
+        "text": "VOCÊ TEM MAIS DAQUELAS BROCAS E LIXAS NOVAS?",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 50,
+        "min_size": 24
+      }
+    ],
+    "handle_pos": "top_right_header",
+    "caption": "Entra pra gastar R$ 30 em serrinha, sai com uma sacola inteira de fresas, discos e polidores.\n\nQuem trabalha em oficina nunca sai de mão abanando!\n\n#ourives #ferramentas #oficina #ourivesaria #bancada",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.5,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.34
+    }
+  },
+  {
+    "id": "092",
+    "slug": "roll_safe_nao_perde_ferramenta_na_mao",
+    "category": "Oficina",
+    "category_label": "Fabricação, ferramentas e oficina",
+    "template_id": "092",
+    "template_key": "roll_safe",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.03,
+          0.96,
+          0.25
+        ],
+        "text": "VOCÊ NÃO PODE PERDER A LUPA NA BANCADA",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 52,
+        "min_size": 24
+      },
+      {
+        "box": [
+          0.04,
+          0.73,
+          0.96,
+          0.96
+        ],
+        "text": "SE PROCURAR POR 10 MINUTOS COM ELA PENDURADA NO PESCOÇO",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 44,
+        "min_size": 20
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "A versão ourives de procurar os óculos estando com eles na cabeça.\n\nQuem nunca passou por isso na correria da oficina?\n\n#ourives #oficina #bancada #lupa #humor",
+    "scores": {
+      "humor": 9.3,
+      "identificacao": 9.5,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.41
+    }
+  },
+  {
+    "id": "093",
+    "slug": "bob_imaginacao_anel_amassado_novo",
+    "category": "Oficina",
+    "category_label": "Fabricação, ferramentas e oficina",
+    "template_id": "093",
+    "template_key": "imagination_spongebob",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "Como o cliente acha que o anel amassado e riscado volta a ficar redondinho e brilhando como novo na oficina:",
+    "layers": [
+      {
+        "box": [
+          0.08,
+          0.78,
+          0.92,
+          0.96
+        ],
+        "text": "MÁGICA",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 74,
+        "min_size": 34
+      }
+    ],
+    "handle_pos": "top_right_header",
+    "caption": "Parece mágica, mas é tribulet, martelo de borracha, solda, lixa progressiva e muito cuidado na politriz.\n\nRestauração de joias devolve história e brilho!\n\n#restauracaodejoias #consertodejoias #ourivesaria #polimento #oficina",
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.3,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.5,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.25
+    }
+  },
+  {
+    "id": "094",
+    "slug": "khaby_lame_receita_caseira_vs_flanela",
+    "category": "Educativos",
+    "category_label": "Humor educativo sobre cuidados com joias",
+    "template_id": "094",
+    "template_key": "khaby_lame",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.03,
+          0.06,
+          0.47,
+          0.46
+        ],
+        "text": "Tutoriais da internet misturando pasta de dente, vinagre, sal e papel alumínio pra limpar joia",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 36,
+        "min_size": 18
+      },
+      {
+        "box": [
+          0.03,
+          0.54,
+          0.47,
+          0.94
+        ],
+        "text": "Eu mostrando uma flanela mágica e sabão neutro (sem riscar sua peça)",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 36,
+        "min_size": 18
+      }
+    ],
+    "handle_pos": "bottom_left_light",
+    "caption": "Pasta de dente é abrasiva e pode micro-arranhar o polimento do ouro e da prata — além de estragar pedras sensíveis!\n\nNa dúvida, use flanela própria ou traga pra limpeza profissional.\n\n#cuidadoscomjoias #limpezadejoias #prata925 #ouro18k #dica",
+    "scores": {
+      "humor": 9.4,
+      "identificacao": 9.6,
+      "compartilhamento": 9.6,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.53
+    }
+  },
+  {
+    "id": "095",
+    "slug": "phoebe_joey_prata_925_oxidacao",
+    "category": "Educativos",
+    "category_label": "Humor educativo sobre cuidados com joias",
+    "template_id": "095",
+    "template_key": "phoebe_joey",
+    "style": "boxes",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.02,
+          0.14,
+          0.48,
+          0.24
+        ],
+        "text": "Prata 925",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 5,
+        "max_size": 30,
+        "min_size": 14
+      },
+      {
+        "box": [
+          0.52,
+          0.14,
+          0.98,
+          0.24
+        ],
+        "text": "Prata 925",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 5,
+        "max_size": 30,
+        "min_size": 14
+      },
+      {
+        "box": [
+          0.02,
+          0.39,
+          0.48,
+          0.49
+        ],
+        "text": "oxida com o tempo",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 5,
+        "max_size": 28,
+        "min_size": 14
+      },
+      {
+        "box": [
+          0.52,
+          0.39,
+          0.98,
+          0.49
+        ],
+        "text": "oxida com o tempo",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 5,
+        "max_size": 28,
+        "min_size": 14
+      },
+      {
+        "box": [
+          0.02,
+          0.64,
+          0.48,
+          0.74
+        ],
+        "text": "e volta a brilhar fácil",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 5,
+        "max_size": 28,
+        "min_size": 14
+      },
+      {
+        "box": [
+          0.52,
+          0.64,
+          0.98,
+          0.74
+        ],
+        "text": "e volta a brilhar fácil",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 5,
+        "max_size": 28,
+        "min_size": 14
+      },
+      {
+        "box": [
+          0.02,
+          0.88,
+          0.48,
+          0.99
+        ],
+        "text": "Então não é falsa!",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 5,
+        "max_size": 28,
+        "min_size": 14
+      },
+      {
+        "box": [
+          0.52,
+          0.87,
+          0.98,
+          0.99
+        ],
+        "text": "Escureceu porque é falsa!",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 5,
+        "max_size": 26,
+        "min_size": 13
+      }
+    ],
+    "handle_pos": "top_right_dark",
+    "caption": "Já salvou esse post pra mandar da próxima vez que alguém falar que prata verdadeira não escurece?\n\nPrata 925 e 950 legítimas oxidam na superfície e voltam a brilhar como novas!\n\n#prata925 #prata950 #cuidadoscomjoias #friends #dicasdejoias",
+    "scores": {
+      "humor": 9.5,
+      "identificacao": 9.6,
+      "compartilhamento": 9.6,
+      "fidelidade": 9.6,
+      "legibilidade": 9.2,
+      "media_ponderada": 9.53
+    }
+  },
+  {
+    "id": "096",
+    "slug": "boromir_perfume_direto_perola",
+    "category": "Educativos",
+    "category_label": "Humor educativo sobre cuidados com joias",
+    "template_id": "096",
+    "template_key": "one_does_not_simply",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.03,
+          0.96,
+          0.26
+        ],
+        "text": "NÃO SE PASSA PERFUME DIRETO NA PÉROLA",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 50,
+        "min_size": 22
+      },
+      {
+        "box": [
+          0.04,
+          0.72,
+          0.96,
+          0.96
+        ],
+        "text": "E ESPERA QUE O BRILHO DURE PRA SEMPRE",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 50,
+        "min_size": 22
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Regra de ouro pra pérolas e pedras delicadas: a joia é sempre a última coisa que você coloca e a primeira que você tira.\n\nPasse perfume, espere secar e só depois vista sua joia!\n\n#perolas #cuidadoscomjoias #joias #dicas #joalheria",
+    "scores": {
+      "humor": 8.9,
+      "identificacao": 9.3,
+      "compartilhamento": 9.2,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.23
+    }
+  },
+  {
+    "id": "097",
+    "slug": "morpheus_tirar_aneis_academia",
+    "category": "Educativos",
+    "category_label": "Humor educativo sobre cuidados com joias",
+    "template_id": "097",
+    "template_key": "morpheus",
+    "style": "classic_impact",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.04,
+          0.03,
+          0.96,
+          0.22
+        ],
+        "text": "E SE EU TE DISSER",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 60,
+        "min_size": 28
+      },
+      {
+        "box": [
+          0.04,
+          0.7,
+          0.96,
+          0.96
+        ],
+        "text": "QUE TIRAR OS ANÉIS NA ACADEMIA EVITA AMASSAR O ARO E SOLTAR AS PEDRAS?",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 44,
+        "min_size": 20
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "A barra de ferro da academia é muito mais dura que o ouro 18K e a prata 925 — o atrito risca, ovaliza o anel e pode até machucar o dedo.\n\nTreine seguro e preserve suas joias!\n\n#academia #cuidadoscomjoias #aliancas #ouro18k #dica",
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.4,
+      "compartilhamento": 9.3,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.3
+    }
+  },
+  {
+    "id": "098",
+    "slug": "flex_tape_relogio_pilha_pulseira",
+    "category": "Relojoaria",
+    "category_label": "Relojoaria e consertos",
+    "template_id": "098",
+    "template_key": "flex_tape",
+    "style": "labels",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#111114",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.54,
+          0.04,
+          0.97,
+          0.3
+        ],
+        "text": "Relógio parado há 2 anos com a pulseira solta",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 34,
+        "min_size": 18
+      },
+      {
+        "box": [
+          0.05,
+          0.74,
+          0.95,
+          0.95
+        ],
+        "text": "Troca de pilha + pino novo em 10 minutos na oficina",
+        "font": "arial_bold",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 6,
+        "max_size": 38,
+        "min_size": 18
+      }
+    ],
+    "handle_pos": "top_left_dark",
+    "caption": "Aquele relógio que você gostava tanto e ficou esquecido na gaveta quase sempre volta à vida em minutos!\n\nTraga pra uma revisão na nossa relojoaria.\n\n#relojoaria #relogios #trocapilha #consertoderelogios #oficina",
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.3,
+      "compartilhamento": 9.0,
+      "fidelidade": 9.5,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.2
+    }
+  },
+  {
+    "id": "099",
+    "slug": "simpsons_parafuso_05mm_tapete",
+    "category": "Relojoaria",
+    "category_label": "Relojoaria e consertos",
+    "template_id": "099",
+    "template_key": "worst_day_simpsons",
+    "style": "twitter_top",
+    "preferred_format": "Feed Quadrado (1080×1080)",
+    "matte_bg": "#FFFFFF",
+    "top_header": "Aprendiz: “Deixei cair um parafuso de 0,5 mm do relógio no chão, é o pior dia da minha vida!”\nO relojoeiro veterano:",
+    "layers": [
+      {
+        "box": [
+          0.05,
+          0.78,
+          0.95,
+          0.96
+        ],
+        "text": "O PIOR DIA DA SUA VIDA… ATÉ AGORA.",
+        "font": "impact",
+        "color": "#FFFFFF",
+        "stroke_color": "#000000",
+        "stroke_width": 7,
+        "max_size": 52,
+        "min_size": 24
+      }
+    ],
+    "handle_pos": "top_right_header",
+    "caption": "Quem mexe com micro-parafuso e mola de relógio sabe que o chão da oficina tem um portal dimensional próprio.\n\nPaciência e imã salvam o dia!\n\n#relojoaria #relogios #relojoeiro #oficina #humor",
+    "scores": {
+      "humor": 9.2,
+      "identificacao": 9.3,
+      "compartilhamento": 9.1,
+      "fidelidade": 9.6,
+      "legibilidade": 9.6,
+      "media_ponderada": 9.3
+    }
+  },
+  {
+    "id": "100",
+    "slug": "jim_quadro_pilha_vazada_relogio",
+    "category": "Relojoaria",
+    "category_label": "Relojoaria e consertos",
+    "template_id": "100",
+    "template_key": "jim_whiteboard",
+    "style": "boxes",
+    "preferred_format": "Feed Vertical (1080×1350)",
+    "matte_bg": "#FFFFFF",
+    "top_header": null,
+    "layers": [
+      {
+        "box": [
+          0.07,
+          0.08,
+          0.52,
+          0.34
+        ],
+        "text": "Deixar o relógio parado na gaveta com a pilha gasta faz ela vazar e oxidar a máquina",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 28,
+        "min_size": 14
+      },
+      {
+        "box": [
+          0.06,
+          0.57,
+          0.54,
+          0.9
+        ],
+        "text": "Trocar a pilha assim que parar custa uma fração de um conserto completo",
+        "font": "segoe_bold",
+        "color": "#111111",
+        "max_size": 32,
+        "min_size": 15
+      }
+    ],
+    "handle_pos": "bottom_right_dark",
+    "caption": "Dica real de relojoeiro: se o seu relógio parou, não deixe meses com a pilha velha lá dentro!\n\nUma troca rápida protege o mecanismo e evita dor de cabeça.\n\n#relojoaria #trocapilha #relogios #manutencao #dica",
+    "scores": {
+      "humor": 9.0,
+      "identificacao": 9.4,
+      "compartilhamento": 9.4,
+      "fidelidade": 9.6,
+      "legibilidade": 9.5,
+      "media_ponderada": 9.32
+    }
   }
 ]

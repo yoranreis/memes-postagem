@@ -1,4 +1,4 @@
-# Relatório de Avaliação Editorial e Inspeção Visual — 50 Memes
+# Relatório de Avaliação Editorial e Inspeção Visual — 100 Memes
 
 > **Aviso metodológico:** As pontuações abaixo são estimativas editoriais internas para curadoria e priorização (escala 0 a 10), e não previsões comprovadas de desempenho algorítmico.
 
@@ -14,9 +14,9 @@
 
 ## Resumo Estatístico do Acervo
 
-- **Total avaliado e aprovado no acervo final:** 50 memes (todos ≥ 8,0/10)
-- **Média ponderada geral:** 9.37/10
-- **Menor nota ponderada:** 9.13/10
+- **Total avaliado e aprovado no acervo final:** 100 memes (todos ≥ 8,0/10)
+- **Média ponderada geral:** 9.36/10
+- **Menor nota ponderada:** 9.07/10
 - **Maior nota ponderada:** 9.70/10
 
 ## Registro da Inspeção Visual Real (Fase 7)
@@ -34,7 +34,7 @@ Todos os 50 memes exportados foram inspecionados visualmente em folhas de contat
 9. **#046 (Change My Mind):** Correção da inclinação do texto para `+7°`, alinhado exatamente ao ângulo da placa original.
 10. **#047 (Is This a Pigeon?):** Reposicionamento da legenda do personagem para o peito, liberando totalmente o rosto e os óculos.
 
-## Tabela Completa de Avaliações (50 Memes)
+## Tabela Completa de Avaliações (100 Memes)
 
 | ID | Categoria | Template | Humor (30%) | Ident. (25%) | Compart. (20%) | Fidel. (15%) | Legib. (10%) | Média | Nitidez (Laplaciano) |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -88,3 +88,53 @@ Todos os 50 memes exportados foram inspecionados visualmente em folhas de contat
 | #048 | Relojoaria | El Risitas | 9.4 | 9.4 | 9.3 | 9.4 | 9.5 | **9.39** | 54.2 |
 | #049 | Relojoaria | Leonardo DiCaprio Rindo (Django) | 9.3 | 9.3 | 9.2 | 9.5 | 9.6 | **9.34** | 19.8 |
 | #050 | Relojoaria | Ursinho Pooh de Smoking (Tuxedo Pooh) | 8.9 | 9.3 | 9.0 | 9.6 | 9.6 | **9.20** | 174.1 |
+| #051 | Ourivesaria | 0 Dias Sem... (Lenny, Os Simpsons) | 9.2 | 9.5 | 9.1 | 9.5 | 9.5 | **9.33** | 88.0 |
+| #052 | Ourivesaria | Futurama Fry (Não Sei Se...) | 9.1 | 9.6 | 9.0 | 9.6 | 9.6 | **9.33** | 323.6 |
+| #053 | Ourivesaria | It Ain't Much, But It's Honest Work | 8.9 | 9.4 | 9.1 | 9.5 | 9.6 | **9.23** | 266.5 |
+| #054 | Ourivesaria | Salt Bae | 9.2 | 9.4 | 9.2 | 9.5 | 9.6 | **9.34** | 103.3 |
+| #055 | Ourivesaria | Lula Molusco na Janela (Squidward Window) | 9.1 | 9.5 | 9.2 | 9.6 | 9.6 | **9.34** | 468.3 |
+| #056 | Ourivesaria | Evil Kermit | 9.0 | 9.4 | 9.0 | 9.5 | 9.6 | **9.23** | 16.2 |
+| #057 | Ourivesaria | AJ Styles & Undertaker | 9.4 | 9.6 | 9.4 | 9.6 | 9.5 | **9.49** | 17.0 |
+| #058 | Ourivesaria | Charlie Conspiracy (Pepe Silvia) | 9.1 | 9.4 | 9.1 | 9.5 | 9.5 | **9.28** | 110.6 |
+| #059 | Ourivesaria | Tipos de Dor de Cabeça (Types of Headaches) | 9.2 | 9.5 | 9.2 | 9.5 | 9.3 | **9.33** | 1049.5 |
+| #060 | Ourivesaria | Trem Atingindo Ônibus Escolar | 9.2 | 9.4 | 9.3 | 9.5 | 9.5 | **9.34** | 31.5 |
+| #061 | Ourivesaria | Success Kid | 8.8 | 9.3 | 8.7 | 9.6 | 9.6 | **9.11** | 61.5 |
+| #062 | Ourivesaria | Bad Luck Brian | 9.0 | 9.5 | 8.9 | 9.5 | 9.6 | **9.24** | 792.2 |
+| #063 | Ourivesaria | Where Banana (Macacos no Sofá) | 9.4 | 9.6 | 9.3 | 9.5 | 9.6 | **9.46** | 20.7 |
+| #064 | Ourivesaria | Running Away Balloon | 9.1 | 9.4 | 9.1 | 9.6 | 9.4 | **9.28** | 156.5 |
+| #065 | Ourivesaria | You Know, I'm Something of a Scientist Myself | 9.2 | 9.3 | 9.2 | 9.6 | 9.6 | **9.32** | 65.6 |
+| #066 | Relacionamentos | They Don't Know (Wojak na Festa) | 9.2 | 9.5 | 9.5 | 9.6 | 9.6 | **9.43** | 8086.9 |
+| #067 | Relacionamentos | Whisper and Goosebumps (Sussurro no Ouvido) | 9.3 | 9.5 | 9.6 | 9.6 | 9.6 | **9.48** | 265.6 |
+| #068 | Relacionamentos | Overly Attached Girlfriend | 9.3 | 9.6 | 9.6 | 9.5 | 9.5 | **9.48** | 121.5 |
+| #069 | Relacionamentos | The Rock Driving | 9.4 | 9.5 | 9.5 | 9.6 | 9.5 | **9.48** | 647.8 |
+| #070 | Relacionamentos | Dois Caminhos (Dramatic Crossroads) | 9.0 | 9.4 | 9.3 | 9.5 | 9.4 | **9.28** | 2755.7 |
+| #071 | Relacionamentos | Soldado Protegendo Criança (Silent Protector) | 9.2 | 9.3 | 9.2 | 9.5 | 9.4 | **9.29** | 696.5 |
+| #072 | Relacionamentos | I Should Buy a Boat Cat (Gato no Jornal) | 9.3 | 9.5 | 9.5 | 9.6 | 9.6 | **9.46** | 11.9 |
+| #073 | Relacionamentos | Efeito Dominó (Domino Effect) | 9.2 | 9.4 | 9.4 | 9.5 | 9.5 | **9.36** | 19.7 |
+| #074 | Relacionamentos | Sleeping Shaq (Real Shit) | 9.1 | 9.4 | 9.4 | 9.5 | 9.5 | **9.33** | 354.1 |
+| #075 | Relacionamentos | Marked Safe From | 9.0 | 9.4 | 9.3 | 9.5 | 9.6 | **9.30** | 741.4 |
+| #076 | Atendimento | Vovó na Internet (Grandma Finds The Internet) | 9.4 | 9.6 | 9.3 | 9.5 | 9.6 | **9.46** | 513.2 |
+| #077 | Atendimento | They're The Same Picture (Pam, The Office) | 9.3 | 9.5 | 9.3 | 9.6 | 9.4 | **9.40** | 411.9 |
+| #078 | Atendimento | Willy Wonka Irônico (Condescending Wonka) | 9.3 | 9.5 | 9.4 | 9.6 | 9.6 | **9.45** | 26.3 |
+| #079 | Atendimento | You Guys Are Getting Paid? | 9.3 | 9.4 | 9.5 | 9.5 | 9.5 | **9.42** | 240.5 |
+| #080 | Atendimento | Bill Lumbergh (Seria Ótimo) | 9.0 | 9.4 | 9.1 | 9.6 | 9.6 | **9.27** | 122.7 |
+| #081 | Atendimento | Reunião de Diretoria (Boardroom Meeting Suggestion) | 8.9 | 9.1 | 9.0 | 9.4 | 9.2 | **9.07** | 7174.4 |
+| #082 | Atendimento | Oprah (You Get a Car) | 9.0 | 9.3 | 9.2 | 9.5 | 9.5 | **9.24** | 154.3 |
+| #083 | Atendimento | Grumpy Cat | 9.3 | 9.4 | 9.3 | 9.6 | 9.7 | **9.41** | 59.6 |
+| #084 | Ouro_e_Prata | Always Has Been (Astronautas) | 9.1 | 9.4 | 9.3 | 9.6 | 9.6 | **9.34** | 415.6 |
+| #085 | Ouro_e_Prata | Gus Fring (Nós Não Somos Iguais) | 9.3 | 9.4 | 9.4 | 9.6 | 9.6 | **9.42** | 1021.8 |
+| #086 | Ouro_e_Prata | O Pergaminho da Verdade (The Scroll of Truth) | 9.2 | 9.4 | 9.2 | 9.6 | 9.4 | **9.33** | 1043.6 |
+| #087 | Ouro_e_Prata | Scooby-Doo Tirando a Máscara | 9.3 | 9.5 | 9.4 | 9.6 | 9.5 | **9.43** | 130.8 |
+| #088 | Ouro_e_Prata | Dragão de Três Cabeças (King Ghidorah) | 9.2 | 9.4 | 9.3 | 9.6 | 9.6 | **9.37** | 3639.9 |
+| #089 | Oficina | Aperto de Mão Épico (Epic Handshake) | 9.1 | 9.5 | 9.2 | 9.6 | 9.6 | **9.34** | 70.9 |
+| #090 | Oficina | Buzz e Woody (X Por Toda Parte) | 9.0 | 9.4 | 9.0 | 9.6 | 9.6 | **9.25** | 18.9 |
+| #091 | Oficina | Y'all Got Any More Of That | 9.2 | 9.5 | 9.1 | 9.5 | 9.6 | **9.34** | 37.0 |
+| #092 | Oficina | Roll Safe (Pensa Comigo) | 9.3 | 9.5 | 9.3 | 9.6 | 9.5 | **9.41** | 113.6 |
+| #093 | Oficina | Bob Esponja Imaginação | 9.0 | 9.3 | 9.2 | 9.5 | 9.6 | **9.25** | 1002.9 |
+| #094 | Educativos | Khaby Lame (É Simples Assim) | 9.4 | 9.6 | 9.6 | 9.6 | 9.5 | **9.53** | 329.7 |
+| #095 | Educativos | Phoebe Ensinando o Joey (Friends) | 9.5 | 9.6 | 9.6 | 9.6 | 9.2 | **9.53** | 431.9 |
+| #096 | Educativos | Boromir (Não Se Faz Simplesmente) | 8.9 | 9.3 | 9.2 | 9.6 | 9.6 | **9.23** | 85.2 |
+| #097 | Educativos | Morpheus (E Se Eu Te Disser) | 9.0 | 9.4 | 9.3 | 9.6 | 9.5 | **9.30** | 12.2 |
+| #098 | Relojoaria | Flex Tape (Resolvendo o Vazamento) | 9.0 | 9.3 | 9.0 | 9.5 | 9.5 | **9.20** | 406.8 |
+| #099 | Relojoaria | Homer e Bart (O Pior Dia... Até Agora) | 9.2 | 9.3 | 9.1 | 9.6 | 9.6 | **9.30** | 702.6 |
+| #100 | Relojoaria | Jim Halpert no Quadro Branco (The Office) | 9.0 | 9.4 | 9.4 | 9.6 | 9.5 | **9.32** | 215.2 |

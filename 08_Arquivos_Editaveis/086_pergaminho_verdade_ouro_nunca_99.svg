@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1043" viewBox="0 0 1080 1043">
+  <rect width="1080" height="1043" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_086_scroll_of_truth.jpg" x="0" y="0" width="1080" height="1043" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="307" y="743" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#111111">
+      <tspan x="307" dy="0">Ouro 18K de</tspan>
+      <tspan x="307" dy="43">verdade nunca vai</tspan>
+      <tspan x="307" dy="43">custar R$ 99</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/06_selo_meme_escuro.png" x="873" y="995" width="193" height="34"/>
+  </g>
+</svg>

@@ -1,8 +1,8 @@
 # Acervo de Memes — Reis das Joias (`@reisdasjoiasoficial`)
 
-Acervo inicial de **50 memes estáticos originais** desenvolvidos especialmente para o universo de joalheria, ourivesaria artesanal, atendimento em loja e relojoaria da **Reis das Joias** (desde 1986 — [reisdasjoias.com.br](https://www.reisdasjoias.com.br)).
+Acervo de **100 memes estáticos originais** desenvolvidos especialmente para o universo de joalheria, ourivesaria artesanal, atendimento em loja e relojoaria da **Reis das Joias** (desde 1986 — [reisdasjoias.com.br](https://www.reisdasjoias.com.br)), todos já com a **marca d'água oficial da loja** (`00_Marca_Dagua/`).
 
-> **REGRA PERMANENTE DO PROJETO:** Todos os 50 memes utilizam **templates reais e originais da internet**, preservando integralmente personagens, fotos, expressões e estética reconhecível. **Nenhuma imagem foi gerada ou recriada com IA.**
+> **REGRA PERMANENTE DO PROJETO:** Todos os 100 memes utilizam **templates reais, originais e distintos da internet**, preservando integralmente personagens, fotos, expressões e estética reconhecível. **Nenhuma imagem foi gerada ou recriada com IA.**
 
 ---
 
@@ -14,18 +14,18 @@ Acervo inicial de **50 memes estáticos originais** desenvolvidos especialmente 
 
 ---
 
-## Distribuição do Acervo (50 Memes)
+## Distribuição do Acervo (100 Memes)
 
 | Categoria | Quantidade |
 |---|---:|
-| Rotina e dificuldades dos ourives | 15 |
-| Relacionamentos, namoro e casamento | 10 |
-| Atendimento e situações de balcão | 8 |
-| Ouro, prata e valorização dos metais | 5 |
-| Fabricação, ferramentas e oficina | 5 |
-| Humor educativo sobre cuidados com joias | 4 |
-| Relojoaria e consertos | 3 |
-| **Total** | **50** |
+| Rotina e dificuldades dos ourives | 30 |
+| Relacionamentos, namoro e casamento | 20 |
+| Atendimento e situações de balcão | 16 |
+| Ouro, prata e valorização dos metais | 10 |
+| Fabricação, ferramentas e oficina | 10 |
+| Humor educativo sobre cuidados com joias | 8 |
+| Relojoaria e consertos | 6 |
+| **Total** | **100** |
 
 ---
 
@@ -34,25 +34,25 @@ Acervo inicial de **50 memes estáticos originais** desenvolvidos especialmente 
 ```text
 ReisDasJoias-Memes/
 ├── 00_Marca_Dagua/              # Kit oficial de marca d'água transparente (branca, escura, dourada e selos)
-├── 01_Templates_Originais/      # 50 templates originais intactos + templates_manifest.json
-├── 02_Memes_Editados/           # 50 memes finalizados em proporção nativa, por categoria
-│   ├── Ourivesaria/             # 15 memes
-│   ├── Relacionamentos/         # 10 memes
-│   ├── Atendimento/             # 8 memes
-│   ├── Ouro_e_Prata/            # 5 memes
-│   ├── Oficina/                 # 5 memes
-│   ├── Educativos/              # 4 memes
-│   └── Relojoaria/              # 3 memes
-├── 03_Feed_Quadrado/            # 50 versões 1080×1080 sem recorte e sem distorção
-├── 04_Feed_Vertical/            # 50 versões 1080×1350 (4:5)
-├── 05_Stories/                  # 50 versões 1080×1920 (9:16 com área segura)
-├── 06_Legendas/                 # 50 arquivos .txt individuais + todas_legendas.md/.csv
+├── 01_Templates_Originais/      # 100 templates originais intactos + templates_manifest.json
+├── 02_Memes_Editados/           # 100 memes finalizados em proporção nativa, por categoria
+│   ├── Ourivesaria/             # 30 memes
+│   ├── Relacionamentos/         # 20 memes
+│   ├── Atendimento/             # 16 memes
+│   ├── Ouro_e_Prata/            # 10 memes
+│   ├── Oficina/                 # 10 memes
+│   ├── Educativos/              # 8 memes
+│   └── Relojoaria/              # 6 memes
+├── 03_Feed_Quadrado/            # 100 versões 1080×1080 sem recorte e sem distorção
+├── 04_Feed_Vertical/            # 100 versões 1080×1350 (4:5)
+├── 05_Stories/                  # 100 versões 1080×1920 (9:16 com área segura)
+├── 06_Legendas/                 # 100 arquivos .txt individuais + todas_legendas.md/.csv
 ├── 07_Pendentes_de_Direitos/    # Fila de revisão de direitos + RELATORIO_PENDENTES.md
-├── 08_Arquivos_Editaveis/       # 50 arquivos SVG editáveis em camadas + memes_spec.json
-├── 09_Scripts/                  # Pipeline Python reutilizável (download, edição, docs)
-├── 10_Documentacao/             # 105 ideias, avaliação, fontes/direitos, Top 10, calendário 30 dias e doc técnica
+├── 08_Arquivos_Editaveis/       # 100 arquivos SVG editáveis em camadas + memes_spec.json
+├── 09_Scripts/                  # Pipeline Python reutilizável (download, marca d'água, edição, docs)
+├── 10_Documentacao/             # Ideias, avaliação, fontes/direitos, Top 10, calendário e doc técnica
 ├── galeria.html                 # Galeria interativa local (100% offline)
-├── memes.json                   # Base completa de metadados dos 50 memes
+├── memes.json                   # Base completa de metadados dos 100 memes
 ├── memes_data.js                # Espelho JS de memes.json para compatibilidade file://
 └── README.md                    # Este guia
 ```

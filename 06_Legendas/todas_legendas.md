@@ -649,3 +649,653 @@ Um ajuste ou solda bem feita devolve a vida útil dos seus óculos.
 
 #consertodeoculos #oculos #oficina #relojoaria #reisdasjoias
 ```
+
+## #051 — 0 Dias Sem... (Lenny, Os Simpsons) (`Ourivesaria`)
+- **Arquivo:** `051_simpsons_0_dias_sem_cair_pedra.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.33/10
+
+```text
+O recorde da oficina continua intacto desde 1986: zero dias seguidos.
+
+Todo ourives já desenvolveu visão de águia pra achar peça de 1 mm no piso.
+
+#ourives #ourivesaria #bancada #oficinadejoias #humor
+```
+
+## #052 — Futurama Fry (Não Sei Se...) (`Ourivesaria`)
+- **Arquivo:** `052_fry_risco_ou_reflexo_lampada.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.33/10
+
+```text
+Gira o anel pra esquerda, gira pra direita, muda o ângulo da luz… e respira aliviado quando era só reflexo.
+
+Quem trabalha com polimento espelhado entende esse susto.
+
+#polimento #ourivesaria #joalheriaartesanal #ourives #bancada
+```
+
+## #053 — It Ain't Much, But It's Honest Work (`Ourivesaria`)
+- **Arquivo:** `053_honest_work_3_horas_polindo.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.23/10
+
+```text
+O cliente vê o brilho pronto em 5 segundos — a oficina sabe cada etapa invisível que fez aquela peça nascer perfeita.
+
+Orgulho de cada joia feita à mão.
+
+#ourivesaria #joalheriaartesanal #oficinapropria #joias #artesanato
+```
+
+## #054 — Salt Bae (`Ourivesaria`)
+- **Arquivo:** `054_salt_bae_borax_ouro_derretendo.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.34/10
+
+```text
+A alquimia da ourivesaria tem todo um estilo próprio.
+
+Sem bórax na medida certa, não existe fundição limpa!
+
+#fundicao #ourivesaria #ouro18k #ourives #bastidores
+```
+
+## #055 — Lula Molusco na Janela (Squidward Window) (`Ourivesaria`)
+- **Arquivo:** `055_lula_molusco_sexta_18h_casamento.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.34/10
+
+```text
+No dia seguinte os noivos dizem “sim” com as alianças brilhando — e o cansaço vira orgulho na hora.
+
+Compromisso com quem confia na nossa oficina.
+
+#ourives #aliancas #casamento #oficinadejoias #bastidores
+```
+
+## #056 — Evil Kermit (`Ourivesaria`)
+- **Arquivo:** `056_evil_kermit_arrumar_bancada_vs_novo_anel.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.23/10
+
+```text
+Quando você olha no relógio já são 20h30 e você ainda está escolhendo a lixa.
+
+Quem ama o que faz nunca consegue parar na metade de uma peça.
+
+#ourivesaria #ourives #bancada #joalheria #rotina
+```
+
+## #057 — AJ Styles & Undertaker (`Ourivesaria`)
+- **Arquivo:** `057_undertaker_sexta_17h50_correntes.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.49/10
+
+```text
+Sexta-feira às 17h50 sempre tem aquele plot twist clássico no balcão.
+
+E a gente ainda dá um jeito de salvar o look da festa!
+
+#ourives #consertodejoias #joalheria #comercio #sextafeira
+```
+
+## #058 — Charlie Conspiracy (Pepe Silvia) (`Ourivesaria`)
+- **Arquivo:** `058_charlie_conspiracy_ajuste_1_numero.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.28/10
+
+```text
+Parece simples de fora, mas mexer na curvatura de um anel cravado exige precisão milimétrica pra nenhuma pedra afrouxar.
+
+Por isso oficina própria faz toda a diferença!
+
+#ourivesaria #ajustedeanel #cravacao #joalheriaartesanal #ourives
+```
+
+## #059 — Tipos de Dor de Cabeça (Types of Headaches) (`Ourivesaria`)
+- **Arquivo:** `059_dor_de_cabeca_medida_errada.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.33/10
+
+```text
+A gente respira fundo, sorri com elegância e ajusta o aro na bancada de novo.
+
+Dica: sempre confirme a medida na aneleira antes de encomendar!
+
+#ourivesaria #aneis #aliancas #oficina #joalheria
+```
+
+## #060 — Trem Atingindo Ônibus Escolar (`Ourivesaria`)
+- **Arquivo:** `060_trem_onibus_almoco_casamento_16h.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.34/10
+
+```text
+A marmita esfria, mas o noivo não entra no altar sem a aliança ajustada e brilhando.
+
+Missão dada é missão cumprida!
+
+#ourives #casamento #aliancas #oficinadejoias #rotina
+```
+
+## #061 — Success Kid (`Ourivesaria`)
+- **Arquivo:** `061_success_kid_tribulet_aro_exato.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.11/10
+
+```text
+Pequenas vitórias de bancada que deixam o dia do ourives mais leve.
+
+Precisão que vem com o tempo de oficina!
+
+#ourivesaria #ourives #bancada #aneis #joiasartesanais
+```
+
+## #062 — Bad Luck Brian (`Ourivesaria`)
+- **Arquivo:** `062_bad_luck_brian_broca_quebrada.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.24/10
+
+```text
+Quem já passou por isso sentiu um arrepio só de ler a frase.
+
+Aí começa a operação resgate com paciência cirúrgica.
+
+#ourives #ourivesaria #oficina #joalheriaartesanal #bancada
+```
+
+## #063 — Where Banana (Macacos no Sofá) (`Ourivesaria`)
+- **Arquivo:** `063_where_monkey_cade_a_pedra.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.46/10
+
+```text
+Regra número 1 da oficina: ouviu o barulhinho, congela igual estátua até achar!
+
+Todo mundo já virou detetive de lanterna no chão.
+
+#ourivesaria #cravacao #oficinadejoias #pedraspreciosas #ourives
+```
+
+## #064 — Running Away Balloon (`Ourivesaria`)
+- **Arquivo:** `064_balao_sexta_livre_gravacao_amanha.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.28/10
+
+```text
+Aquele pedido de última hora que a gente quase sempre acaba abraçando pra não deixar ninguém na mão.
+
+Quem trabalha em oficina própria sabe bem!
+
+#ourivesaria #gravacaoalaser #polimento #oficina #sextafeira
+```
+
+## #065 — You Know, I'm Something of a Scientist Myself (`Ourivesaria`)
+- **Arquivo:** `065_cientista_liga_ouro_18k.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.32/10
+
+```text
+Ourivesaria é arte, mas também é muita química, metalurgia e matemática na ponta do dedo.
+
+Curiosidade: ouro 18K tem exatamente 75% de ouro puro (750)!
+
+#ouro18k #ourivesaria #metalurgia #joias #curiosidades
+```
+
+## #066 — They Don't Know (Wojak na Festa) (`Relacionamentos`)
+- **Arquivo:** `066_they_dont_know_alianca_no_bolso.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.43/10
+
+```text
+O coração a 180 bpm, a mão conferindo o bolso a cada 3 minutos e o segredo mais bem guardado da noite.
+
+Quem já passou por esse nervosismo bom?
+
+#pedidodecasamento #noivado #aliancas #relacionamento #surpresa
+```
+
+## #067 — Whisper and Goosebumps (Sussurro no Ouvido) (`Relacionamentos`)
+- **Arquivo:** `067_sussurro_arrepio_gravar_data_alianca.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.48/10
+
+```text
+Existem frases românticas… e existe essa aí que arrepia na hora.
+
+Manda pra pessoa que você quer ouvir falando isso!
+
+#aliancas #ouro18k #gravacaoalaser #casal #romance
+```
+
+## #068 — Overly Attached Girlfriend (`Relacionamentos`)
+- **Arquivo:** `068_namorada_print_aro_endereco_loja.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.48/10
+
+```text
+A gente agradece de coração quem facilita a vida do namorado e já manda até o número do aro certo!
+
+Sem chance de erro no presente.
+
+#aliancas #namoro #indireta #casal #joalheria
+```
+
+## #069 — The Rock Driving (`Relacionamentos`)
+- **Arquivo:** `069_the_rock_presente_anel_simples.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.48/10
+
+```text
+Simples, clássico, atemporal e que dura a vida inteira — ela tem ótimo gosto!
+
+Marque quem também gosta de presentes “simples”.
+
+#solitario #ouro18k #presente #casal #joias
+```
+
+## #070 — Dois Caminhos (Dramatic Crossroads) (`Relacionamentos`)
+- **Arquivo:** `070_dois_caminhos_alianca_vs_enrolar.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.28/10
+
+```text
+Um caminho leva à paz e a um sorriso inesquecível. O outro… bom, boa sorte!
+
+Qual lado você escolhe?
+
+#aliancas #namoro #casamento #relacionamento #humor
+```
+
+## #071 — Soldado Protegendo Criança (Silent Protector) (`Relacionamentos`)
+- **Arquivo:** `071_soldado_equipe_guardando_segredo_noivado.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.29/10
+
+```text
+Quando a namorada entra na loja na semana anterior, a gente disfarça melhor que agente secreto.
+
+Sigilo profissional nível máximo!
+
+#noivado #pedidodecasamento #aliancas #joalheria #bastidores
+```
+
+## #072 — I Should Buy a Boat Cat (Gato no Jornal) (`Relacionamentos`)
+- **Arquivo:** `072_gato_jornal_deveria_comprar_alianca.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.46/10
+
+```text
+A pressão silenciosa do grupo de amigos nunca falha.
+
+Marca aquele amigo que já está sentindo o chamado!
+
+#aliancas #namoro #casamento #amigos #memesbr
+```
+
+## #073 — Efeito Dominó (Domino Effect) (`Relacionamentos`)
+- **Arquivo:** `073_domino_so_uma_olhadinha_casamento.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.36/10
+
+```text
+Tudo começa com uma “olhadinha sem compromisso” na vitrine… e termina com convite de casamento!
+
+Quem já viveu esse efeito dominó?
+
+#casamento #noivos #aliancas #relacionamento #joalheria
+```
+
+## #074 — Sleeping Shaq (Real Shit) (`Relacionamentos`)
+- **Arquivo:** `074_shaq_louca_vs_escolher_aliancas.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.33/10
+
+```text
+Em 4 segundos já está de banho tomado, perfumado e esperando na porta!
+
+Manda pra quem desperta na hora certa.
+
+#aliancas #casal #namoro #joalheria #humor
+```
+
+## #075 — Marked Safe From (`Relacionamentos`)
+- **Arquivo:** `075_marked_safe_aniversario_casamento.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.3/10
+
+```text
+Mais um ano vencendo na vida com organização — ou pelo menos com uma corrida estratégica antes da loja fechar!
+
+Compartilha com quem precisa desse lembrete.
+
+#casamento #aniversariodecasamento #presente #joias #relacionamento
+```
+
+## #076 — Vovó na Internet (Grandma Finds The Internet) (`Atendimento`)
+- **Arquivo:** `076_vovo_internet_print_borrado_2012.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.46/10
+
+```text
+A foto tem 12 pixels, foi tirada no escuro… e mesmo assim a gente desenha junto e faz a joia dos sonhos sair do papel!
+
+Personalização de verdade é isso.
+
+#joiaspersonalizadas #ourivesaria #atendimento #joalheria #balcao
+```
+
+## #077 — They're The Same Picture (Pam, The Office) (`Atendimento`)
+- **Arquivo:** `077_pam_mesma_foto_ouro_vs_anuncio_39.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.4/10
+
+```text
+Na tela do celular tudo parece idêntico — mas quem segura ouro maciço na mão sente a diferença no primeiro segundo.
+
+Qualidade se comprova no peso e no tempo.
+
+#ouro18k #joias #joalheria #atendimento #qualidade
+```
+
+## #078 — Willy Wonka Irônico (Condescending Wonka) (`Atendimento`)
+- **Arquivo:** `078_wonka_ouro_18k_por_49_internet.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.45/10
+
+```text
+Atenção redobrada com ofertas boas demais pra ser verdade: ouro tem cotação internacional diária.
+
+Na dúvida, compre sempre de quem garante o teor do metal!
+
+#ouro18k #joalheria #dica #comercio #qualidade
+```
+
+## #079 — You Guys Are Getting Paid? (`Atendimento`)
+- **Arquivo:** `079_getting_paid_amigo_solteiro_balcao.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.42/10
+
+```text
+Mas calma: sempre dá pra sair da loja com uma corrente ou um relógio de presente pra si mesmo!
+
+Marca o amigo solteiro do grupo.
+
+#solteiro #aliancas #amigos #joalheria #humor
+```
+
+## #080 — Bill Lumbergh (Seria Ótimo) (`Atendimento`)
+- **Arquivo:** `080_office_space_trazer_anel_medir_aro.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.27/10
+
+```text
+Em 10 segundos na aneleira a gente descobre a medida exata — sem precisar adivinhar pelo tamanho da mão!
+
+Dica de ouro pra surpresa dar certo de primeira.
+
+#aneis #aliancas #dica #joalheria #atendimento
+```
+
+## #081 — Reunião de Diretoria (Boardroom Meeting Suggestion) (`Atendimento`)
+- **Arquivo:** `081_reuniao_presente_perfeito_joia.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.07/10
+
+```text
+Se quiser fugir da meia e da caneca este ano, uma joia de ouro ou prata nunca perde a graça nem o valor.
+
+Presente que fica guardado pra sempre!
+
+#presente #joias #prata925 #ouro18k #humor
+```
+
+## #082 — Oprah (You Get a Car) (`Atendimento`)
+- **Arquivo:** `082_oprah_dia_das_maes_caixinha_veludo.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.24/10
+
+```text
+A semana mais corrida, animada e emocionante do ano dentro da joalheria!
+
+Mãe merece presente que dura a vida inteira.
+
+#diadasmaes #joias #presente #joalheria #varejo
+```
+
+## #083 — Grumpy Cat (`Atendimento`)
+- **Arquivo:** `083_grumpy_cat_gravacao_4_paragrafos.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.41/10
+
+```text
+Nome, data, iniciais ou uma frase curtinha ficam perfeitos e super legíveis na gravação a laser!
+
+Menos texto = acabamento mais elegante.
+
+#gravacaoalaser #aliancas #personalizacao #joalheria #humor
+```
+
+## #084 — Always Has Been (Astronautas) (`Ouro_e_Prata`)
+- **Arquivo:** `084_astronautas_ouro_sempre_valorizou.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.34/10
+
+```text
+Moeda muda, moda muda, tecnologia muda — mas o ouro continua atravessando séculos como reserva de valor.
+
+Quem guarda ouro nunca se arrepende.
+
+#ouro18k #ouro #valorizacao #compradeouro #joalheria
+```
+
+## #085 — Gus Fring (Nós Não Somos Iguais) (`Ouro_e_Prata`)
+- **Arquivo:** `085_gus_fring_acessorio_vs_heranca.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.42/10
+
+```text
+Uma joia de verdade conta histórias de gerações — do avô pro neto, da mãe pra filha.
+
+Qualidade atravessa o tempo.
+
+#ouro18k #joias #heranca #joalheria #tradicao
+```
+
+## #086 — O Pergaminho da Verdade (The Scroll of Truth) (`Ouro_e_Prata`)
+- **Arquivo:** `086_pergaminho_verdade_ouro_nunca_99.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.33/10
+
+```text
+Às vezes a verdade dói um pouquinho, mas salva o bolso de cair em cilada!
+
+Prefira sempre prata 925 legítima ou ouro 10K/18K com procedência.
+
+#ouro18k #prata925 #dicasdejoias #joalheria #verdade
+```
+
+## #087 — Scooby-Doo Tirando a Máscara (`Ouro_e_Prata`)
+- **Arquivo:** `087_scooby_mascara_promocao_ouro_59.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.43/10
+
+```text
+O mistério sempre acaba resolvido no primeiro banho de piscina ou semana de uso.
+
+Ouro 10K, ouro 18K e prata 925 de verdade não descascam!
+
+#ouro18k #ouro10k #prata925 #joias #joalheria
+```
+
+## #088 — Dragão de Três Cabeças (King Ghidorah) (`Ouro_e_Prata`)
+- **Arquivo:** `088_dragao_ouro_prata_ouro_ecologico.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.37/10
+
+```text
+Três categorias bem diferentes quando o assunto é durabilidade e valor real.
+
+Qual metal é o seu favorito no dia a dia: ouro ou prata?
+
+#ouro18k #prata925 #joias #metaisnobres #joalheria
+```
+
+## #089 — Aperto de Mão Épico (Epic Handshake) (`Oficina`)
+- **Arquivo:** `089_aperto_mao_ourives_1986_2026_ferramentas.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.34/10
+
+```text
+Gerações passam, técnicas evoluem, mas a paixão por ferramenta boa e acabamento impecável continua unindo a oficina.
+
+Tradição e tecnologia na mesma bancada!
+
+#ourivesaria #ferramentas #oficina #tradicao #desde1986
+```
+
+## #090 — Buzz e Woody (X Por Toda Parte) (`Oficina`)
+- **Arquivo:** `090_buzz_woody_limalha_toda_parte.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.25/10
+
+```text
+No avental, na gaveta, no sapato… e na oficina nada se desperdiça: cada grãozinho volta pro refino!
+
+Curiosidade real dos bastidores da ourivesaria.
+
+#ourivesaria #oficina #ouro #prata #bastidores
+```
+
+## #091 — Y'all Got Any More Of That (`Oficina`)
+- **Arquivo:** `091_chappelle_loja_suprimentos_brocas.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.34/10
+
+```text
+Entra pra gastar R$ 30 em serrinha, sai com uma sacola inteira de fresas, discos e polidores.
+
+Quem trabalha em oficina nunca sai de mão abanando!
+
+#ourives #ferramentas #oficina #ourivesaria #bancada
+```
+
+## #092 — Roll Safe (Pensa Comigo) (`Oficina`)
+- **Arquivo:** `092_roll_safe_nao_perde_ferramenta_na_mao.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.41/10
+
+```text
+A versão ourives de procurar os óculos estando com eles na cabeça.
+
+Quem nunca passou por isso na correria da oficina?
+
+#ourives #oficina #bancada #lupa #humor
+```
+
+## #093 — Bob Esponja Imaginação (`Oficina`)
+- **Arquivo:** `093_bob_imaginacao_anel_amassado_novo.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.25/10
+
+```text
+Parece mágica, mas é tribulet, martelo de borracha, solda, lixa progressiva e muito cuidado na politriz.
+
+Restauração de joias devolve história e brilho!
+
+#restauracaodejoias #consertodejoias #ourivesaria #polimento #oficina
+```
+
+## #094 — Khaby Lame (É Simples Assim) (`Educativos`)
+- **Arquivo:** `094_khaby_lame_receita_caseira_vs_flanela.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.53/10
+
+```text
+Pasta de dente é abrasiva e pode micro-arranhar o polimento do ouro e da prata — além de estragar pedras sensíveis!
+
+Na dúvida, use flanela própria ou traga pra limpeza profissional.
+
+#cuidadoscomjoias #limpezadejoias #prata925 #ouro18k #dica
+```
+
+## #095 — Phoebe Ensinando o Joey (Friends) (`Educativos`)
+- **Arquivo:** `095_phoebe_joey_prata_925_oxidacao.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.53/10
+
+```text
+Já salvou esse post pra mandar da próxima vez que alguém falar que prata verdadeira não escurece?
+
+Prata 925 e 950 legítimas oxidam na superfície e voltam a brilhar como novas!
+
+#prata925 #prata950 #cuidadoscomjoias #friends #dicasdejoias
+```
+
+## #096 — Boromir (Não Se Faz Simplesmente) (`Educativos`)
+- **Arquivo:** `096_boromir_perfume_direto_perola.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.23/10
+
+```text
+Regra de ouro pra pérolas e pedras delicadas: a joia é sempre a última coisa que você coloca e a primeira que você tira.
+
+Passe perfume, espere secar e só depois vista sua joia!
+
+#perolas #cuidadoscomjoias #joias #dicas #joalheria
+```
+
+## #097 — Morpheus (E Se Eu Te Disser) (`Educativos`)
+- **Arquivo:** `097_morpheus_tirar_aneis_academia.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.3/10
+
+```text
+A barra de ferro da academia é muito mais dura que o ouro 18K e a prata 925 — o atrito risca, ovaliza o anel e pode até machucar o dedo.
+
+Treine seguro e preserve suas joias!
+
+#academia #cuidadoscomjoias #aliancas #ouro18k #dica
+```
+
+## #098 — Flex Tape (Resolvendo o Vazamento) (`Relojoaria`)
+- **Arquivo:** `098_flex_tape_relogio_pilha_pulseira.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.2/10
+
+```text
+Aquele relógio que você gostava tanto e ficou esquecido na gaveta quase sempre volta à vida em minutos!
+
+Traga pra uma revisão na nossa relojoaria.
+
+#relojoaria #relogios #trocapilha #consertoderelogios #oficina
+```
+
+## #099 — Homer e Bart (O Pior Dia... Até Agora) (`Relojoaria`)
+- **Arquivo:** `099_simpsons_parafuso_05mm_tapete.png`
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Nota editorial estimada:** 9.3/10
+
+```text
+Quem mexe com micro-parafuso e mola de relógio sabe que o chão da oficina tem um portal dimensional próprio.
+
+Paciência e imã salvam o dia!
+
+#relojoaria #relogios #relojoeiro #oficina #humor
+```
+
+## #100 — Jim Halpert no Quadro Branco (The Office) (`Relojoaria`)
+- **Arquivo:** `100_jim_quadro_pilha_vazada_relogio.png`
+- **Formato recomendado:** Feed Vertical (1080×1350)
+- **Nota editorial estimada:** 9.32/10
+
+```text
+Dica real de relojoeiro: se o seu relógio parou, não deixe meses com a pilha velha lá dentro!
+
+Uma troca rápida protege o mecanismo e evita dor de cabeça.
+
+#relojoaria #trocapilha #relogios #manutencao #dica
+```

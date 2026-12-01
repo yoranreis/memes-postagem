@@ -46,30 +46,30 @@ Também o cliente quando ela escurece:
 - **Texto do meme:** Amor, passei na frente da joalheria hoje e lembrei de você. | E você comprou nossa aliança, né? | Você comprou, né?!
 - **Por que se destaca:** Diálogo enxuto de altíssima taxa de encaminhamento por DM entre casais e namoradas mandando indireta divertida.
 
-## 7. #002 — Michael Scott (No God Please No) (`Ourivesaria`)
+## 7. #094 — Khaby Lame (É Simples Assim) (`Educativos`)
+- **Arquivo:** `094_khaby_lame_receita_caseira_vs_flanela.png`
+- **Nota editorial estimada:** **9.53/10** (Humor 9.4 | Identificação 9.6 | Compartilhamento 9.6)
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Texto do meme:** Tutoriais da internet misturando pasta de dente, vinagre, sal e papel alumínio pra limpar joia | Eu mostrando uma flanela mágica e sabão neutro (sem riscar sua peça)
+- **Por que se destaca:** Alto equilíbrio entre identificação imediata, humor orgânico e fidelidade ao template original.
+
+## 8. #095 — Phoebe Ensinando o Joey (Friends) (`Educativos`)
+- **Arquivo:** `095_phoebe_joey_prata_925_oxidacao.png`
+- **Nota editorial estimada:** **9.53/10** (Humor 9.5 | Identificação 9.6 | Compartilhamento 9.6)
+- **Formato recomendado:** Feed Quadrado (1080×1080)
+- **Texto do meme:** Prata 925 | Prata 925 | oxida com o tempo | oxida com o tempo | e volta a brilhar fácil | e volta a brilhar fácil | Então não é falsa! | Escureceu porque é falsa!
+- **Por que se destaca:** Alto equilíbrio entre identificação imediata, humor orgânico e fidelidade ao template original.
+
+## 9. #002 — Michael Scott (No God Please No) (`Ourivesaria`)
 - **Arquivo:** `002_michael_scott_polimento_solda.png`
 - **Nota editorial estimada:** **9.52/10** (Humor 9.5 | Identificação 9.7 | Compartilhamento 9.3)
 - **Formato recomendado:** Feed Quadrado (1080×1080)
 - **Texto do meme:** Quando termino de dar o polimento espelhado na joia e percebo que esqueci de fazer uma solda.
 - **Por que se destaca:** Dor realíssima de bancada contada em uma única frase; gera forte conexão com ourives e valoriza indiretamente o trabalho artesanal por trás do polimento.
 
-## 8. #038 — Buff Doge vs. Cheems (`Ouro_e_Prata`)
+## 10. #038 — Buff Doge vs. Cheems (`Ouro_e_Prata`)
 - **Arquivo:** `038_buff_doge_ouro_macico_vs_folheado.png`
 - **Nota editorial estimada:** **9.52/10** (Humor 9.4 | Identificação 9.6 | Compartilhamento 9.5)
 - **Formato recomendado:** Feed Quadrado (1080×1080)
 - **Texto do meme:** Ouro 18K Maciço | Folheado de R$ 29 | Passa de geração em geração, aceita polimento e nunca perde o valor. | “Ai, entrei no chuveiro uma vez e deixei seu dedo verde.”
 - **Por que se destaca:** Contraste hilário e imediatamente compreensível entre ouro maciço 18K e folheado barato — educa o consumidor sem tom de sermão ou anúncio.
-
-## 9. #014 — Seu Madruga (Chaves) (`Ourivesaria`)
-- **Arquivo:** `014_seu_madruga_corrente_oca_solda.png`
-- **Nota editorial estimada:** **9.50/10** (Humor 9.5 | Identificação 9.5 | Compartilhamento 9.4)
-- **Formato recomendado:** Feed Quadrado (1080×1080)
-- **Texto do meme:** NÃO EXISTE TRABALHO RUIM. | O RUIM É SOLDAR CORRENTE OCA QUE DERRETE SÓ DE OLHAR PRO MAÇARICO.
-- **Por que se destaca:** Apelo massivo no Brasil com Seu Madruga + piada autêntica de oficina que gera curiosidade e respeito pelo trabalho de soldagem delicada.
-
-## 10. #026 — Mulher Gritando com Gato na Mesa (`Atendimento`)
-- **Arquivo:** `026_mulher_gato_trocar_pilha_corrente.png`
-- **Nota editorial estimada:** **9.49/10** (Humor 9.4 | Identificação 9.6 | Compartilhamento 9.4)
-- **Formato recomendado:** Feed Quadrado (1080×1080)
-- **Texto do meme:** Eu: “Só entrei pra trocar a pilha do relógio!” | Eu 3 minutos depois apaixonado por uma corrente de ouro 18K:
-- **Por que se destaca:** Situação 100% real do varejo de joalheria e relojoaria que faz qualquer cliente rir e se reconhecer na hora.

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="904" viewBox="0 0 1080 904">
+  <rect width="1080" height="904" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_080_office_space.jpg" x="0" y="0" width="1080" height="904" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="539" y="107" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="46" font-weight="400" fill="#FFFFFF" stroke="#000000" stroke-width="10" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="539" dy="0">SE VOCÊ PUDER TRAZER UM ANEL DELA PRA MEDIR O</tspan>
+      <tspan x="539" dy="68">ARO EM VEZ DE CHUTAR</tspan>
+    </text>
+    <text id="texto_2" x="539" y="801" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="68" font-weight="400" fill="#FFFFFF" stroke="#000000" stroke-width="14" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="539" dy="0">SERIA ÓTIMO.</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="862" y="854" width="204" height="36"/>
+  </g>
+</svg>

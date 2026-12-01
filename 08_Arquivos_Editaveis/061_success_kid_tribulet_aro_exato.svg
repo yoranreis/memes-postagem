@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1042" viewBox="0 0 1080 1042">
+  <rect width="1080" height="1042" fill="#FFFFFF"/>
+  <g id="Template_Original">
+    <image href="../01_Templates_Originais/tpl_061_success_kid.jpg" x="0" y="0" width="1080" height="1042" preserveAspectRatio="none"/>
+  </g>
+  <g id="Textos_Editaveis">
+    <text id="texto_1" x="539" y="153" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="58" font-weight="400" fill="#FFFFFF" stroke="#000000" stroke-width="12" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="539" dy="0">BATEU NO TRIBULET DE PRIMEIRA</tspan>
+    </text>
+    <text id="texto_2" x="539" y="891" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="54" font-weight="400" fill="#FFFFFF" stroke="#000000" stroke-width="12" paint-order="stroke fill" stroke-linejoin="round">
+      <tspan x="539" dy="0">E O ANEL CRAVOU EXATAMENTE NO ARO 17</tspan>
+    </text>
+  </g>
+  <g id="Marca_Dagua_Oficial">
+    <image id="marca_dagua_1" href="../00_Marca_Dagua/05_selo_meme_claro.png" x="862" y="992" width="204" height="36"/>
+  </g>
+</svg>
